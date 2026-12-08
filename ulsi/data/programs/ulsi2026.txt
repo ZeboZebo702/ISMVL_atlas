@@ -1,0 +1,31 @@
+# ULSI 2026 (35th International Workshop on Post-Binary ULSI Systems)
+# source: https://iceng.sakura.ne.jp/ULSIWS2026/index.html (tentative programme on the workshop page; fetched 2026-12-08)
+# May 18, 2026, RIEC Main Building, Tohoku University, Sendai, Japan; held with ISMVL 2026. Workshop chairs: Yosuke Iijima, Ryoichi Miyauchi.
+# Posters were introduced in short presentations (chair: Ryoichi Miyauchi) and shown at the ISMVL 2026 welcome reception.
+# Names printed in capitals (UDA, LUKAC, INAGI, NAGAYAMA, TSUBOI) are written in the usual way.
+@session Invited Talk 1 | Martin Lukac
+@invited The 5500FP: A 24-Trit Balanced Ternary RISC Processor implemented using an FPGA | Claudio La Rosa
+@session Invited Talk 2 | Ryoichi Miyauchi
+@invited Resilient IoT Architecture: Decentralized Micro-Rules Engines and M2M Communication for Fault-Tolerant in IoT System | Agung Setia Budi
+@session Short Presentations and Posters | Ryoichi Miyauchi
+@poster Impact of Transmission-Line Differences on Software Jamming Effectiveness against TEMPEST | Shohei Matsumoto; Taiki Kitazawa; Yuichi Hayashi
+@poster A BRAM-Based FPGA Architecture for Sparse Ternary Linear Layers in Event-Based Vision | Ryota Kayanoma; Hiroki Nakahara
+@poster GoodRegressor: A Hierarchical Inductive Bias for Navigating High-Dimensional Compositional Space | Seong-Hoon Jang
+@poster A New Algorithmic Approach to Computing Edit Distance between Strings | Shunsuke Uda; Martin Lukac; Masato Inagi; Shinobu Nagayama
+@poster An Approach to Improving Precision of Cough Classification Using Random Forests and Autoencoders | Aika Tsuboi; Martin Lukac; Masato Inagi; Shinobu Nagayama
+@poster Exploiting Functional Characteristics to Optimize Modulo Arithmetic Hardware Design | Ritaja Das; Priyank Kalla; Florian Enescu
+@poster Towards Efficient Oblivious Inference over Torus Fully Homomorphic Encryption | Jun Hashizume; Rei Ueno
+@poster FFE Coefficient Determination Based on Cross-Correlation for High-Speed Signal Transmission | Kento Takise; Yasushi Yuminaka
+@poster Toward formal verification of masked cryptographic software under microarchitectural leakage | Reo Ono; Rei Ueno
+@poster Side-Channel Attack on Unrolled Implementation of Trivium | Aymeric Hernandez; Soichiro Kobayashi; Rei Ueno; Yosuke Todo; Naofumi Homma
+@poster Non-Line-of-Sight Imaging from Electromagnetic Leakage under Non-Orthogonal Illumination | Masaya Oishi; Taiki Kitazawa; Yuichi Hayashi; Hiroyuki Kubo
+@poster On the Probing Security of Encoding and Decoding Gadgets in Masked Cryptographic Implementation | Shohei Kiyozumi; Rei Ueno
+@poster Differential Relaxation DAC Using Low-Pass and High-Pass Filters | Noa Kakinuma; Yasushi Yuminaka
+@poster Quantum Analysis of Binary Finite State Machines for Distinguishing Sequences | Michal Nosal; Martin Lukac; Khaled El-Fakih; Shinobu Nagayama
+@poster Mixed Radix Circuit Synthesis Studio: enabling design and verification of ternary VLSI+ circuits in the browser | Steven Bos; Sondre Bitubekk
+@poster Design Method for Low-Offset Two-Stage Op-Amps and Comparators Using Output and Bias Stages Based on Input-Stage Half-Circuit | Kazumasa Arimura; Koichi Tanno
+@poster A Security Evaluation of Cache Systems with Countermeasures against Contention-based Attacks | Atsushi Maeda; Yosuke Todo; Rei Ueno
+@poster Improving Gain and Linearity of a Folded Gilbert Cell Mixer for the 2.4-GHz Band | Kyohei Sota; Ryoichi Miyauchi; Tatsuji Matsuura; Akira Hyogo
+@poster Fundamental Study on Online Automatic Evaluation of Screen Information Leakage via Electromagnetic Emanations | Taiki Kitazawa; Yuichi Hayashi
+@poster A Study on the Realization of a Telemedicine System for Pacemakers | Minori Watanabe; Sakura Ideue; Ryoichi Miyauchi; Yutaka Fukuchi
+@poster A Study of the Effects of Non-Overlapping Clocks on Offset Voltage in Auto-Zero Amplifiers | Keisuke Kinoshita; Hiroshi Endoh; Ryoichi Miyauchi; Tatsuji Matsuura; Akira Hyogo

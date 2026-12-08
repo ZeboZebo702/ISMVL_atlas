@@ -1,0 +1,8 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+#
+# The build already joins spellings of one name ("R. Drechsler" = "Rolf Drechsler")
+# when there is only one way to do it. Here we write what the build cannot know.
+#
+# same: []
+different: []
+info: []

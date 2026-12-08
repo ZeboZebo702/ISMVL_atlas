@@ -1,0 +1,13 @@
+# ULSI 2024 (33rd International Workshop on Post-Binary ULSI Systems)
+# source: https://iceng.sakura.ne.jp/ULSIWS2024/program/program2024.pdf (tentative programme; page https://iceng.sakura.ne.jp/ULSIWS2024/index.html; fetched 2026-12-08)
+# May 27, 2024, Masaryk University, Brno, Czech Republic; held with ISMVL 2024. Workshop chair: Yosuke Iijima.
+# GAP: no session chair named. NOTE: the programme breaks the line after "Akira": read as Akira Hyogo (Tokyo University of Science).
+@session Regular Session |
+A 2.4GHz compact Transformer-Based 90° Hybrid PA in 65nm CMOS | Ryuji Oka; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+Improving linearity of a current bleeding mixer using DS method with a 65nm CMOS process | Kazumasa Tsutsumi; Ryoichi Miyauchi; Akira Hyogo
+Multi-valued transmission evaluation by two-dimensional mapping using a digital oscilloscope | Atsunori Okada; Yosuke Iijima; Yasushi Yuminaka
+Design principle of 2.4-GHz-band source-degenerated cascode low-noise amplifiers using a high linearization technique by elimination of third-order harmonic distortion | Shunsuke Kaise; Ryoichi Miyauchi; Akira Hyogo
+Improvement of power conversion efficiency at wide input power in a cross-coupled differential CMOS rectifier circuit | Tatsumi Hashimoto; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+Toward formal verification of arithmetic circuits with states based on ZDD representation | Kazuho Sakoda; Yasuyoshi Uemura; Naofumi Homma
+An Evaluation Circuit for Hot Carrier Injection (HCI) Using Stage Switching Function | Risa Toda; Ryo Kishida; Kazutoshi Kobayashi; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+Consideration of the Influence of Control Signals in the SSHI on the Efficiency of the Interface Circuit | Shu Osawa; Ryoichi Miyauchi; Akira Hyogo

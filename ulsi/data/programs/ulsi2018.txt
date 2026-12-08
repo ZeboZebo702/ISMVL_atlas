@@ -1,0 +1,14 @@
+# ULSI 2018 (27th International Workshop on Post-Binary ULSI Systems)
+# source: https://www.ngc.riec.tohoku.ac.jp/ULSIWS2018/TentativeProgram_ver1.pdf (fetched 2026-12-08)
+# May 15, 2018, Uni Center, Johannes Kepler University, Linz, Austria; held with ISMVL 2018. Workshop chair: Masanori Natsui.
+@session Invited Talk | Masanori Natsui
+@invited Making Efficient Quantized Neural Network Engine by Hardware/Algorithm Co-Design | Shinya Takamaeda-Yamazaki
+@session Regular Session 1 | Shinobu Nagayama
+Machine Learning in Medical Imaging: Pitfalls and Opportunities | Vincent Gaudet; Katherine Zukotynski
+Quantum Fuzzy Set, Quantum Integer, and their Applications | Tomoki Kanamitsu; Tomoyuki Araki
+NISC: A Neural network Inspired Reconfigurable Standard Cell | Hiroki Nakahara
+@session Regular Session 2 | Martin Lukac
+An Efficient Approach to Generating Secure Hardware IDs from Biased Physically Unclonable Functions | Rei Ueno; Manami Suzuki; Naofumi Homma
+Automated Mapping Methods for the IBM Transmon Devices | Kaitlin N. Smith; Mitchell A. Thornton
+Towards the Optimisation of Spectral Representations of Discrete Functions for Circuit Synthesis | Radomir S. Stanković
+An Ultra-Large-Scale Integration Project: Designing CMOS Signal Chains for the World's Largest Radio Telescope, the Square Kilometer Array | James W. Haslett; Leonid Belostotski

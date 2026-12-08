@@ -11,13 +11,20 @@ Words used here:
   decisions on top of that.
 """
 import json
+import os
 import pathlib
 import re
 import unicodedata
 
 import yaml
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+REPO = pathlib.Path(__file__).resolve().parent.parent
+# A workshop that is always held inside a conference has no repository of its own: it lives in a
+# sub-folder of that conference's repository, for example ulsi/ in the ISMVL atlas, with its data in
+# ulsi/data/ and its page in docs/ulsi/. Run the tools with ATLAS_SUB=ulsi to build it.
+SUB = os.environ.get("ATLAS_SUB", "").strip("/")
+ROOT = REPO / SUB if SUB else REPO
+DOCS = REPO / "docs" / SUB if SUB else REPO / "docs"
 DATA = ROOT / "data"
 PROGRAMS = DATA / "programs"
 CONFIDENCE = ("high", "medium", "low")

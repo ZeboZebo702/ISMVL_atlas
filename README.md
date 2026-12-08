@@ -20,6 +20,15 @@ to 2026 (56th). The other symposia (1971-1977 and 1979-1989) are named in the li
 are not in the atlas yet: dblp does not list them.
 The exact numbers of the current build are in [`data/stats.json`](data/stats.json).
 
+## The workshop held inside ISMVL: ULSIWS
+
+The **International Workshop on Post-Binary ULSI Systems (ULSIWS)** has been held every year since 1992
+together with ISMVL, at the same place. It has its own atlas in this repository:
+**https://zebozebo702.github.io/ISMVL_atlas/ulsi/** (data in [`ulsi/data/`](ulsi/data/), page in
+[`docs/ulsi/`](docs/ulsi/)). Its programmes come from the workshop's own pages (2018-2026 so far; the
+pages of earlier years are no longer online). In the combined atlas of all conferences the ULSIWS galaxy
+lies inside the ISMVL galaxy.
+
 ## Where the data come from
 
 - **Papers and authors**: from **dblp**, the computer science bibliography (https://dblp.org/db/conf/ismvl/):
@@ -58,6 +67,7 @@ python3 tools/import_dblp.py dblp-ismvl-all.tsv 1978 1990 1991 ... 2026   # the 
 python3 tools/check_atlas.py           # are the data files correct?
 python3 tools/build_atlas.py           # build docs/atlas.js, docs/exchange.json, data/*.csv, data/stats.json
 python3 tools/build_atlas.py --layout  # the same, with new positions for everyone
+ATLAS_SUB=ulsi python3 tools/check_atlas.py && ATLAS_SUB=ulsi python3 tools/build_atlas.py   # the ULSIWS atlas
 ```
 
 The page uses [vis-network](https://visjs.github.io/vis-network/) for the drawing.

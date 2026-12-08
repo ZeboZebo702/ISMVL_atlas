@@ -1,0 +1,113 @@
+edition,year,kind,title,people,session,programme
+27,2018,session,Invited Talk,Masanori Natsui,,ulsi2018.txt
+27,2018,invited,Making Efficient Quantized Neural Network Engine by Hardware/Algorithm Co-Design,Shinya Takamaeda-Yamazaki,Invited Talk,ulsi2018.txt
+27,2018,session,Regular Session 1,Shinobu Nagayama,,ulsi2018.txt
+27,2018,paper,Machine Learning in Medical Imaging: Pitfalls and Opportunities,Vincent Gaudet; Katherine Zukotynski,Regular Session 1,ulsi2018.txt
+27,2018,paper,"Quantum Fuzzy Set, Quantum Integer, and their Applications",Tomoki Kanamitsu; Tomoyuki Araki,Regular Session 1,ulsi2018.txt
+27,2018,paper,NISC: A Neural network Inspired Reconfigurable Standard Cell,Hiroki Nakahara,Regular Session 1,ulsi2018.txt
+27,2018,session,Regular Session 2,Martin Lukac,,ulsi2018.txt
+27,2018,paper,An Efficient Approach to Generating Secure Hardware IDs from Biased Physically Unclonable Functions,Rei Ueno; Manami Suzuki; Naofumi Homma,Regular Session 2,ulsi2018.txt
+27,2018,paper,Automated Mapping Methods for the IBM Transmon Devices,Kaitlin N. Smith; Mitchell A. Thornton,Regular Session 2,ulsi2018.txt
+27,2018,paper,Towards the Optimisation of Spectral Representations of Discrete Functions for Circuit Synthesis,Radomir S. Stanković,Regular Session 2,ulsi2018.txt
+27,2018,paper,"An Ultra-Large-Scale Integration Project: Designing CMOS Signal Chains for the World's Largest Radio Telescope, the Square Kilometer Array",James W. Haslett; Leonid Belostotski,Regular Session 2,ulsi2018.txt
+28,2019,session,Regular Session 1,Shinobu Nagayama,,ulsi2019.txt
+28,2019,paper,An FPGA Implementation of Integer Arithmetic and Sparse Architecture for Semantic Segmentation,Youki Sada; Masayuki Shimoda; Hiroki Nakahara,Regular Session 1,ulsi2019.txt
+28,2019,paper,A New Quantum Petri Net Based on QRAM-Based Architecture,Tomoyuki Araki,Regular Session 1,ulsi2019.txt
+28,2019,paper,Applied Tri-State Weight Convolutional Neural Network to Embedded Computer Vision Systems,Hiroki Nakahara,Regular Session 1,ulsi2019.txt
+28,2019,session,Regular Session 2,Hiroki Nakahara,,ulsi2019.txt
+28,2019,paper,Training of neural networks for edge computing system using large unlabeled dataset,Takumi Yamaguchi; Masato Suzuki; Yosuke Iijima; Hirokazu Nosato; Hidenori Sakanashi; Masahiro Murakawa,Regular Session 2,ulsi2019.txt
+28,2019,paper,Hardware Accelerator for Convolutional Neural Networks Based on Intra-Kernel Regular Pruning,Maurice Yang; Vincent Gaudet,Regular Session 2,ulsi2019.txt
+28,2019,paper,Machine Learning and Medical Imaging: What Can the ULSI Community Contribute?,Vincent Gaudet; Katherine Zukotynski,Regular Session 2,ulsi2019.txt
+28,2019,paper,Design of an MTJ-Based Fully-Nonvolatile Microcontroller LSI and Its Impact on IoT Applications,Masanori Natsui; Takahiro Hanyu,Regular Session 2,ulsi2019.txt
+29,2020,session,Poster Session,,,ulsi2020.txt
+29,2020,poster,A delta-sigma modulation feedforward network with improved noise-shaping characteristics,Tomoaki Koizumi; Takao Waho; Hitoshi Hayashi,Poster Session,ulsi2020.txt
+29,2020,poster,Energy-Efficient ECG Signals Outlier Detection Hardware Using a Sparse Robust Deep Autoencoder,Naoto Soga; Shimpei Sato; Hiroki Nakahara,Poster Session,ulsi2020.txt
+29,2020,poster,Parameter Tuning of Real Time Kinematic Positioning Using GPS based on Multi-objective Optimization,Naoto Sekizuka; Kazuharu Nakajima; Fuyuki Hane; Yosuke Iijima,Poster Session,ulsi2020.txt
+29,2020,session,Regular Session,,,ulsi2020.txt
+29,2020,paper,Two Function Translations for Reversible Circuit Synthesis,Michael Miller,Regular Session,ulsi2020.txt
+29,2020,paper,On a Generation Method of Benchmark Maximally Asymmetric Functions,Shinobu Nagayama; Hiroshi Kanehagi; Masato Inagi; Shin'ichi Wakabayashi,Regular Session,ulsi2020.txt
+29,2020,paper,Computing with unknown uncertainties,Patrik Eklund,Regular Session,ulsi2020.txt
+29,2020,paper,Autonomous Recognition of Hazardous Areas by a Guide Dog Robot,Taisei Hiramoto; Tomoyuki Araki,Regular Session,ulsi2020.txt
+29,2020,paper,TAI Compiler: Deep Learning Inference Optimizer for an FPGA,Hiroki Nakahara,Regular Session,ulsi2020.txt
+29,2020,paper,Statistical PAM-4 Eye-Opening Monitor Technique for Adaptive Equalization,Keigo Taya; Yosuke Iijima; Yasushi Yuminaka,Regular Session,ulsi2020.txt
+30,2021,session,Session 1,Yosuke Iijima,,ulsi2021.txt
+30,2021,paper,Examination of Optimal Domain Division in Floating-Point Arithmetic Using Taylor-Series Expansion,Jianglin Wei; Anna Kuwana; Haruo Kobayashi; Kazuyoshi Kubo; Yuuki Tanaka,Session 1,ulsi2021.txt
+30,2021,paper,Digital-to-Analog Converter Architectures Based on Goldbach Conjecture for Prime Numbers in Mixed-Signal ULSI,Xueyan Bai; Yuanyang Du; Minh Tri Tran; Anna Kuwana; Haruo Kobayashi,Session 1,ulsi2021.txt
+30,2021,paper,Digital-to-Analog Converter Linearity Improvement Technique Based on Classical Number Theory for Modern ULSI,Dan Yao; Anna Kuwana; Haruo Kobayashi; Kazuyuki Kawauchi,Session 1,ulsi2021.txt
+30,2021,session,Session 2,Takashi Hirayama,,ulsi2021.txt
+30,2021,paper,Redundant and Non-Redundant Parts of a Switching Function by Bi-Decomposition,Yavuz Can,Session 2,ulsi2021.txt
+30,2021,paper,Machine Learning Approaches to Reduce Scan Time in Positron Emission Tomography,Louis Lee; Katherine Zukotynski; Vincent Gaudet,Session 2,ulsi2021.txt
+30,2021,paper,Integrating Machine Learning into Medical Imaging: Review of Low-Dose Positron Emission Tomography Approaches,Alexa Bootherstone; Liam Cristant; Katherine Zukotynski; Vincent Gaudet,Session 2,ulsi2021.txt
+31,2022,session,Session 1,Shinobu Nagayama,,ulsi2022.txt
+31,2022,paper,Pre-Emphasis Technique for PAM-4 Signaling Using Code Transition Information,Toshiaki Yonekawa; Yasushi Yuminaka,Session 1,ulsi2022.txt
+31,2022,paper,Optimization of Segmented DAC Linearity Improvement Algorithm Using Unit Cell Sorting with Digital Method,Yi Liu; Anna Kuwana; Shogo Katayama; Xiongyan Li; Atsushi Motozawa; Haruo Kobayashi,Session 1,ulsi2022.txt
+31,2022,paper,Operation-Condition-Aware Dynamic Power Gating for Nonvolatile LSIs,Fangcen Zhong; Masanori Natsui; Takahiro Hanyu,Session 1,ulsi2022.txt
+31,2022,session,Session 2,Yosuke Iijima,,ulsi2022.txt
+31,2022,paper,Distributed Arithmetic for Taylor-Series Expansion,Xaybandith Hemthavy; Jianglin Wei; Shogo Katayama; Anna Kuwana; Haruo Kobayashi; Kazuyoshi Kubo,Session 2,ulsi2022.txt
+31,2022,paper,Pseudo Random Number Generation Algorithms with Fibonacci Sequence,Ryuya Ohta; Anna Kuwana; Shogo Katayama; Haruo Kobayashi,Session 2,ulsi2022.txt
+31,2022,paper,A Proposal of Equivalance Classes for Index Generation Functions Based on Their Row-Shift Decompositions,Rie Kometani; Shinobu Nagayama; Masato Inagi; Shin'ichi Wakabayashi,Session 2,ulsi2022.txt
+32,2023,session,Regular Session,,,ulsi2023.txt
+32,2023,paper,Improving Gaussian Elimination-based NNA-compliant Circuit Synthesis Method by Inserting CNOT Gates,Zanhe Qi; Huan Yu; Shigeru Yamashita,Regular Session,ulsi2023.txt
+32,2023,paper,Improving Steiner-Gauss Elimination by Utilizing Optimized Qubit Layouts,Huan Yu; Zanhe Qi; Shigeru Yamashita,Regular Session,ulsi2023.txt
+32,2023,paper,A new signed-digit addition algorithm,Yuuki Tanaka,Regular Session,ulsi2023.txt
+32,2023,paper,Further Acceleration of MLP Training in Systolic Arrays,Takeshi Senoo; Hiroki Nakahara,Regular Session,ulsi2023.txt
+32,2023,session,Poster Session,,,ulsi2023.txt
+32,2023,poster,Efficient K-RED-Based NTT Accelerator for Crystals–Kyber,Hiroshi Amagasa; Rei Ueno; Naofumi Homma,Poster Session,ulsi2023.txt
+32,2023,poster,Improvement of the Digital Assisted Current Mirror Using Completely Symmetrical Structure,Shotaro Umemoto; Ryoichi Miyauchi; Keisuke Kondo; Yutaka Fukuchi,Poster Session,ulsi2023.txt
+32,2023,poster,High-precision signal processing using 2nd-order ΔΣ-modulated bitstreams,Akihisa Koyama; Takao Waho; Hitoshi Hayashi,Poster Session,ulsi2023.txt
+32,2023,poster,Experimental Evaluation on Anomaly Detection Using Multiple-Valued Decision Trees in an HIS,Shohei Wakasaki; Shinobu Nagayama; Masato Inagi; Shin'ichi Wakabayashi; Rie Kometani; Yo Muneta,Poster Session,ulsi2023.txt
+32,2023,poster,Experimental Results of Symbol Classification Using Two-dimensional Mapping on FPGA,Yukihiro Sugiyama; Yosuke Iijima; Yasushi Yuminaka,Poster Session,ulsi2023.txt
+32,2023,poster,Inductor ESR Compensation for LC Analog Filters,Misaki Takagi; Takayuki Nakatani; Shogo Katayama; Daisuke Iimori; Gaku Ogihara; Yujie Zhao; Syuhei Yamamoto; Anna Kuwana; Keno Sato; Takashi Ishida; Toshiyuki Okamoto; Tamotsu Ichikawa; Kentaroh Katoh; Kazumi Hatayama; Yasushi Yuminaka; Haruo Kobayashi,Poster Session,ulsi2023.txt
+32,2023,poster,FFE Coefficient Setting Using Symbol Transition Information of PAM-4 Signals,Nagito Ishida; Yasushi Yuminaka,Poster Session,ulsi2023.txt
+32,2023,poster,Improving Output Power of inverse Class-E Amplifiers Using a Current Injection Stage,Ryuji Oka; Akira Hyogo; Tatsuji Matsuura; Ryo Kishida; Ryoichi Miyauchi,Poster Session,ulsi2023.txt
+32,2023,poster,Extremely Low Power Supply Voltage Ring Oscillator Using Stacked Body Bias Inverters,Taketo Furusawa; Tatsuji Matsuura; Ryo Kishida; Ryoichi Miyauchi; Akira Hyogo,Poster Session,ulsi2023.txt
+32,2023,poster,Improvement of power conversion efficiency at low input signal in a cross-coupled differential CMOS rectifier circuit,Tatsumi Hashimoto; Tatsuji Matsuura; Ryo Kishida; Ryoichi Miyauchi; Akira Hyogo,Poster Session,ulsi2023.txt
+33,2024,session,Regular Session,,,ulsi2024.txt
+33,2024,paper,A 2.4GHz compact Transformer-Based 90° Hybrid PA in 65nm CMOS,Ryuji Oka; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Regular Session,ulsi2024.txt
+33,2024,paper,Improving linearity of a current bleeding mixer using DS method with a 65nm CMOS process,Kazumasa Tsutsumi; Ryoichi Miyauchi; Akira Hyogo,Regular Session,ulsi2024.txt
+33,2024,paper,Multi-valued transmission evaluation by two-dimensional mapping using a digital oscilloscope,Atsunori Okada; Yosuke Iijima; Yasushi Yuminaka,Regular Session,ulsi2024.txt
+33,2024,paper,Design principle of 2.4-GHz-band source-degenerated cascode low-noise amplifiers using a high linearization technique by elimination of third-order harmonic distortion,Shunsuke Kaise; Ryoichi Miyauchi; Akira Hyogo,Regular Session,ulsi2024.txt
+33,2024,paper,Improvement of power conversion efficiency at wide input power in a cross-coupled differential CMOS rectifier circuit,Tatsumi Hashimoto; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Regular Session,ulsi2024.txt
+33,2024,paper,Toward formal verification of arithmetic circuits with states based on ZDD representation,Kazuho Sakoda; Yasuyoshi Uemura; Naofumi Homma,Regular Session,ulsi2024.txt
+33,2024,paper,An Evaluation Circuit for Hot Carrier Injection (HCI) Using Stage Switching Function,Risa Toda; Ryo Kishida; Kazutoshi Kobayashi; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Regular Session,ulsi2024.txt
+33,2024,paper,Consideration of the Influence of Control Signals in the SSHI on the Efficiency of the Interface Circuit,Shu Osawa; Ryoichi Miyauchi; Akira Hyogo,Regular Session,ulsi2024.txt
+34,2025,session,Invited Talk,Yasushi Yuminaka,,ulsi2025.txt
+34,2025,invited,Development of a reconfigurable AI-chip toward a computer vision-based intelligence system,Hiroki Nakahara,Invited Talk,ulsi2025.txt
+34,2025,session,Student Poster Session,Masanori Natsui,,ulsi2025.txt
+34,2025,poster,Consideration of the Quality Factor in the Interface Circuit for Piezoelectric Energy Harvesting,Shu Osawa; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,The Reverse Current Reduction Technique for Cross-Coupled Differential CMOS Rectifiers,Takaki Akao; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,The Reduction Technique of Gate-Drain Transient Voltages in a Class-EF RF Power Amplifier Using a Self-Biasing Circuit,Shuntaro Omori; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,Improvement of Voltage Conversion Efficiency by Using Bootstrap Capacitor in a Rectifier for Piezoelectric Energy Harvesting,Yusuke Kakinuma; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,A Robustness Technique for a Sudden Changing Input Signal in Zoom ADC by Using Switched-Capacitor Delay Circuit,Natsuki Kabasawa; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,Improvement Methods of the Start-up Response Time in an Ultra-Low Voltage Input Charge-Pump Boost Converter for RF Energy Harvesting,Arisa Shimizu; Ryoichi Miyauchi; Tatsuji Matsuura; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,A Reference Voltage Correction Method for Gain Error Compensation in a 12-bit Two-Stage Pipelined SAR ADC,Shotaro Sugiyama; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,Research of a Third-Order Error-Feedback Noise-Shaping SAR ADC,Yuya Shimmyo; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo,Student Poster Session,ulsi2025.txt
+34,2025,poster,Optimizations in Quantum Processor Circuitry and Error Correction,Ali Therrien-Motamedi; Zeljko Zilic,Student Poster Session,ulsi2025.txt
+34,2025,poster,Security Evaluation of Post-Quantum KEM Implementation with Masking Countermeasure,Hibiki Ishikawa; Akira Ito; Rei Ueno; Naofumi Homma,Student Poster Session,ulsi2025.txt
+34,2025,poster,An Efficient Learning Method for Deep Learning-Based Side-Channel Analysis,Tomone Kajikawa; Akira Ito; Rei Ueno; Naofumi Homma,Student Poster Session,ulsi2025.txt
+35,2026,session,Invited Talk 1,Martin Lukac,,ulsi2026.txt
+35,2026,invited,The 5500FP: A 24-Trit Balanced Ternary RISC Processor implemented using an FPGA,Claudio La Rosa,Invited Talk 1,ulsi2026.txt
+35,2026,session,Invited Talk 2,Ryoichi Miyauchi,,ulsi2026.txt
+35,2026,invited,Resilient IoT Architecture: Decentralized Micro-Rules Engines and M2M Communication for Fault-Tolerant in IoT System,Agung Setia Budi,Invited Talk 2,ulsi2026.txt
+35,2026,session,Short Presentations and Posters,Ryoichi Miyauchi,,ulsi2026.txt
+35,2026,poster,Impact of Transmission-Line Differences on Software Jamming Effectiveness against TEMPEST,Shohei Matsumoto; Taiki Kitazawa; Yuichi Hayashi,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,A BRAM-Based FPGA Architecture for Sparse Ternary Linear Layers in Event-Based Vision,Ryota Kayanoma; Hiroki Nakahara,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,GoodRegressor: A Hierarchical Inductive Bias for Navigating High-Dimensional Compositional Space,Seong-Hoon Jang,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,A New Algorithmic Approach to Computing Edit Distance between Strings,Shunsuke Uda; Martin Lukac; Masato Inagi; Shinobu Nagayama,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,An Approach to Improving Precision of Cough Classification Using Random Forests and Autoencoders,Aika Tsuboi; Martin Lukac; Masato Inagi; Shinobu Nagayama,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Exploiting Functional Characteristics to Optimize Modulo Arithmetic Hardware Design,Ritaja Das; Priyank Kalla; Florian Enescu,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Towards Efficient Oblivious Inference over Torus Fully Homomorphic Encryption,Jun Hashizume; Rei Ueno,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,FFE Coefficient Determination Based on Cross-Correlation for High-Speed Signal Transmission,Kento Takise; Yasushi Yuminaka,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Toward formal verification of masked cryptographic software under microarchitectural leakage,Reo Ono; Rei Ueno,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Side-Channel Attack on Unrolled Implementation of Trivium,Aymeric Hernandez; Soichiro Kobayashi; Rei Ueno; Yosuke Todo; Naofumi Homma,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Non-Line-of-Sight Imaging from Electromagnetic Leakage under Non-Orthogonal Illumination,Masaya Oishi; Taiki Kitazawa; Yuichi Hayashi; Hiroyuki Kubo,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,On the Probing Security of Encoding and Decoding Gadgets in Masked Cryptographic Implementation,Shohei Kiyozumi; Rei Ueno,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Differential Relaxation DAC Using Low-Pass and High-Pass Filters,Noa Kakinuma; Yasushi Yuminaka,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Quantum Analysis of Binary Finite State Machines for Distinguishing Sequences,Michal Nosal; Martin Lukac; Khaled El-Fakih; Shinobu Nagayama,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Mixed Radix Circuit Synthesis Studio: enabling design and verification of ternary VLSI+ circuits in the browser,Steven Bos; Sondre Bitubekk,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Design Method for Low-Offset Two-Stage Op-Amps and Comparators Using Output and Bias Stages Based on Input-Stage Half-Circuit,Kazumasa Arimura; Koichi Tanno,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,A Security Evaluation of Cache Systems with Countermeasures against Contention-based Attacks,Atsushi Maeda; Yosuke Todo; Rei Ueno,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Improving Gain and Linearity of a Folded Gilbert Cell Mixer for the 2.4-GHz Band,Kyohei Sota; Ryoichi Miyauchi; Tatsuji Matsuura; Akira Hyogo,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,Fundamental Study on Online Automatic Evaluation of Screen Information Leakage via Electromagnetic Emanations,Taiki Kitazawa; Yuichi Hayashi,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,A Study on the Realization of a Telemedicine System for Pacemakers,Minori Watanabe; Sakura Ideue; Ryoichi Miyauchi; Yutaka Fukuchi,Short Presentations and Posters,ulsi2026.txt
+35,2026,poster,A Study of the Effects of Non-Overlapping Clocks on Offset Voltage in Auto-Zero Amplifiers,Keisuke Kinoshita; Hiroshi Endoh; Ryoichi Miyauchi; Tatsuji Matsuura; Akira Hyogo,Short Presentations and Posters,ulsi2026.txt

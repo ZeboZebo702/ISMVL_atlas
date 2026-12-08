@@ -38,7 +38,7 @@ import math
 import random
 import sys
 
-from atlas_lib import (CONFIDENCE, DATA, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, WORK_KINDS, config, fold, load_yaml, name_key,
+from atlas_lib import (CONFIDENCE, DATA, DOCS, PROGRAMS, ROLE_KINDS, ROOT, TALK_KINDS, WORK_KINDS, config, fold, load_yaml, name_key,
                        name_parts, parse_program, title_key, workshops, write_json)
 
 
@@ -247,7 +247,7 @@ def layout(people, edges, old, recompute):
 
 def stamp_page(root, title, desc):
     """The page docs/index.html is the same in every atlas; only its title and description differ."""
-    page = root / "docs" / "index.html"
+    page = (root if root == DOCS or root.name == "docs" else root / "docs") / "index.html"   # a repository or its page folder
     html = page.read_text(encoding="utf-8")
     t = title.replace("&", "&amp;")
     html = re.sub(r"<title>.*?</title>", f"<title>{t}</title>", html, count=1)
@@ -386,8 +386,8 @@ def main():
         "edges": [[idx[a], idx[b], w] for (a, b), w in sorted(edges.items())],
         "groups": [n for _, n in sorted(comp.items(), key=lambda x: (-x[1], x[0]))],
     }
-    stamp_page(ROOT, f"{cfg['short']} Authors Atlas", f"Who wrote with whom at the {cfg['name']} ({cfg['short']}).")
-    out = ROOT / "docs" / "atlas.js"
+    stamp_page(DOCS, f"{cfg['short']} Authors Atlas", f"Who wrote with whom at the {cfg['name']} ({cfg['short']}).")
+    out = DOCS / "atlas.js"
     out.write_text("window.ATLAS = " + json.dumps(atlas, ensure_ascii=False, separators=(",", ":")) + ";\n",
                    encoding="utf-8")
 
@@ -432,7 +432,7 @@ def main():
                                **({"role": a["role"]} if a.get("role") else {})} for a in it["authors"]]}
                   for it in item_list],
     }
-    write_json(ROOT / "docs" / "exchange.json", exchange)
+    write_json(DOCS / "exchange.json", exchange)
 
     sizes = atlas["groups"]
     stats = {
