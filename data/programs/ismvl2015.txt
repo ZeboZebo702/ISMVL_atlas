@@ -1,0 +1,43 @@
+# ISMVL 2015
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Algebras and Algorithms | Matthew Valeriote {Matthew Valeriote Dblpggxdecj}
+Reversible Logic Synthesis via Biconditional Binary Decision Diagrams | Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}; Alessandro Littarru {Alessandro Littarru Dblpbghxfhgb}; Luca Gaetano Amarù {Luca Gaetano Amarù Dblpbcjxhhbj}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Online Testing for Three Fault Models in Reversible Circuits | Asif Nashiry {Asif Nashiry Dblphdxdghf}; Gite Gaurav Bhaskar {Gite Gaurav Bhaskar Dblpbghxfgjd}; Jacqueline E. Rice {Jacqueline E. Rice Dblpifxfeaj}
+An Efficient Reduction of Common Control Lines for Reversible Circuit Optimization | Arighna Deb {Arighna Deb Dblpbdaxebdc}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Debesh K. Das {Debesh K. Das Dblpdxdebeshkumardas}
+Quotient Structures of Non-Commutative Residuated Lattices | Michiro Kondo {Michiro Kondo Dblpecxdgbi}
+Cut-Down Operations on Bilattices | Thomas Macaulay Ferguson {Thomas Macaulay Ferguson Dblpbbfxghgh}
+Finding Hard Instances of Satisfiability in Lukasiewicz Logics | Miquel Bofill {Miquel Bofill Dblphixdfie}; Felip Manyà {Felip Manyà Dblpfaxeahf}; Amanda Vidal {Amanda Vidal Dblpbbixfjhj}; Mateu Villaret {Mateu Villaret Dblphfxdfbg}
+Design of a Compact Ternary Parallel Adder/Subtractor Circuit in Quantum Computing | Nusrat Jahan Lisa {Nusrat Jahan Lisa Dblpbfcxgicd}; Hafiz Md. Hasan Babu {Hafiz Md. Hasan Babu Dblpbbxghcg}
+An Examination of the NCV-/u1 > Quantum Library Based on Minimal Circuits | Arman Allahyari-Abhari {Arman Allahyari-Abhari Dblpbghxbbcd}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Formal Design of Galois-Field Arithmetic Circuits Based on Polynomial Ring Representation | Rei Ueno {Rei Ueno Dblpbehxhhff}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Yukihiro Sugawara {Yukihiro Sugawara Dblpbghxcibb}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+System for Automatic Generation of Parallel Multipliers over Galois Fields | Yukihiro Sugawara {Yukihiro Sugawara Dblpbghxcibb}; Rei Ueno {Rei Ueno Dblpbehxhhff}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Fredkin-Enabled Transformation-Based Reversible Logic Synthesis | Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}
+Single-Electron Transistor Based Implementation of NOT, Feynman, and Toffoli Gates | Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}
+Dynamic Template Matching with Mixed-Polarity Toffoli Gates | Md. Mazder Rahman {Md. Mazder Rahman Dblpfjxecid}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}
+Standard Completeness for Uninorm-Based Logics | Paolo Baldi {Paolo Baldi Dblpbbixaacf}; Agata Ciabattoni {Agata Ciabattoni Dblpeexghjg}
+Hereditarily Rigid Relations: Dedicated to Professor I.G. Rosenberg on the Occasion of His 80-th Birthday | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Lucien Haddad {Lucien Haddad Dblpcixghje}; Maurice Pouzet {Maurice Pouzet Dblpibxbecb}; Karsten Schölzel {Karsten Schölzel Dblpjgxhgie}
+Valuations in Nilpotent Minimum Logic | Pietro Codara {Pietro Codara Dblpdixgdgh}; Diego Valota {Diego Valota Dblpbbfxgccc}
+Contextuality Supplies the Magic for Quantum Computation | Mark Howard {Mark Howard Dblpajxgefe}; Joel Wallman {Joel Wallman Dblpeabxabjg}; Victor Veitch {Victor Veitch Dblpbghxfgfa}; Joseph Emerson {Joseph Emerson Dblpaixgadi}
+An RNS FFT Circuit Using LUT Cascades Based on a Modulo EVMDD | Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Hiroyuki Nakanishi {Hiroyuki Nakanishi Dblpidxgbfg}; Kazumasa Iwai {Kazumasa Iwai Dblpbeaxcbfb}
+Non-Binary Analog-to-Digital Converter Based on Amoeba-Inspired Neural Network | Uichi Ishida {Uichi Ishida Dblpbghxfibh}; Yusuke Yamazaki {Yusuke Yamazaki Dblpbghxfhce}; Takao Waho {Takao Waho Dblpddxedid}
+Early-Stage Operation-Skipping Scheme for Low-Power Stochastic Image Processors | Daisaku Katagiri {Daisaku Katagiri Dblpbfixahie}; Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+A Novel Weighted Hierarchical Adaptive Voting Ensemble Machine Learning Method for Breast Cancer Detection | Clemen Deng {Clemen Deng Dblpbghxfhcb}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Computation Time Reduction to Speed-up the Database Searching Process | Talal Bonny {Talal Bonny Dblpddxgib}; Bassel Soudan {Bassel Soudan Dblpdexfafb}
+Grading Evaluation Method in Character Drawing Study Support System | Ryuichi Murakami {Ryuichi Murakami Dblpbghxfggg}; Noriaki Muranaka {Noriaki Muranaka Dblpfcxcgag}
+Novel VLSI Architectures for Real-World Intelligent Systems | Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Contribution to the Study of Ternary Functions with a Bent Reed-Muller Spectrum | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Towards Fuzzy Partial Logic | Libor Behounek {Libor Behounek Dblpdhxeeje}; Vilém Novák {Vilém Novák Dblpjhxceja}
+Using SPIN to Check Nondeterministic Simulink Stateflow Models | Chikatoshi Yamada {Chikatoshi Yamada Dblpifxhda}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+Write-Operation Frequency Reduction for Nonvoratile Logic LSI with a Short Break-Even Time | Takeaki Akutsu {Takeaki Akutsu Dblpbghxfifi}; Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+A Multi-level Cell for STT-MRAM with Biaxial Magnetic Tunnel Junction | Aynaz Vatankhahghadim {Aynaz Vatankhahghadim Dblpbfcxahgj}; Ali Sheikholeslami {Ali Sheikholeslami Dblpfixgdga}
+A Reduction Method for the Number of Variables to Represent Index Generation Functions: s-Min Method | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Edge Reduction for EVMDDs to Speed Up Analysis of Multi-state Systems | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}; Theodore W. Manikas {Theodore W. Manikas Dblpbcxebfa}
+Belief Network Support via Decision Diagrams | Shawn Eastwood {Shawn Eastwood Dblpbffxedaa}; Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}
+Using QMDD in Numerical Methods for Solving Linear Differential Equations via Walsh Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+Bounded Bases of Strong Partial Clones | Victor Lagerkvist {Victor Lagerkvist Dblpbcjxfgdi}; Magnus Wahlström {Magnus Wahlström Dblpecxdbi}; Bruno Zanuttini {Bruno Zanuttini Dblpghxccid}
+Clones of Pivotally Decomposable Functions | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Bruno Teheux {Bruno Teheux Dblpbfxgegd}
+Lazy Clones and Essentially Minimal Groupoids | Hajime Machida {Hajime Machida Dblpgfxgffc}; Tamás Waldhauser {Tamás Waldhauser Dblpagxfcfa}
+Some Classes of Centralizing Monoids on a Three-Element Set | Martin Goldstern {Martin Goldstern Dblpajxedff}; Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}

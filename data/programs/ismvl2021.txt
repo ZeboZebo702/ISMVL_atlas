@@ -1,0 +1,39 @@
+# ISMVL 2021
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Construction of Ternary Plateaued Functions from Quadratic Forms for Ternary Bent Functions | Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Remarks on Particular Properties of Ternary Bent Functions and Construction Algorithms | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}
+Improvement in the Quality of Solutions of a Heuristic Linear Decomposer for Index Generation Functions | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Linear Decompositions for Multi-Valued Input Classification Functions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Symmetric Paraconsistent Quantum Logic | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Linear orthogonality spaces as a new approach to quantum logic | Kadir Emir {Kadir Emir Dblpcjgxbfbc}; David Kruml {David Kruml Dblpcdxdhia}; Jan Paseka {Jan Paseka Dblpcfxcdab}; Thomas Vetterlein {Thomas Vetterlein Dblpbhxbfhi}
+Quantales in Circuit Design | Patrik Eklund {Patrik Eklund Dblpehxgfjd}
+Notes on Avron's Self-extensional Four-valued Paradefinite Logic | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+A two-valued semantics for infectious logics | Yang Song {Yang Song Dblpcexeehaych}; Hitoshi Omori {Hitoshi Omori Dblpdgxijhg}; Satoshi Tojo {Satoshi Tojo Dblpcdxdhae}
+Centralising monoids with conservative majority operations as witnesses | Mike Behrisch {Mike Behrisch Dblpbbxbbehj}
+Hereditary rigidity, separation and density: In memory of Professor I.G. Rosenberg | Lucien Haddad {Lucien Haddad Dblpcixghje}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Maurice Pouzet {Maurice Pouzet Dblpibxbecb}; Hisayuki Tatsumi {Hisayuki Tatsumi Dblpgaxgbfi}
+Proof Systems for Gödel Logics with an Involution | Arnon Avron {Arnon Avron Dblpdfxdaba}
+Untruth, falsity and non-deterministic semantics | Hitoshi Omori {Hitoshi Omori Dblpdgxijhg}; Daniel Skurt {Daniel Skurt Dblpcagxdfaj}
+Multi-valued Decision Diagrams in Reliability Analysis of Consecutive k-out-of-(2k-1) Systems | Miroslav Kvassay {Miroslav Kvassay Dblpbdixchac}; Elena Zaitseva {Elena N. Zaitseva Dblpgfxfbfb}; Peter Sedlacek {Peter Sedlacek Dblpcefxicah}; Patrik Rusnak {Patrik Rusnak Dblpccdxjcie}
+Lessons Learnt in the Implementation of Quantum Circuit Simulation Using Decision Diagrams | Thomas Grurl {Thomas Grurl Dblpchjxidhg}; Jürgen Fuß {Jürgen Fuß Dblpiaxbacgf}; Robert Wille {Robert Wille Dblpjixbhee}
+Binary, Multi-Valued and Quantum Board and Computer Games to Teach Synthesis of Classical and Quantum Logic Circuits | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Kyle Liu {Kyle Liu Dblpcjgxcaei}
+Ternary Toffoli-type Reversible Gates: Control Alternatives and Quantum Models | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Descending Order Transformation-based Synthesis of MVL Reversible Circuits | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}
+On Distinguishing Sequences of Several Classes of Reversible Finite State Machines | Martin Lukac {Martin Lukac Dblphhxfaic}; Khaled El-Fakih {Khaled El-Fakih Dblpidxbagc}
+Quantum Algorithm for Machine Learning and Circuit Design Based on Optimization of Ternary - Input, Binary-Output Kronecker-Reed-Muller Forms | Maggie Bao {Maggie Bao Dblpcjgxbgca}; Cole Powers {Cole Powers Dblpcjgxbfid}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+A New Approach to Machine Learning Based on Functional Decomposition of Multi -Valued Functions | Saad Al-Askaar {Saad Al-Askaar Dblpcjgxbjea}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Hierarchical Subspace Learning for Dimensionality Reduction to Improve Classification Accuracy in Large Data Sets | Parisa Abdolrahim Poorheravi {Parisa Abdolrahim Poorheravi Dblpchfxibid}; Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}
+A High-Throughput Detection Circuit based on 2q+1-Valued Deep Neural Networks | Naoto Soga {Naoto Soga Dblpchbxgddc}; Ryosuke Kuramochi {Ryosuke Kuramochi Dblpcfcxhhjh}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
+A Design Method for Multiclass Classifiers | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Yuto Horikawa {Yuto Horikawa Dblpcicxjeeg}; Yukihiro Iguchi {Yukihiro Iguchi Dblpcjxdech}
+A Formal Approach to Identifying Hardware Trojans in Cryptographic Hardware | Akira Ito {Akira Ito Dblpejxghdgyc}; Rei Ueno {Rei Ueno Dblpbehxhhff}; Naofumi Homma {Naofumi Homma Dblphcxgjj}
+An FPGA Implementation of 4×4 Arbiter PUF | Can Aknesil {Can Aknesil Dblpcjgxbfej}; Elena Dubrova {Elena Dubrova Dblpiexfifg}
+A Pragmatic Quaternary FPGA Implemented with Floating Gate Memories | Ayokunle Fadamiro {Ayokunle Fadamiro Dblpcgixbjdj}; Pouyan Rezaie {Pouyan Rezaie Dblpcgixbjff}; Spencer K. Millican {Spencer K. Millican Dblpbcdxigdf}; Christoper B. Harris {Christoper B. Harris Dblpcjgxbgdb}
+MTMR-SNQM: Multi-Tunnel Magnetoresistance Spintronic Non-volatile Quaternary Memory | Abdolah Amirany {Abdolah Amirany Dblpcigxcjji}; Mohammad Hossein Moaiyeri {Mohammad Hossein Moaiyeri Dblpeexchbg}; Kian Jafari {Kian Jafari Dblpcbxjbif}
+Synthesis of Asymptotically Optimal Adders for Multiple-Valued Logic | Philipp Niemann {Philipp Niemann Dblpbdbxgjahyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+A Practical Implementation of the Ternary Logic Using Memristors and MOSFETs | Jeonggyu Yang {Jeonggyu Yang Dblpcifxbdbh}; Hyundong Lee {Hyundong Lee Dblpccexfjgf}; Jaehoon Jeong {Jaehoon Jeong Dblpdbcxbada}; Taehak Kim {Taehak Kim Dblpcjgxbadf}; Sin-Hyung Lee {Sin-Hyung Lee Dblpcjgxbhjj}; Taigon Song {Taigon Song Dblpacxjgbc}
+An Optimal Design Methodology of Ternary Logic in Iso-device Ternary CMOS | JongHyun Ko {JongHyun Ko Dblpcjgxbgie}; KwanWoo Park {KwanWoo Park Dblpcadxhcgbyb}; Suhyeong Yong {Suhyeong Yong Dblpcjgxbgag}; TaeGam Jeong {TaeGam Jeong Dblpcjgxbibc}; Taehak Kim {Taehak Kim Dblpcjgxbadf}; Taigon Song {Taigon Song Dblpacxjgbc}
+Efficient PAM-4 Data Transmission with Closed Eye Using Symbol Distribution Estimation | Yosuke Iijima {Yosuke Iijima Dblpefxfie}; Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}
+A multi-level cascaded delta-sigma modulator with reduced quantization noise leakage | Takao Waho {Takao Waho Dblpddxedid}; Tomoaki Koizumi {Tomoaki Koizumi Dblpcjgxbbde}; Hitoshi Hayashi {Hitoshi Hayashi Dblpfjxdijh}
+Quantum Motions and Emotions for a Humanoid Robot Actor | Richard Deng {Richard Deng Dblpcjgxbfii}; Yuchen Huang {Yuchen Huang Dblpbiaxcgba}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}

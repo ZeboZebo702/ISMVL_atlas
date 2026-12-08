@@ -1,0 +1,68 @@
+# All ISMVL symposia (IEEE International Symposium on Multiple-Valued Logic), held every year since
+# 1971 (ISMVL 1971 = 1st, ISMVL 1978 = 8th, ISMVL 2026 = 56th).
+#
+# n        number of the symposium
+# year     year it took place
+# dates    dates of the symposium
+# place    city and country
+# web      where dates and place were read: the dblp record of the proceedings (https://dblp.org/db/conf/ismvl/)
+# program  the file in data/programs/ with its papers ("" = not added yet: dblp has no papers of 1971-1977
+#          and 1979-1989, so these symposia are named here but their papers are not in the atlas yet)
+# checked  true when dates and place were read on the proceedings' record
+
+- {n: 1, year: 1971, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 2, year: 1972, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 3, year: 1973, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 4, year: 1974, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 5, year: 1975, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 6, year: 1976, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 7, year: 1977, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 8, year: 1978, dates: "", place: "Rosemont, Illinois, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1978.txt", checked: true}
+- {n: 9, year: 1979, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 10, year: 1980, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 11, year: 1981, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 12, year: 1982, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 13, year: 1983, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 14, year: 1984, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 15, year: 1985, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 16, year: 1986, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 17, year: 1987, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 18, year: 1988, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 19, year: 1989, dates: "", place: "", web: "", program: "", checked: false}
+- {n: 20, year: 1990, dates: "May 23-25, 1990", place: "Charlotte, NC, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1990.txt", checked: true}
+- {n: 21, year: 1991, dates: "May 26-29, 1991", place: "Victoria, BC, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1991.txt", checked: true}
+- {n: 22, year: 1992, dates: "May 27-29, 1992", place: "Sendai, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1992.txt", checked: true}
+- {n: 23, year: 1993, dates: "May 24-27, 1993", place: "Sacramento, California, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1993.txt", checked: true}
+- {n: 24, year: 1994, dates: "May 25-27, 1994", place: "Boston, Massachusetts, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1994.txt", checked: true}
+- {n: 25, year: 1995, dates: "May 23-25, 1995", place: "Bloomington, Indiana, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1995.txt", checked: true}
+- {n: 26, year: 1996, dates: "May 29-31, 1996", place: "Santiago de Compostela, Spain", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1996.txt", checked: true}
+- {n: 27, year: 1997, dates: "May 28-30, 1997", place: "Antigonish, Nova Scotia, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1997.txt", checked: true}
+- {n: 28, year: 1998, dates: "May 27-29, 1998", place: "Fukuoka, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1998.txt", checked: true}
+- {n: 29, year: 1999, dates: "May 20-22, 1999", place: "Freiburg im Breisgau, Germany", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl1999.txt", checked: true}
+- {n: 30, year: 2000, dates: "May 23-25, 2000", place: "Portland, Oregon, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2000.txt", checked: true}
+- {n: 31, year: 2001, dates: "May 22-24, 2001", place: "Warsaw, Poland", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2001.txt", checked: true}
+- {n: 32, year: 2002, dates: "May 15-18, 2002", place: "Boston, Massachusetts, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2002.txt", checked: true}
+- {n: 33, year: 2003, dates: "May 16-19, 2003", place: "Tokyo, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2003.txt", checked: true}
+- {n: 34, year: 2004, dates: "May 19-22, 2004", place: "Toronto, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2004.txt", checked: true}
+- {n: 35, year: 2005, dates: "May 18-21, 2005", place: "Calgary, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2005.txt", checked: true}
+- {n: 36, year: 2006, dates: "May 17-20, 2006", place: "Singapore", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2006.txt", checked: true}
+- {n: 37, year: 2007, dates: "May 13-16, 2007", place: "Oslo, Norway", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2007.txt", checked: true}
+- {n: 38, year: 2008, dates: "May 22-23, 2008", place: "Dallas, Texas, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2008.txt", checked: true}
+- {n: 39, year: 2009, dates: "May 21-23, 2009", place: "Naha, Okinawa, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2009.txt", checked: true}
+- {n: 40, year: 2010, dates: "May 26-28, 2010", place: "Barcelona, Spain", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2010.txt", checked: true}
+- {n: 41, year: 2011, dates: "May 23-25, 2011", place: "Tuusula, Finland", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2011.txt", checked: true}
+- {n: 42, year: 2012, dates: "May 14-16, 2012", place: "Victoria, BC, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2012.txt", checked: true}
+- {n: 43, year: 2013, dates: "May 22-24, 2013", place: "Toyama, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2013.txt", checked: true}
+- {n: 44, year: 2014, dates: "May 19-21, 2014", place: "Bremen, Germany", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2014.txt", checked: true}
+- {n: 45, year: 2015, dates: "May 18-20, 2015", place: "Waterloo, ON, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2015.txt", checked: true}
+- {n: 46, year: 2016, dates: "May 18-20, 2016", place: "Sapporo, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2016.txt", checked: true}
+- {n: 47, year: 2017, dates: "May 22-24, 2017", place: "Novi Sad, Serbia", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2017.txt", checked: true}
+- {n: 48, year: 2018, dates: "May 16-18, 2018", place: "Linz, Austria", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2018.txt", checked: true}
+- {n: 49, year: 2019, dates: "May 21-23, 2019", place: "Fredericton, NB, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2019.txt", checked: true}
+- {n: 50, year: 2020, dates: "November 9-11, 2020", place: "Miyazaki, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2020.txt", checked: true}
+- {n: 51, year: 2021, dates: "May 25-27, 2021", place: "Nur-Sultan, Kazakhstan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2021.txt", checked: true}
+- {n: 52, year: 2022, dates: "May 18-20, 2022", place: "Dallas, TX, USA", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2022.txt", checked: true}
+- {n: 53, year: 2023, dates: "May 22-24, 2023", place: "Matsue, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2023.txt", checked: true}
+- {n: 54, year: 2024, dates: "May 28-30, 2024", place: "Brno, Czech Republic", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2024.txt", checked: true}
+- {n: 55, year: 2025, dates: "June 5-6, 2025", place: "Montreal, QC, Canada", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2025.txt", checked: true}
+- {n: 56, year: 2026, dates: "May 19-21, 2026", place: "Sendai, Japan", web: "https://dblp.org/db/conf/ismvl/", program: "ismvl2026.txt", checked: true}

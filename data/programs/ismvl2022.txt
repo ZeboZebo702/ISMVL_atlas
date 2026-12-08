@@ -1,0 +1,35 @@
+# ISMVL 2022
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Quantum Multiple Valued Kernel Circuits | Aviraj Sinha {Aviraj Sinha Dblpdbaxeaec}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Polynomial-Time Formal Verification of Adder Circuits for Multiple-Valued Logic | Philipp Niemann {Philipp Niemann Dblpbdbxgjahyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+A Convenient Implementation of the Ternary Logic: Using Anti-Ambipolar Transistors and PMOS Based on Printed Carbon Nanotubes | Jongbeom Kim {Jongbeom Kim Dblpcgexccji}; Yeji Kim {Yeji Kim Dblpbidxjjeh}; Hyundong Lee {Hyundong Lee Dblpccexfjgf}; Jihyeong Yun {Jihyeong Yun Dblpdcdxcdch}; Hyeseung Jang {Hyeseung Jang Dblpdcdxbiad}; Huijeen Jin {Huijeen Jin Dblpdcdxceid}; Juhee Park {Juhee Park Dblpcgaxgfhi}; Bongjun Kim {Bongjun Kim Dblpcbxhbjf}; Taigon Song {Taigon Song Dblpacxjgbc}
+Ternary Competitive to Binary: A Novel Implementation of Ternary Logic Using Depletion-mode and Conventional MOSFETs | Hyundong Lee {Hyundong Lee Dblpccexfjgf}; Hyeseung Jang {Hyeseung Jang Dblpdcdxbiad}; Jihyeong Yun {Jihyeong Yun Dblpdcdxcdch}; Huijeen Jin {Huijeen Jin Dblpdcdxceid}; Jongbeom Kim {Jongbeom Kim Dblpcgexccji}; Yeji Kim {Yeji Kim Dblpbidxjjeh}; Taigon Song {Taigon Song Dblpacxjgbc}
+Quantum Algorithm for Maximum Satisfiability | Abdirahman Alasow {Abdirahman Alasow Dblpdcdxceia}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Nearest Neighbor Mapping of Quantum Circuits to Two-Dimensional Hexagonal Qubit Architecture | Kamalika Datta {Kamalika Datta Dblpcexbbbgb}; Abhoy Kole {Abhoy Kole Dblpbgdxjiie}; Indranil Sengupta {Indranil Sengupta Dblpabxfbdfyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Communication Trade Offs in Intermediate Qudit Circuits | Andrew Litteken {Andrew Litteken Dblpcifxfhid}; Jonathan M. Baker {Jonathan M. Baker Dblpcdexjbed}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+Construction of Ternary Bent Functions From Ternary Linear Functions | Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}
+On new Properties of the Maiorana-McFarland Ternary Bent Functions | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}
+Centralizing Monoids, Majority Operations and the Słupecki Clone | Hajime Machida {Hajime Machida Dblpgfxgffc}
+Weak bases for Boolean relational clones revisited | Mike Behrisch {Mike Behrisch Dblpbbxbbehj}
+Bent-based Realization of a Class of Ternary Plateaued Functions | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}
+Current Challenges in Infinite-Domain Constraint Satisfaction: Dilemmas of the Infinite Sheep | Michael Pinsker {Michael Pinsker Dblpefxbedd}
+Constructions of Kleene lattices | Ivan Chajda {Ivan Chajda Dblpegxeecj}; Helmut Länger {Helmut Länger Dblpdcxbha}; Jan Paseka {Jan Paseka Dblpcfxcdab}
+An Algebraic Approach Towards the Fine-Grained Complexity of Graph Coloring Problems | Ambroise Baril {Ambroise Baril Dblpcjbxhcji}; Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Victor Lagerkvist {Victor Lagerkvist Dblpbcjxfgdi}
+Falsification-aware Semantics for Description Logics | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Non-Deterministic Many-Valued Modal Logic | Thomas Macaulay Ferguson {Thomas Macaulay Ferguson Dblpbbfxghgh}
+Characteristic Vectors of Reversible Boolean Functions with Threshold Components | Andrea Karalic {Andrea Karalic Dblpdcdxbjfc}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}; Hristina Suknjaja {Hristina Suknjaja Dblpdcdxbihg}
+Falsification-aware Twist Structures in Description Logic | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+On the Sensitivity of Boolean and Multiple-Valued Symmetric Functions | Jon T. Butler {Jon T. Butler Dblpefxbcj}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Liberating classical negation from falsity conditions | Damián Szmuc {Damián Enrique Szmuc Dblpcedxdiea}; Hitoshi Omori {Hitoshi Omori Dblpdgxijhg}
+Haack meets Herzberger and Priest | Hitoshi Omori {Hitoshi Omori Dblpdgxijhg}; Jonas Rafael Becker Arenhart {Jonas Rafael Becker Arenhart Dblpbbgxgaag}
+Approximate memory-based logic synthesis of index generation functions using linear decomposition | Tomasz Mazurkiewicz {Tomasz Mazurkiewicz Dblpcehxacjh}
+LUT Cascade Realization of Threshold Functions and Its Application to Implementation of Ternary Weight Neural Networks | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Optimizations of Ternary Generative Adversarial Networks | Kennichi Nakamura {Kennichi Nakamura Dblpdcdxcbfg}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
+On Decision Diagrams for Maximally Asymmetric Functions | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Two-Dimensional Symbol Mapping for Evaluating Multi-Valued Data Transmission Quality | Yosuke Iijima {Yosuke Iijima Dblpefxfie}; Kazuharu Nakajima {Kazuharu Nakajima Dblpdcdxccjh}; Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}
+A Method To Generate Rules From Examples | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Fast Interface with Ensemble Ternary Neural Network | Ryota Kayanoma {Ryota Kayanoma Dblpdcdxcegd}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
+Phase & Power in Genomic Harmonic Analysis | Micah Thornton {Micah Thornton Dblpbdjxhbfi}

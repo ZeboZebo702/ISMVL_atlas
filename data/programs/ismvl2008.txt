@@ -1,0 +1,47 @@
+# ISMVL 2008
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+EDA to the Rescue of the Silicon Roadmap | Thomas W. Williams {Thomas W. Williams Dblpbbxecge}
+A Mature Methodology for Implementing Multi-Valued Logic in Silicon | Mark H. Nodine {Mark H. Nodine Dblpbdxcfge}; Craig M. Files {Craig M. Files Dblpggxbejf}
+Design of High-Performance Quaternary Adders Based on Output-Generator Sharing | Hirokatsu Shirahama {Hirokatsu Shirahama Dblpicxgidj}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Vth-Variation Compensation of Multiple-Valued Current-Mode Circuit Using TMR Devices | Akihiro Hirosaki {Akihiro Hirosaki Dblpeexgecc}; Masatomo Miura {Masatomo Miura Dblpjjxcjgf}; Atsushi Matsumoto {Atsushi Matsumoto Dblpihxbbg}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Time-Domain Pre-Emphasis Techniques for Equalization of Multiple-Valued Data | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Yasunori Takahashi {Yasunori Takahashi Dblpfixcbia}
+Betweenness, Metrics and Entropies in Lattices | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+On Maximal Hyperclones on {0, 1} - A New Approach | Hajime Machida {Hajime Machida Dblpgfxgffc}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}
+Majority and Other Polynomials in Minimal Clones | Hajime Machida {Hajime Machida Dblpgfxgffc}; Tamás Waldhauser {Tamás Waldhauser Dblpagxfcfa}
+Comparative Study by Solving the Test Compaction Problem | Doina Logofatu {Doina Logofatu Dblpicxcecj}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Representations of Two-Variable Elementary Functions Using EVMDDs and their Applications to Function Generators | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+On the Complexity of Classification Functions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+MDD with Added Null-Value and All-Value Edges | Craig M. Files {Craig M. Files Dblpggxbejf}; Mark H. Nodine {Mark H. Nodine Dblpbdxcfge}
+High-Speed Timing Verification Scheme Using Delay Tables for a Large-Scaled Multiple-Valued Current-Mode Circuit | Tasuku Nagai {Tasuku Nagai Dblpidxgdcd}; Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Permutations under Spectral Transforms | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+On Fixed Points and Cycles in the Reed Muller Domain | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Suzana Stojkovic {Suzana Stojkovic Dblpiaxeijj}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+A Galois Field Approach to Modelling Gene Expression Regulation | Hosam A. Aleem {Hosam A. Aleem Dblphhxeedb}; Ferda Mavituna {Ferda Mavituna Dblphjxcjgb}; David H. Green {David H. Green Dblpaixgbdj}
+On the Influence of Boolean Encodings in SAT-Based ATPG for Path Delay Faults | Stephan Eggersglüß {Stephan Eggersglüß Dblpfaxgfaj}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Deciding the Satisfiability of Propositional Formulas in Finitely-Valued Signed Logics | Victor Chepoi {Victor Chepoi Dblpcxvictorchepoi}; Nadia Creignou {Nadia Creignou Dblphaxfjhf}; Miki Hermann {Miki Hermann Dblphxmikihermann}; Gernot Salzer {Gernot Salzer Dblpsxgernotsalzer}
+Encoding Max-CSP into Partial Max-SAT | Josep Argelich {Josep Argelich Dblpdhxcjbc}; Alba Cabiscol {Alba Cabiscol Dblpgixbgie}; Inês Lynce {Inês Lynce Dblpjexddjj}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+High-Level Design of Multiple-Valued Arithmetic Circuits Based on Arithmetic Description Language | Yuki Watanabe {Yuki Watanabe Dblpiexecaj}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Semirigid Equivalence Relations on a Finite Set | Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Maurice Pouzet {Maurice Pouzet Dblpibxbecb}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}; Hisayuki Tatsumi {Hisayuki Tatsumi Dblpgaxgbfi}
+Foundations of Higher Radix Numeric Computation | David W. Matula {David W. Matula Dblpggxcbha}
+Minimization of Quaternary Galois Field Sum of Products Expression for Multi-Output Quaternary Logic Function Using Quaternary Galois Field Decision Diagram | Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}; Nafisa K. Siddika {Nafisa K. Siddika Dblpjhxebeb}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+A Qualitative Modal Representation of Quantum Register Transformations | Andrea Masini {Andrea Masini Dblpfbxbffe}; Luca Viganò {Luca Viganò Dblpjdxcchd}; Margherita Zorzi {Margherita Zorzi Dblpbcxebhh}
+On the Data Structure Metrics of Quantum Multiple-Valued Decision Diagrams | David Y. Feinstein {David Y. Feinstein Dblpiexcccd}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+Superposed Quantum State Initialization Using Disjoint Prime Implicants (SQUID) | David J. Rosenbaum {David J. Rosenbaum Dblpiixgjef}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Generalized Modus Ponens Based on Linguistic Modifiers in a Symbolic Multi-Valued Framework | Saoussen Bel Hadj Kacem {Saoussen Bel Hadj Kacem Dblpacxgdad}; Amel Borgi {Amel Borgi Dblpifxdbbc}; Khaled Ghédira {Khaled Ghédira Dblpaixfgf}
+Soft Computing Methods for Prediction of Replication Origins in Caudoviruses | Raul Cruz-Cano {Raul Cruz-Cano Dblpdcxeggi}; Igor N. Aizenberg {Igor N. Aizenberg Dblpeexgghi}
+Default Reasoning with Imperfect Information in Multivalued Logics | Daniel Stamate {Daniel Stamate Dblpejxdfde}
+Classification of Fastest Quaternary Linearly Independent Arithmetic Transforms | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cheng Fu {Cheng Fu Dblpejxchfjyb}
+A 3/7-Level Mixed-Mode Algorithmic Analog-to-Digital Converter | Kazuki Akutagawa {Kazuki Akutagawa Dblpccxdeei}; Kazuya Machida {Kazuya Machida Dblpahxgafe}; Takao Waho {Takao Waho Dblpddxedid}
+Fine-Grain Multiple-Valued Reconfigurable VLSI Using Universal-Literal-Based Cells | Nobuaki Okada {Nobuaki Okada Dblpehxfbdb}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Multiple Valued Logic Using 3-State Quantum Dot Gate FETs | John A. Chandy {John A. Chandy Dblpcxjohnachandy}; Faquir C. Jain {Faquir C. Jain Dblpbgxchah}
+Projective Measurement-Based Logic Synthesis of Quantum Circuits | Martin Lukac {Martin Lukac Dblphhxfaic}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Multiple-Valued Logic Memory System Design Using Nanoscale Electrochemical Cells | Theodore W. Manikas {Theodore W. Manikas Dblpbcxebfa}; Dale Teeters {Dale Teeters Dblpehxgae}
+Quantum Logic Implementation of Unary Arithmetic Operations | Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}; David W. Matula {David W. Matula Dblpggxcbha}; Laura Spenner {Laura Spenner Dblpajxcigf}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+Reversible Realization of Quaternary Decoder, Multiplexer, and Demultiplexer Circuits | Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}
+Exact Synthesis of Elementary Quantum Gate Circuits for Reversible Functions with Don't Cares | Daniel Große {Daniel Große Dblpgixhfi}; Robert Wille {Robert Wille Dblpjixbhee}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+RevLib: An Online Resource for Reversible Functions and Reversible Circuits | Robert Wille {Robert Wille Dblpjixbhee}; Daniel Große {Daniel Große Dblpgixhfi}; Lisa Teuber {Lisa Teuber Dblpejxbcab}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Properties and Computational Algorithm for Fastest Quaternary Linearly Independent Transforms | Cicilia C. Lozano {Cicilia C. Lozano Dblpcdxccaf}; Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}
+Hybrid Reed-Muller Haar Transform and its Application in Reduction the Spectral Representations of Logic Functions | Susanna Minasyan {Susanna Minasyan Dblpjcxeffi}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}; Karen O. Egiazarian {Karen O. Egiazarian Dblpexkoegiazarian}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Remarks on Bandwidth and Regularities in Functions on Finite Non-Abelian Groups | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}

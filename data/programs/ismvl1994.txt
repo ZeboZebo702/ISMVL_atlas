@@ -1,0 +1,55 @@
+# ISMVL 1994
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Digital Circuit Verification Using Partially-Ordered State Models | Carl-Johan H. Seger {Carl-Johan H. Seger Dblpfixbhfb}; Randal E. Bryant {Randal E. Bryant Dblpbxrebryant}
+CML Current Mode Full Adders for 2.5-V Power Supply | A. Kazeminejad {A. Kazeminejad Dblpjexgdh}; Keivan Navi {Keivan Navi Dblpdixddaj}; Daniel Etiemble {Daniel Etiemble Dblphgxfhag}
+Quaternary Multiplier Circuit | Wei-Shang Chu {Wei-Shang Chu Dblpeaxdhaj}; K. Wayne Current {K. Wayne Current Dblpdixdfbc}
+Multiple-Valued Current-Mode MOS Integrated Circuits Based on Dual-Rail Source-Coupled Logic | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Performance of CMOS Current Mode Full Adders | Keivan Navi {Keivan Navi Dblpdixddaj}; A. Kazeminejad {A. Kazeminejad Dblpjexgdh}; Daniel Etiemble {Daniel Etiemble Dblphgxfhag}
+Synthesis of Multi-Variable MVL Funtions Using Hybrid Mode CMOS Logic | Yeong-Jar Chang {Yeong-Jar Chang Dblpihxefja}; Chung-Len Lee {Chung-Len Lee Dblpacxcgjf}
+Algebraic Division for Multilevel Logic Synthesis of Multi-Valued Logic Circuits | Hui Min Wang {Hui Min Wang Dblpaexdaej}; Chung-Len Lee {Chung-Len Lee Dblpacxcgjfyb}; Jwu E. Chen {Jwu E. Chen Dblpajxchbi}
+A Multiple-Valued Logic Synthesis Using the Kleenean Coefficients | Yutaka Hata {Yutaka Hata Dblpaaxeidg}; Kazuharu Yamato {Kazuharu Yamato Dblpbgxcgfb}
+Decomposition-Based Synthesis of Multiple-Valued Functions for Threshold Logic Network Realization | Gamal H. Abdel-Hamid {Gamal H. Abdel-Hamid Dblpdjxfahd}; Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}
+Efficient Graph Based Representation of Multi-Valued Functions with an Application to Genetic Algorithms | Bernd Becker {Bernd Becker Dblpbxberndbecker}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Multiple-Valued Logic Operations with Universal Literals | Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Calculation of Reed-Muller-Fourier Coefficients of Multiple-Valued Functions through Multiple-Place Decision Diagrams | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Spectral Transformation of Multiple-Valued Decision Diagrams | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+A Design Method for Look-up Table Type FPGA by Pseudo-Kronecker Expansion | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Lattices of Resolution Logics | Zbigniew Stachniak {Zbigniew Stachniak Dblpdcxebid}
+Computing Prime Implicants/Implicates for Regular Logics | Anavai Ramesh {Anavai Ramesh Dblpbgxdffa}; Neil V. Murray {Neil V. Murray Dblpmxneilvmurray}
+Minimization for Kleene-Stone Logic Functions | Noboru Takagi {Noboru Takagi Dblpffxbgc}; Kyoichi Nakashima {Kyoichi Nakashima Dblpibxbaea}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+Parallel Processing of Fuzzy Inferences | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Javier Cañas {Javier Cañas Dblpcdfxeahb}; Raúl Monge {Raúl Monge Dblpejxiicj}; Luis Salinas {Luis Salinas Dblpdaxdhbi}; Manuel Gómez {Manuel Gómez Dblpahxbadj}
+On Scheduling in Multiprocessor Systems Using Fuzzy Logic | Alireza Kaviani {Alireza Kaviani Dblpchxeeag}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+A Filed Programmable Analog Array for Continuous, Fuzzy, and Multi-Valued Logic Applications | Edmund Pierzchala {Edmund Pierzchala Dblpcexhbg}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Stan Grygiel {Stan Grygiel Dblpacxbbbf}
+Multi-Peak Resonant Tunneling Diodes Based Fuzzifiers | Hao Tang {Hao Tang Dblpahxfhfb}; Hung Chang Lin {Hung Chang Lin Dblphaxbcda}; Sen Jung Wei {Sen Jung Wei Dblpcbxcgig}
+Enumeration of Function and Bases of Three-Valued Set Logic under compositions with Boolean Functions | János Demetrovics {János Demetrovics Dblpjfxcebd}; Corina Reischer {Corina Reischer Dblpchxbadc}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Ivan Stojmenovic {Ivan Stojmenovic Dblpsxivanstojmenovic}
+Searching for Complete Functions over E(3) with Small Radii | Feb J. Cabrasawan {Feb J. Cabrasawan Dblpbixfceb}; T. C. Wesselkamper {T. C. Wesselkamper Dblpagxbaeh}
+Completeness Criteria in Many-Valued Set Logic under Compositions with Boolean Functions | Ivan Stojmenovic {Ivan Stojmenovic Dblpsxivanstojmenovic}
+The Completeness Problem on the Product of Algebras of Finite-Valued Logic | Boris A. Romov {Boris A. Romov Dblpfixgjif}
+Resonant Tunneling Diodes for Multi-Valued Digital Applications | H. C. Lin {H. C. Lin Dblpdixfcja}
+Interband-Tunneling III-V Semiconductor Structures for Multiple-Valued Literal and Arithmetic Functions | Lutz J. Micheel {Lutz J. Micheel Dblphexfheh}; Hans L. Hartnagel {Hans L. Hartnagel Dblpgbxcbgj}; Wallace T. Anderson {Wallace T. Anderson Dblpcbxcdhj}; Stephen W. Kirchoefer {Stephen W. Kirchoefer Dblpbgxbjha}; Nicolas A. Papanicolaou {Nicolas A. Papanicolaou Dblpchxdaee}
+Design of Wave-Parallel Computing Circuits for Densely Connected Architectures | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Design of Multiwave Computing Circuits Based on a Modle of Integrated Opto-Electronic Devices | Yukio Watanabe {Yukio Watanabe Dblpeixgjbi}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Design of Multiple-Valued Linear Digital Circuits for Highly Parallel k-Ary Operations | Masami Nakajima {Masami Nakajima Dblpaaxgafj}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Design of Multiplex Interconnection Networks for Massively Parallel Computing Systems | Takashi Takimoto {Takashi Takimoto Dblpddxedbb}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Efficient Deduction in Many-Valued Logics | Reiner Hähnle {Reiner Hähnle Dblphxreinerhahnle}
+The Satisfiability Problem in Multiple-Valued Horn Formulae | Gonzalo Escalada-Imaz {Gonzalo Escalada-Imaz Dblpgixdhgb}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+Approximating Propositional Calculi by Finite-Valued Logics | Matthias Baaz {Matthias Baaz Dblpdcxcadb}; Richard Zach {Richard Zach Dblpbfxggei}
+On T-Quantifiers and S-Quantifiers | Helmut Thiele {Helmut Thiele Dblpjjxgebj}
+An Algebraic Method to Decide the Deduction Problem in Many-Valued Propositional Calculus | Jin-Zhao Wu {Jin-Zhao Wu Dblpggxceg}; Hong-Yan Tan {Hong-Yan Tan Dblpdcxeia}
+Soft Computing Perspective | Elie Sanchez {Elie Sanchez Dblpghxdidb}
+Full Sensitivity and Test Generation for Multiple-Valued Logic Circuits | Elena Dubrova {Elena Dubrova Dblpiexfifg}; Dilian Gurov {Dilian Gurov Dblpehxbcdh}; Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}
+Complete Test Set for Multiple-Valued Logic Networks | Hui Min Wang {Hui Min Wang Dblpaexdaej}; Chung-Len Lee {Chung-Len Lee Dblpacxcgjfyb}; Jwu E. Chen {Jwu E. Chen Dblpajxchbi}
+Design of Fault-Tolerant Cellular Arrays on Multiple-Valued Logic | Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}; Yutaka Hata {Yutaka Hata Dblpaaxeidg}; Kazuharu Yamato {Kazuharu Yamato Dblpbgxcgfb}
+Hereditary Clones of Mulitple Valued Logic Algebra | Grant Pogosyan {Grant Pogosyan Dblpgfxbfib}; Akihiro Nozaki {Akihiro Nozaki Dblpjcxbghg}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Many-Valued Generalizations of Two Finite Intervals in Post's Lattice | Graham C. Denham {Graham C. Denham Dblpjexdeg}
+Several Remarks on Algebraic Entropy | Corina Reischer {Corina Reischer Dblpchxbadc}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Ivan Stojmenovic {Ivan Stojmenovic Dblpsxivanstojmenovic}
+Identification of Linear Ternary Logic Functions and Its Algorithms | Benchu Fei {Benchu Fei Dblpfhxfaac}; Qinghua Hong {Qinghua Hong Dblpcixdhcf}; Gongli Zhang {Gongli Zhang Dblpabxbebi}
+Knot Automata | Louis H. Kauffman {Louis H. Kauffman Dblpgfxhfi}
+Multiple-Valued-Input TANT Networks | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Malgorzata Chrzanowska-Jeske {Malgorzata Chrzanowska-Jeske Dblpdcxdgic}
+Multiple-Valued Combinational Circuits with Feedback | Jon T. Butler {Jon T. Butler Dblpefxbcj}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+On Multiple-Valued Separable Unordered Codes | Yasunori Nagata {Yasunori Nagata Dblpacxcehi}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+A Weak Propositional Calculus for Signal Processing with Thresholds | George Epstein {George Epstein Dblpacxdgha}
+A Four-Valued Logic and Switch-Level Differences | Mou Hu {Mou Hu Dblpjfxcjhc}

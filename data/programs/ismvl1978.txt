@@ -1,0 +1,49 @@
+# ISMVL 1978
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+A tri-state logic family | Stephen C. Crist {Stephen C. Crist Dblpajxihe}
+TTL circuits for a 4-valued bus a way to reduce package and interconnections | Daniel Etiemble {Daniel Etiemble Dblphgxfhag}
+Logic design of multi-valued I2L logic circuits | Edward J. McCluskey {Edward J. McCluskey Dblpmxedwardjmccluskey}
+Some I2L circuits for multiple-valued logic | James H. Pugsley {James H. Pugsley Dblpjhxfceg}; Charles B. Silio Jr. {Charles B. Silio Jr. Dblpefxiab}
+On the synthesis of multivalued circuits using principally binary elements | José Luis Huertas {José Luis Huertas Dblphxjoseluishuertas}; José I. Acha {José I. Acha Dblpdcxjbd}; L. Macias {L. Macias Dblpcjjxabgg}
+A suggested approach to computer arithmetic for designers of multi-valued logic processors | Daniel E. Atkins {Daniel E. Atkins Dblpcjxfdfh}
+Special-purpose ternary computer for digital filtering | Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}; Hisamitsu Hoshi {Hisamitsu Hoshi Dblpcjixjdhf}
+Design and implementation of a non-binary code for byte-organized memory with binary and quaternary logics | Tich T. Dao {Tich T. Dao Dblpeexgfch}
+An application of multiple-valued logic to a design of programmable logic arrays | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+A simulataneous analog/ternary converter | Majid A. H. Abdul-Karim {Majid A. H. Abdul-Karim Dblpbebxiehd}; N. E. Berbat {N. E. Berbat Dblpcjjxabhc}
+Two typical representation theorems for symmetrical Heyting algebras of order n | Luisa Iturrioz {Luisa Iturrioz Dblpaixbcde}
+De Morgan Algebras - completeness and recursion | Louis H. Kauffman {Louis H. Kauffman Dblpgfxhfi}
+On the compactification and enumeration of distinct fuzzy switching functions | Abraham Kandel {Abraham Kandel Dblpgdxgbc}
+Fuzzy four-valued logic for inconsistency and uncertainty | Mark E. Stickel {Mark E. Stickel Dblpeexdehc}
+Four-valued threshold logic full adder circuit implementations | K. Wayne Current {K. Wayne Current Dblpdixdfbc}; Douglas A. Mow {Douglas A. Mow Dblpcaxeabe}
+The modular complexity of a tree structured higher radix multiplier | James R. Armstrong {James R. Armstrong Dblpjaxgcch}
+Addition in signed digit number systems | Marc Davio {Marc Davio Dblpajxfbeh}; Jean-Pierre Deschamps {Jean-Pierre Deschamps Dblpebxecdg}
+A simultaneous, radix four, I2L multiplier mechanized via repeated addition | Adit D. Singh {Adit D. Singh Dblpsxaditdsingh}; James R. Armstrong {James R. Armstrong Dblpjaxgcch}
+The arithmetic properties of certain number systems | Malcolm H. Steward {Malcolm H. Steward Dblpcjixjebc}
+Digital calculus: ss | Samuel C. Lee {Samuel C. Lee Dblphjxdgbh}; Yousef M. Ajabnoor {Yousef M. Ajabnoor Dblpcjjxaabg}
+Completeness problems for switching circuits constructed from delayed gates | Louise Martin {Louise Martin Dblphexgbgd}; Corina Reischer {Corina Reischer Dblpchxbadc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Complex spectral logic | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Use of an infinite-valued propositional calculus in a document retrieval system | John R. Miller {John R. Miller Dblpbixhadc}
+Mathematical properties of Boolean transformations | Ytzhak H. Levendel {Ytzhak H. Levendel Dblpffxdihe}; Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+Optimization of multivalued decision algorithms | André Thayse {André Thayse Dblpgdxcibd}; Marc Davio {Marc Davio Dblpajxfbeh}; Jean-Pierre Deschamps {Jean-Pierre Deschamps Dblpebxecdg}
+Parallel and serial decompositions of multi-valued sequential machines | T. C. Yang {T. C. Yang Dblpcexiecj}; Anthony S. Wojcik {Anthony S. Wojcik Dblpjixbcgd}
+Applications of multivalued threshold logic in large-scale-intergrated, digital signal processing circuits | K. Wayne Current {K. Wayne Current Dblpdixdfbc}; Douglas A. Mow {Douglas A. Mow Dblpcaxeabe}
+Iterative realization of multivalued logic systems | Vason P. Srini {Vason P. Srini Dblpdjxefeg}
+Determination of the fittest number of truth-values and canonical forms of logical functions for a many-valued axiom set by a computer | Motinori Goto {Motinori Goto Dblpcjixjgcf}; Shinji Kao {Shinji Kao Dblpcjixjhjg}; Tomoko Ninomiya {Tomoko Ninomiya Dblphdxddcg}
+Vector representation of switching and three-valued functions | Ytzhak H. Levendel {Ytzhak H. Levendel Dblpffxdihe}; Melvin A. Breuer {Melvin A. Breuer Dblpbxmelvinabreuer}
+Decomposition of multiple-valued logic functions | Jürgen Fricke {Jürgen Fricke Dblpcjixjgja}
+Theory and design of multivalued memory elements | José Luis Huertas {José Luis Huertas Dblphxjoseluishuertas}; José I. Acha {José I. Acha Dblpdcxjbd}; G. Sanchez Gomez {G. Sanchez Gomez Dblpcjixjjaa}
+A ternary J - K memory | Majid A. H. Abdul-Karim {Majid A. H. Abdul-Karim Dblpbebxiehd}
+A behavioral model and triggering modes for MVL R-flops | Michael S. Wills {Michael S. Wills Dblpcjixjjfj}
+Generalized finite Post algebras | Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}; T. C. Wesselkamper {T. C. Wesselkamper Dblpagxbaeh}
+Prefilters over an arbitrary Boolean Algebra | Ira Howard Sack {Ira Howard Sack Dblpcjixjfje}
+Automated generation of models and counterexamples and its application to open questions in Ternary Boolean algebra | Steve Winker {Steve Winker Dblpjgxdac}; Larry Wos {Larry Wos Dblpwxlarrywos}
+A summary of investigations into three and four valued logics | George Epstein {George Epstein Dblpacxdgha}
+A proposed interpretation of lukasiewicz's four-valued system of modal logic | Stanley J. Krolikoski {Stanley J. Krolikoski Dblpbejxgahf}
+A new aspect of Some Post algebras | Serge Perrine {Serge Perrine Dblpcjixjigc}
+Analysis of computing protection structures by means of multi-valued logic systems | Ladislav J. Kohout {Ladislav J. Kohout Dblpjixfce}
+The B-ternary logic and its applications to the detection of hazards in combinational switching circuits | Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+Possibility theory: As a means for modeling computer security and protection | David Rine {David C. Rine Dblpegxich}
+Fault secure multiple-valued logic networks | James E. Smith {James E. Smith Dblpbhxbjih}; Jean-Pierre Dussault {Jean-Pierre Dussault Dblpgexgfaa}

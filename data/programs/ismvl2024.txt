@@ -1,0 +1,35 @@
+# ISMVL 2024
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Orderly Majority Functions with their Relation to Minimal Clones | Hajime Machida {Hajime Machida Dblpgfxgffc}
+Weak Bases for All Maximal Clones | Mike Behrisch {Mike Behrisch Dblpbbxbbehj}
+Relational Characterization of Multilevel Threshold Functions | Andrea Ðurdevic {Andrea Ðurdevic Dblpdiexgaaf}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}
+Equalization for Compensation of Intersymbol Relationship of Multi-Valued Signaling Using Two-Dimensional Symbol Mapping | Yosuke Iijima {Yosuke Iijima Dblpefxfie}; Atsunori Okada {Atsunori Okada Dblpdicxcfca}; Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}
+Specialized Waveform Equalization Techniques for Multi-Valued Data Transmission | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Hayate Hasegawa {Hayate Hasegawa Dblpdiexfhid}; Nagito Ishida {Nagito Ishida Dblpdiexgbej}; Yosuke Iijima {Yosuke Iijima Dblpefxfie}
+A Study of the Haar Spectra of Ternary Bent Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}
+Increasing Degree of Ternary Bent Functions | Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}
+Error-Tolerant Quantized Neural Network Based on Non-Weighted Arithmetic | Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Ken Asano {Ken Asano Dblpdfaxccei}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Signal processing with delta-sigma modulated bitstreams for artificial neurons | Akihisa Koyama {Akihisa Koyama Dblpdfaxcbif}; Takao Waho {Takao Waho Dblpddxedid}; Hitoshi Hayashi {Hitoshi Hayashi Dblpfjxdijh}
+Approximate Synthesis for Classification Functions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+A Proposal of Equivalence Classes in Maximally Asymmetric Functions and Their Application to Benchmark Generation | Rie Kometani {Rie Kometani Dblpdiexfjjg}; Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Martin Lukac {Martin Lukac Dblphhxfaic}; Masato Inagi {Masato Inagi Dblpidxfhfg}; Shin'ichi Wakabayashi {Shin'ichi Wakabayashi Dblpdaxbfhg}
+Ternary Function Classification Using Machine Learning | Martin Lukac {Martin Lukac Dblphhxfaic}; Krzysztof Podlaski {Krzysztof Podlaski Dblpbccxhgeg}; Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+An Epistemic Logic without K/B Operators | Yang Song {Yang Song Dblpcexeeha}; Satoshi Tojo {Satoshi Tojo Dblpcdxdhae}
+Counterexample Sufficiency in Modifications to Strict-Tolerant Logics | Jitka Kadleciková {Jitka Kadleciková Dblpdiexfhje}; Thomas Macaulay Ferguson {Thomas Macaulay Ferguson Dblpbbfxghgh}
+Relevance implication and orthomodular posets | Kadir Emir {Kadir Emir Dblpcjgxbfbc}; Jan Paseka {Jan Paseka Dblpcfxcdab}
+A Framework for the Design and Realization of Alternative Superconducting Quantum Architectures | Jagatheesan Kunasaikaran {Jagatheesan Kunasaikaran Dblpdehxcffg}; Kevin Mato {Kevin Mato Dblpddexchgg}; Robert Wille {Robert Wille Dblpjixbhee}
+QSweep: Pulse-Optimal Single-Qudit Synthesis | Ed Younis {Ed Younis Dblpcjgxadbg}; Noah Goss {Noah Goss Dblpdgdxbabf}
+Qudit non-Clifford interleaved benchmarking | David Amaro-Alcalá {David Amaro-Alcalá Dblpdiexfjgf}; Barry C. Sanders {Barry C. Sanders Dblpgbxegbe}; Hubert de Guise {Hubert de Guise Dblpdiexfedd}
+Equivalence between varieties of Post algebras with a distinguished automorphism and pth root rings | Blanca Fernanda López Martinolich {Blanca Fernanda López Martinolich Dblpagxjjbe}
+L-fuzzy relations on residuated lattices | Michiro Kondo {Michiro Kondo Dblpecxdgbi}
+An Improved Lower Bound on the Gate Count of Toffoli-Based Reversible Logic Circuits | Takashi Hirayama {Takashi Hirayama Dblpbdxbfhd}; Ryo Endo {Ryo Endo Dblpbcaxceje}; Katsuhisa Yamanaka {Katsuhisa Yamanaka Dblpehxbgbe}
+QuCode: A Novel Conceptual Description of Quantum Algorithms | Hrithik Ketineni {Hrithik Ketineni Dblpddjxhfai}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+On NP-Complete Search Problems on Finite Algebras | Bernardo Rossi {Bernardo Rossi Dblpdiexfhaj}; Erhard Aichinger {Erhard Aichinger Dblphdxgajh}
+A Tableau Calculus for Non-Clausal Regular MaxSAT | Jordi Coll {Jordi Coll Dblpbfcxcjch}; Chu Min Li {Chu Min Li Dblpdfxfcdj}; Felip Manyà {Felip Manyà Dblpfaxeahf}; Elifnaz Yangin {Elifnaz Yangin Dblpdfjxhbhc}
+Efficient Computation of Logic Derivatives Using Multi-valued Decision Diagrams | Michal Mrena {Michal Mrena Dblpcjixggdj}; Miroslav Kvassay {Miroslav Kvassay Dblpbdixchac}
+Polynomial Formal Verification of Multi-Valued Logic Circuits within Constant Cutwidth Architectures | Mohamed A. Nadeem {Mohamed A. Nadeem Dblpdcfxbfbj}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+A Weight Ternary Ensemble Vision Transformer Toward Memory Size Reduction | Ryota Kayanoma {Ryota Kayanoma Dblpdcdxcegd}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
+A Photonic Physically Unclonable Function's Resilience to Multiple-Valued Machine Learning Attacks | Jessie M. Henderson {Jessie M. Henderson Dblpdaixabid}; Elena R. Henderson {Elena R. Henderson Dblpddexbhii}; Clayton A. Harper {Clayton A. Harper Dblpcjexccad}; Hiva Shahoei {Hiva Shahoei Dblpcibxaeei}; William V. Oxford {William V. Oxford Dblpbjfxadgc}; Eric C. Larson {Eric C. Larson Dblpccxecih}; Duncan L. MacFarlane {Duncan L. MacFarlane Dblpghxjcci}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Random Forest and K-Means Clustering Algorithms to Classify of 18F-Florbetapir Brain PET | Alexa Bootherstone {Alexa Bootherstone Dblpdiexfibi}; Louis Lee {Louis Lee Dblpbbjxjcde}; Liam Cristant {Liam Cristant Dblpdiexgcbe}; Phillip H. Kuo {Phillip H. Kuo Dblpciaxcige}; Carlos Uribe {Carlos Uribe Dblpjgxhiga}; Sandra E. Black {Sandra E. Black Dblpcixfega}; Katherine Zukotynski {Katherine Zukotynski Dblpdiexfgfg}; Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}
+Approach to Recommend Tourist Spots for Foreigners Visiting Himeji City | Ahamad Izzat Hamizan Bin Abu Talib {Ahamad Izzat Hamizan Bin Abu Talib Dblpdiexffid}; Teijiro Isokawa {Teijiro Isokawa Dblpbexedj}; Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}

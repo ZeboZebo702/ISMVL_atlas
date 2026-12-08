@@ -1,0 +1,56 @@
+# ISMVL 2001
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Algebras for Hazard Detection | Janusz A. Brzozowski {Janusz A. Brzozowski Dblpbxjabrzozowski}; Zoltán Ésik {Zoltán Ésik Dblpexzoltanesik}; Y. Iland {Y. Iland Dblphixdiab}
+A New Improved Cost-Table-Based Technique for Synthesis of 4-Valued Unary Functions Implemented Using Current-Mode CMOS Circuits | Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}; Abdullah Al-Mutawa {Abdullah Al-Mutawa Dblpbdxdcfa}
+Dual-Rail Multiple-Valued Current-Mode VLSI with Biasing Current Sources | Tsukasa Ike {Tsukasa Ike Dblpbixcaic}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Realization of NMAX and NMIN Functions with Multi-Valued Voltage Comparators | Motoi Inaba {Motoi Inaba Dblpajxcbgd}; Koichi Tanno {Koichi Tanno Dblpbixfbie}; Okihiko Ishizuka {Okihiko Ishizuka Dblpedxbgea}
+An Application of Multiple-Valued Logic to Test Case Generation for Software System Functional Testing | Mou Hu {Mou Hu Dblpjfxcjhc}
+Spectral Techniques in Binary and Multiple-Valued Switching Theory | Mark G. Karpovsky {Mark G. Karpovsky Dblpgcxbeed}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Tunnelling Diode Technology | Werner Prost {Werner Prost Dblpjbxjje}; Uwe Auer {Uwe Auer Dblpcicxjiag}; Franz-Josef Tegude {Franz-Josef Tegude Dblpbcxfacc}; Christian Pacha {Christian Pacha Dblpfhxifj}; Karl Goser {Karl Goser Dblpdaxghia}; Rainer Duschl {Rainer Duschl Dblpbhxbhhg}; K. Eberl {K. Eberl Dblpjhxfib}; O. Schmidt {O. Schmidt Dblpjgxcbif}
+Power Efficient Inter-Module Communication for Digit-Serial DSP Architectures in Deep-Submicron Technology | Imed Ben Dhaou {Imed Ben Dhaou Dblpiixdib}; Elena Dubrova {Elena Dubrova Dblpiexfifg}; Hannu Tenhunen {Hannu Tenhunen Dblpgixffff}
+A 4-Digit CMOS Quaternary to Analog Converter with Current Switch and Neuron MOS Down Literal Circuit | Sung Il Han {Sung Il Han Dblpcbxfiig}; Young Hee Choi {Young Hee Choi Dblpjcxbfaj}; Heung See Kim {Heung See Kim Dblpgjxdega}
+On Some Classes of Fuzzy Information Relations | Anna Maria Radzikowska {Anna Maria Radzikowska Dblprxamradzikowska}; Etienne E. Kerre {Etienne E. Kerre Dblphdxfjae}
+On Complete Residuated Many-Valued Logics with T-Norm Conjunction | Francesc Esteva {Francesc Esteva Dblpeaxdfid}; Lluís Godo {Lluís Godo Dblpbfxiab}
+A Three-Valued D-Flip-Flop and Shift Register Using Multiple-Junction Surface Tunnel Transistors | Tetsuya Uemura {Tetsuya Uemura Dblpgfxgabb}; Toshio Baba {Toshio Baba Dblpjcxgjii}
+Flash Analog-to-Digital Converter Using Resonant-Tunneling Multiple-Valued Circuits | Takao Waho {Takao Waho Dblpddxedid}; Kazufumi Hattori {Kazufumi Hattori Dblpcfxgdic}; Y. Takamatsu {Y. Takamatsu Dblpahxdce}
+The Use of Arithmetic Operators in a Self-Restored Current-Mode CMOS Multiple-Valued Logic Design Architecture | H. Teng {H. Teng Dblpgixcfcb}; R. Bolton {R. Bolton Dblpdaxghdh}
+Evaluation of Inconsistency in a 2-Way Fuzzy Adaptive System Using Shadowed Sets | Evren Gürkan {Evren Gürkan Dblpaaxdbbi}; Aydan M. Erkmen {Aydan M. Erkmen Dblpedxbccd}; Ismet Erkmen {Ismet Erkmen Dblphgxfcid}
+Identification of Incompletely Specified Fuzzy Unate Logic Function | Hiroaki Kikuchi {Hiroaki Kikuchi Dblpjaxefai}
+Representation Theorems and the Semantics of (Semi)Lattice-Based Logics | Viorica Sofronie-Stokkermans {Viorica Sofronie-Stokkermans Dblpsxvioricasofroniestokkermans}
+Complexity of Many-Valued Logics | Reiner Hähnle {Reiner Hähnle Dblphxreinerhahnle}
+Exploiting Polarity in Multiple-Valued Inference Systems | Zbigniew Stachniak {Zbigniew Stachniak Dblpdcxebid}
+Multiple-Valued Galois Field S/D Trees for GFSOP Minimization and Their Complexity | Anas Al-Rabadi {Anas Al-Rabadi Dblpegxegei}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Multiple-Valued Mask-Programmable Logic Array Using One-Transistor Universal-Literal Circuits | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}; Katsuhiko Shimabukuro {Katsuhiko Shimabukuro Dblphjxfcca}; Chotei Zukeran {Chotei Zukeran Dblpbcjxfacd}
+Decomposition of Multi-Valued Functions into Min- and Max-Gates | Christian Lang {Christian Lang Dblphcxcbgiyb}; Bernd Steinbach {Bernd Steinbach Dblpjgxbage}
+Cut-Elimination in a Sequents-of-Relations Calculus for Gödel Logic | Matthias Baaz {Matthias Baaz Dblpdcxcadb}; Agata Ciabattoni {Agata Ciabattoni Dblpeexghjg}; Christian G. Fermüller {Christian G. Fermüller Dblpfxcgfermuller}
+Model Checking with Multi-Valued Temporal Logics | Marsha Chechik {Marsha Chechik Dblpcxmarshachechik}; Steve M. Easterbrook {Steve M. Easterbrook Dblpexsmeasterbrook}; Benet Devereux {Benet Devereux Dblpejxchhc}
+Automated Reasoning with Ordinary Assertions and Default Assumptions | Dirk Van Heule {Dirk Van Heule Dblpdgxdbhf}; Albert Hoogewijs {Albert Hoogewijs Dblpgexeaaf}
+Information Theory Method for Flexible Network Synthesis | V. Cheushev {V. Cheushev Dblpchxgafa}; Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Joanna Kolodziejczyk {Joanna Kolodziejczyk Dblphcxdifi}
+Compact SOP Representations for Multiple-Output Functions: An Encoding Method Using Multiple-Valued Logic | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Two-Stage Exact Detection of Symmetrics | Anna M. Tomaszewska {Anna M. Tomaszewska Dblpdixefhg}; Piotr Dziurzanski {Piotr Dziurzanski Dblpbaxbcfb}; Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}
+A Modular Reduction of Regular Logic to Classical Logic | Ramón Béjar {Ramón Béjar Dblpdbxcgh}; Reiner Hähnle {Reiner Hähnle Dblphxreinerhahnle}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+Hypersequents as a Uniform Framework for Urquhart's C, MTL and Related Logics | Agata Ciabattoni {Agata Ciabattoni Dblpeexghjg}; Christian G. Fermüller {Christian G. Fermüller Dblpfxcgfermuller}
+Polynomial-Time Algorithms for Verification of Some Properties of k-Valued Functions Represented by Polynomials | S. Selezneva {S. Selezneva Dblpgjxdgda}
+Challenge of a Multiple-Valued Technology in Recent Deep-Submicron VLSI | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+A Model of Reaction-Diffusion Cellular Automata for Massively Parallel Molecular Computing | Masahiko Hiratsuka {Masahiko Hiratsuka Dblpagxgjhi}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Synthesis of Multiple-Valued Arithmetic Circuits Using Evolutionary Graph Generation | Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+An Axiomatization of Generalized Entropy of Partitions | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Szymon Jaroszewicz {Szymon Jaroszewicz Dblpebxfijh}
+Many Valued Paraconsistent Logic | C. Morgan {C. Morgan Dblpbbxfbdj}
+On Logical Fiberings and Decomposition of Many-Valued Operations: A Brief Survey | Jochen Pfalzgraf {Jochen Pfalzgraf Dblpghxeihf}
+Relations between Clones and Full Monoids | Hajime Machida {Hajime Machida Dblpgfxgffc}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Classical Gentzen-Type Methods in Propositional Many-Valued Logics | Arnon Avron {Arnon Avron Dblpdfxdaba}
+Selection of Efficient Re-Ordering Heuristics for MDD Construction | Frank Schmiedle {Frank Schmiedle Dblpdaxdgbi}; Wolfgang Günther {Wolfgang Günther Dblpgjxecebyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Bit-Level and Word-Level Polynomial Expressions for Functions in Fibonacci Interconnection Topologies | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}; Karen O. Egiazarian {Karen O. Egiazarian Dblpexkoegiazarian}
+Design of Haar Wavelet Transforms and Haar Spectral Transform Decision Diagrams for Multiple-Valued Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+A Set Theory within Fuzzy Logic | Petr Hájek {Petr Hájek Dblphfxddfe}; Zuzana Haniková {Zuzana Haniková Dblpejxciec}
+On a Kleenean Extension of Fuzzy Measure | Tomoyuki Araki {Tomoyuki Araki Dblpehxhjc}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}; F. Yamamoto {F. Yamamoto Dblpdcxeadd}
+On axiomatic characterisations of fuzzy approximation operators II. The rough fuzzy set based case | Helmut Thiele {Helmut Thiele Dblpjjxgebj}
+A Functional Manipulation for Improving Tolerance against Multiple-Valued Weight Faults of Feedforward Neural Networks | Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}; Yasuyuki Taniguchi {Yasuyuki Taniguchi Dblpjexgdbi}; Nobuyuki Matsui {Nobuyuki Matsui Dblpehxgbae}
+Logics Circuit Diagnosis by Using Neural Networks | Hisayuki Tatsumi {Hisayuki Tatsumi Dblpgaxgbfi}; Yasuyuki Murai {Yasuyuki Murai Dblpfhxejae}; Shinji Tokumasu {Shinji Tokumasu Dblpadxcigc}
+The Designing and Training of a Fuzzy Neural Hamming Classifier | Q. Hua {Q. Hua Dblpaixbdei}; Q.-L. Zhen {Q.-L. Zhen Dblphhxdchb}
+Weierstrass Approximations by Lukasiewicz Formulas with One Quantified Variable | Stefano Aguzzoli {Stefano Aguzzoli Dblpbhxfbcb}; Daniele Mundici {Daniele Mundici Dblpmxdanielemundici}
+Composing Submonads | Patrik Eklund {Patrik Eklund Dblpehxgfjd}; Maria A. Galán {Maria A. Galán Dblpgxmagalang}; Jesús Medina {Jesús Medina Dblpjixdeac}; Manuel Ojeda-Aciego {Manuel Ojeda-Aciego Dblpjaxbfd}; Agustín Valverde {Agustín Valverde Dblpbixbgjj}
+A Method of Uncertainty Reasoning by Using Information | Jun Ma {Jun Ma Dblpjbxeiefyc}; Jun Liu {Jun Liu Dblpjfxdhdgyb}; Yang Xu {Yang Xu Dblpgbxdjagyb}

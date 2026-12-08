@@ -1,0 +1,46 @@
+# ISMVL 2025
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Probabilistic computing utilizing stochastic spintronic devices | Shunsuke Fukami {Shunsuke Fukami Dblpccxbacih}
+Implementation of an MRAM-Based Edge AI Hardware with a Fine-Grained Power-Gating Technique | Tomohiro Yoneda {Tomohiro Yoneda Dblpddxfaca}; Yasuhiro Takako {Yasuhiro Takako Dblpeajxdchg}; Akira Tamakoshi {Akira Tamakoshi Dblpbggxgjce}; Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Daisuke Suzuki {Daisuke Suzuki Dblpeixgbji}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Intelligent Power-Gating Technique with Quick Wake-Up/Sleep Functionality for Spintronics-Based Edge Computing Hardware | Fangcen Zhong {Fangcen Zhong Dblpdfcxjide}; Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Enhanced Simulated Bifurcation for MIMO Detection | Ryan Seah {Ryan Seah Dblpdfixhfai}; Tingting Zhang {Tingting Zhang Dblpicxfeef}; Warren J. Gross {Warren J. Gross Dblpbfxiga}
+Multi-Valued Models for Intuitionistic Logic | Alexander Sakharov {Alexander Sakharov Dblpgcxeihg}
+On Many-Valued Modal Probabilistic Logics | Ondrej Majer {Ondrej Majer Dblpdcxigjg}; Igor Sedlár {Igor Sedlár Dblpbcexjcjb}
+A Predicate Variant of Two-Layered Many-Valued Probability Logic | Libor Behounek {Libor Behounek Dblpdhxeeje}
+A Complete Tableau Calculus for Signed MaxSAT | Jordi Coll {Jordi Coll Dblpbfcxcjch}; Chu Min Li {Chu Min Li Dblpdfxfcdj}; Felip Manyà {Felip Manyà Dblpfaxeahf}; Elifnaz Yangin {Elifnaz Yangin Dblpdfjxhbhc}
+Contributions of K. C. Smith in Applications of Multiple-Valued Logic | Zeljko Zilic {Zeljko Zilic Dblphfxbfig}
+Memories of K. C. Smith: Analog Computing, Multiple-Valued Logic and Machine Learning | Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}
+Hardware-Compatible U-Net for Low-Dose PET Reconstruction | Eric-Khang Dao {Eric-Khang Dao Dblpeajxdaia}; Katherine Zukotynski {Katherine Zukotynski Dblpdiexfgfg}; Sandra E. Black {Sandra E. Black Dblpcixfega}; Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}
+Energy-Efficient Automated Seizure Detection in Wearable/Implantable BCIs: Motivations, Methods, and Example Implementation | Alireza Dabbaghian {Alireza Dabbaghian Dblpcbcxbgfg}; Hossein Kassiri {Hossein Kassiri Dblpbfgxeide}
+Delta-sigma modulated noise-shaping bitstreams for multilayer perceptron | Takao Waho {Takao Waho Dblpddxedid}; Akihisa Koyama {Akihisa Koyama Dblpdfaxcbif}; Hitoshi Hayashi {Hitoshi Hayashi Dblpfjxdijh}
+Analog CMOS Spiking Neural Network for Time-Series Signal Recognition | Shigeo Sato {Shigeo Sato Dblpfdxcabd}; Satoshi Moriya {Satoshi Moriya Dblpcacxgchh}; Masaya Ishikawa {Masaya Ishikawa Dblpbijxeddi}; Hideaki Yamamoto {Hideaki Yamamoto Dblpdgxihih}
+An FPGA-based rapid-prototyping platform for spintronics-based edge-computing hardware | Daisuke Suzuki {Daisuke Suzuki Dblpeixgbji}; Akira Tamakoshi {Akira Tamakoshi Dblpbggxgjce}; Tomohiro Yoneda {Tomohiro Yoneda Dblpddxfaca}; Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Yasuhiro Takako {Yasuhiro Takako Dblpeajxdchg}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Simulation and Evaluation of Asynchronous Circuits in Extreme Edge Environments | Masashi Imai {Masashi Imai Dblpfdxfdjf}
+Generating Hamiltonians with Known Minimum Energy Based on Ground-State Spin Logic for Probabilistic-Bit-Based Simulated Annealing | Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Binarization and Classification of RGB Images | Tagir Nukenov {Tagir Nukenov Dblpeajxdhgh}; Kamila Abdiyeva {Kamila Abdiyeva Dblpbgdxbifc}; Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Martin Lukac {Martin Lukac Dblphhxfaic}
+MUSIC Spectra Using Cayley Graphs of Multiple-Valued Signals | Aviraj Sinha {Aviraj Sinha Dblpdbaxeaec}; Darrell L. Young {Darrell L. Young Dblpbecxdeec}; Eric C. Larson {Eric C. Larson Dblpccxecih}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+REBEL-6: A 32-trit balanced ternary instruction set architecture with R2R compiler pipeline for C | Steven Bos {Steven Bos Dblpcgdxdfja}; Vetle Bodahl {Vetle Bodahl Dblpeajxdbfa}; Ole Christian Moholth {Ole Christian Moholth Dblpcdixfddb}; Henning Gundersen {Henning Gundersen Dblpdexccac}
+Reducing the Cost of Clifford+T Quantum Gates | Takehiro Ishioka {Takehiro Ishioka Dblpeajxddee}; Martin Lukac {Martin Lukac Dblphhxfaic}; Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}
+Realizing 4-input Functions with the Minimum Toffoli Gate Count | Shigeru Yamashita {Shigeru Yamashita Dblpiexihi}; Takashi Horiyama {Takashi Horiyama Dblpihxfdbb}; Norihito Yasuda {Norihito Yasuda Dblpebxcjcb}; Tatsuya Nakao {Tatsuya Nakao Dblpeajxdhhc}
+A Novel Data Representation Towards Efficient FPGA-based Quantum Computer Simulation | Haruhiko Hasegawa {Haruhiko Hasegawa Dblpeajxdeei}; Masayuki Shimoda {Masayuki Shimoda Dblpcagxjbge}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}; Takefumi Miyoshi {Takefumi Miyoshi Dblpbcxdije}
+Modeling and Simulation of Multiple-Valued and Nonlinear Quantum Photonic Components | Joshua Ange {Joshua Ange Dblpeajxdfch}; Mason Tuller {Mason Tuller Dblpeajxdege}; Jessie M. Henderson {Jessie M. Henderson Dblpdaixabid}; Elena R. Henderson {Elena R. Henderson Dblpddexbhii}; Bradley A. Moores {Bradley A. Moores Dblpeajxdiec}; Duncan L. MacFarlane {Duncan L. MacFarlane Dblpghxjcci}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Hybrid Fingerprinting for Effective Detection of Cloned Neural Networks | Can Aknesil {Can Aknesil Dblpcjgxbfej}; Elena Dubrova {Elena Dubrova Dblpiexfifg}; Niklas Lindskog {Niklas Lindskog Dblpchbxggib}; Jakob Sternby {Jakob Sternby Dblpchxdhfh}; Håkan Englund {Håkan Englund Dblphcxechj}
+Decompressing Dilithium's Public Key with Fewer Signatures Using Side Channel Analysis | Ruize Wang {Ruize Wang Dblpcfexaigh}; Joel Gärtner {Joel Gärtner Dblpddgxfija}; Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Is Your Chip Leaking Secrets via RF Signals? | Yanning Ji {Yanning Ji Dblpdddxihhh}; Elena Dubrova {Elena Dubrova Dblpiexfifg}; Ruize Wang {Ruize Wang Dblpcfexaigh}
+Solving AES-SAT Using Side-Channel Hints: A Practical Assessment | Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Representation of Rotation Symmetric Multiple-Valued Functions Using Decision Diagrams | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}; Martin Lukac {Martin Lukac Dblphhxfaic}
+Linear Transformations for Iterative Reduction of Variables | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Normal Forms and Decompositions of Monotone Ternary Functions | Klaus Schneider {Klaus Schneider Dblpbiaxdcddyb}; Nadine Kercher {Nadine Kercher Dblpdgcxbhfe}
+Additive Decomposition of Bent Functions | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}
+Multi-Input MAGIC Synthesis and Verification for In-Memory Computing Design | Saeideh Nabipour {Saeideh Nabipour Dblpchaxaibd}; Kamalika Datta {Kamalika Datta Dblpcexbbbgb}; Lennart Weingarten {Lennart Weingarten Dblpdeixdfjj}; Abhoy Kole {Abhoy Kole Dblpbgdxjiie}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+All minimal clones generated by {0, 1}-valued majority operations on a five-element set | Mike Behrisch {Mike Behrisch Dblpbbxbbehj}; Edith Vargas-García {Edith Vargas-García Dblpbjexghcd}; Andreas Wachtel {Andreas Wachtel Dblpbgcxfbgc}
+On 2-valued Majority Functions with their Relation to Minimal Clones | Hajime Machida {Hajime Machida Dblpgfxgffc}
+Foulis m-semilattices and their modules | Michal Botur {Michal Botur Dblpffxdafa}; Jan Paseka {Jan Paseka Dblpcfxcdab}; Milan Lekár {Milan Lekár Dblpeajxdacj}
+Cut Elimination and Normalization in Intermediate Connexive Logics | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Normalization Theorem for Extended Intuitionistic Belnap-Dunn Logic | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+On the Contributions to Multiple-Valued Logic by Prof. Kenneth C. Smith | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+Multi-Valued Data Transmission System Using Mild Waveform Shaping Based on Multi-Dimensional Symbol Mapping | Yosuke Iijima {Yosuke Iijima Dblpefxfie}; Atsunori Okada {Atsunori Okada Dblpdicxcfca}; Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}
+Visualization of the Waveform Shaping Effect of Higher-order FFEs Using Multi-Valued Symbol Mapping | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Ryou Andachi {Ryou Andachi Dblpeajxdbig}; Haohao Zhang {Haohao Zhang Dblpbjaxjaai}; Yosuke Iijima {Yosuke Iijima Dblpefxfie}

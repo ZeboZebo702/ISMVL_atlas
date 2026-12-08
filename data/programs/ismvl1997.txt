@@ -1,0 +1,46 @@
+# ISMVL 1997
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Recent Developments in DNA-Computing | D. Rooß {D. Rooß Dblpeexfcce}
+Decomposition of Multiple-Valued Relations  | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}; Lech Józwiak {Lech Józwiak Dblpahxfada}; Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}; Stan Grygiel {Stan Grygiel Dblpacxbbbf}; Miroslawa Nowicka {Miroslawa Nowicka Dblpdixejhi}; Rahul Malvi {Rahul Malvi Dblpfdxfghc}; Zhi Wang {Zhi Wang Dblpjfxgfed}; Jin S. Zhang {Jin S. Zhang Dblpghxbffa}
+Finding Composition Trees for Multiple-Valued Functions | Elena Dubrova {Elena Dubrova Dblpiexfifg}; Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}; Bernhard von Stengel {Bernhard von Stengel Dblpjfxehhe}
+Functional Decomposition of MVL Functions Using Multi-Valued Decision Diagrams | Craig M. Files {Craig M. Files Dblpggxbejf}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Application of Resonant-Tunneling Quaternary Quantizer to Ultrahigh-Speed A/D Converter | Takao Waho {Takao Waho Dblpddxedid}; Masafumi Yamamoto {Masafumi Yamamoto Dblphfxbehj}
+Multiple-Junction Surface Tunnel Transistors for Multiple-Valued Logic Circuits  | Toshio Baba {Toshio Baba Dblpjcxgjii}; Tetsuya Uemura {Tetsuya Uemura Dblpgfxgabb}
+Enzyme Transistor Circuits for Biomolecular Computing | Masahiko Hiratsuka {Masahiko Hiratsuka Dblpagxgjhi}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Comparison of the Worst and Best Sum-of-Products Expressions for Multiple-Valued Functions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Fast Algorithm for Minimizing Reed-Muller Expansions of Systems of Incompletely Specified MVL Functions | Arkadij Zakrevskij {Arkadij Zakrevskij Dblpejxfcih}; Lev Zakrevski {Lev Zakrevski Dblpfdxeebg}
+Sympathy-MV: Fast Exact Minimization of Fixed Polarity Multi-Valued Linear Expressions | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Martin Keim {Martin Keim Dblphgxdcgc}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Completeness Criteria in Set-Valued Logic Under Compositions with Union and Intersection | Alioune Ngom {Alioune Ngom Dblpgcxdaa}; Corina Reischer {Corina Reischer Dblpchxbadc}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Ivan Stojmenovic {Ivan Stojmenovic Dblpsxivanstojmenovic}
+Hyperclones on a Finite Set | Boris A. Romov {Boris A. Romov Dblpfixgjif}
+Set-Valued Functions and Regularity | Noboru Takagi {Noboru Takagi Dblpffxbgc}; Y. Nakamura {Y. Nakamura Dblpbfxdfgj}; Kyoichi Nakashima {Kyoichi Nakashima Dblpibxbaea}
+Multiple-Valued Logic Minimization by Genetic Algorithms | Yutaka Hata {Yutaka Hata Dblpaaxeidg}; Kiyoshi Hayase {Kiyoshi Hayase Dblpjgxgief}; Takahiro Hozumi {Takahiro Hozumi Dblpgaxbbhd}; Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}; Kazuharu Yamato {Kazuharu Yamato Dblpbgxcgfb}
+Multiple-Valued Product-of-Sums Expression with Truncated Sum | Yutaka Hata {Yutaka Hata Dblpaaxeidg}; Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}; Kazuharu Yamato {Kazuharu Yamato Dblpbgxcgfb}
+Representation of Uncertain Belief Using Interval Probability | Phan Hong Giang {Phan Hong Giang Dblpcaxgiee}
+What Is Many-Valued Logic? | Jean-Yves Béziau {Jean-Yves Béziau Dblphgxcgdf}
+Family of Complex Hadamard Transforms: Relationship with Other Transforms and Complex Composite Spectra | Susanto Rahardja {Susanto Rahardja Dblpjixdade}; Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}
+Properties and Applications of Unified Complex Hadamard Transforms | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}
+Test Pattern Generation for Combinatorial Multi-Valued Networks Based on Generalized D-Algorithm | Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}; Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vitaly G. Levashenko {Vitaly G. Levashenko Dblpddxghjh}
+Fault Simulation in Sequential Multi-Valued Logic Networks | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Martin Keim {Martin Keim Dblphgxdcgc}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Many-Valuedness and Uncertainty | Ewa Orlowska {Ewa Orlowska Dblpahxbfif}
+Multiple-Valued Programmable Logic Arrays with Universal Literals | T. Utsumi {T. Utsumi Dblpghxgfei}; Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}; Yutaka Hata {Yutaka Hata Dblpaaxeidg}; Kazuharu Yamato {Kazuharu Yamato Dblpbgxcgfb}
+VLSI Design of a Quaternary Multiplier with Direct Generation of Partial Products | Okihiko Ishizuka {Okihiko Ishizuka Dblpedxbgea}; Akihiro Ohta {Akihiro Ohta Dblpicxbeji}; Koichi Tanno {Koichi Tanno Dblpbixfbie}; Zheng Tang {Zheng Tang Dblpajxgefj}; Dwi Handoko {Dwi Handoko Dblpgixcabj}
+One-Transistor-Cell 4-Valued Universal-Literal CAM for Cellular Logic Image Processing | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Manabu Arakaki {Manabu Arakaki Dblphaxfica}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+On the Mutual Definability of Classes of Generalized Fuzzy Implications and of Classes of Generalized NegationsandS-Norms | Helmut Thiele {Helmut Thiele Dblpjjxgebj}
+Training Fuzzy Logic Based Software Components for Reuse | Junda Chen {Junda Chen Dblpcgxghhi}; David C. Rine {David C. Rine Dblpegxich}
+Properties of Lindenmayer Fuzzy Languages and a-Driven Lindenmayer Languages | Erdmuthe Meyer zu Bexten {Erdmuthe Meyer zu Bexten Dblpaixbgca}; F. Sajadi {F. Sajadi Dblpfhxdgb}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Useful Application of CMOS Ternary Logic to the Realisation of Asynchronous Circuits | Riccardo Mariani {Riccardo Mariani Dblpfixgcb}; Roberto Roncella {Roberto Roncella Dblpbjxfcib}; Roberto Saletti {Roberto Saletti Dblpdjxgbgc}; Pierangelo Terreni {Pierangelo Terreni Dblpggxeaab}
+Design of Ternary CCD Circuits Referencing to Current-Mode CMOS Circuits | Xunwei Wu {Xunwei Wu Dblpeixcij}; Massoud Pedram {Massoud Pedram Dblppxmassoudpedram}
+Quatemary Dynamic Differential Logic with Application to Fuzzy-Logic Circuits | Andreas Herrfeld {Andreas Herrfeld Dblpdaxgbbb}; Siegbert Hentschke {Siegbert Hentschke Dblpbcxgbdi}
+A Proof Method for the Six-Valued Logic for Incomplete Information | Seiki Akama {Seiki Akama Dblpabxgaaa}
+Multiple-Valued Logic as a Programming Language | Robert J. Bignall {Robert J. Bignall Dblpejxcada}; Matthew Spinks {Matthew Spinks Dblpjdxfhbj}
+Multiple-Valued Immune Network Model and Its Simulations | Zheng Tang {Zheng Tang Dblpajxgefj}; Takayuki Yamaguchi {Takayuki Yamaguchi Dblpbhjxjbig}; Koichi Tashima {Koichi Tashima Dblpbexgici}; Okihiko Ishizuka {Okihiko Ishizuka Dblpedxbgea}; Koichi Tanno {Koichi Tanno Dblpbixfbie}
+Ternary Decision Diagrams: Survey | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+On the Synthesis of MVL Functions Using Input and Output Phase Assignments | Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}; Muhammad Nayyar Hasan {Muhammad Nayyar Hasan Dblpfexeafd}; G. A. Hamid {G. A. Hamid Dblpgjxeici}
+Mixed Discrete Optimization of Multiple-Valued Systems | Andreas Etzel {Andreas Etzel Dblpdabxfchd}
+Design of an Asynchronous Digital System with B-Ternary Logic | Yasunori Nagata {Yasunori Nagata Dblpacxcehi}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+Circuit Design from Kronecker Galois Field Decision Diagrams for Multiple-Valued Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Fourier Decision Diagrams on Finite Non-Abelian Groups with Preprocessing | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Cube Diagram Bundles: A New Representation of Strongly Unspecified Multiple-Valued Functions and Relations | Stan Grygiel {Stan Grygiel Dblpacxbbbf}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Malgorzata Marek-Sadowska {Malgorzata Marek-Sadowska Dblpafxbbaa}; Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}; Lech Józwiak {Lech Józwiak Dblpahxfada}

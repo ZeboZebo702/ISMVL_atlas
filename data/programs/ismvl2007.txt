@@ -1,0 +1,65 @@
+# ISMVL 2007
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Automated Reasoning in Some Local Extensions of Ordered Structures | Viorica Sofronie-Stokkermans {Viorica Sofronie-Stokkermans Dblpsxvioricasofroniestokkermans}; Carsten Ihlemann {Carsten Ihlemann Dblpeixgdgd}
+Reading the Sampling Theorem in Multiple-Valued Logic: A Journey from the (Shannong) Sampling Theorem to the Shannon Decomposition Rule | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}
+Model-Characterizing Formulas and Normal Forms in Godel Logics | Heng Zhang {Heng Zhang Dblpffxicgyg}; Mingyi Zhang {Mingyi Zhang Dblpggxcbeg}
+Spectral Analysis of Special Properties of Ternary Functions | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Suzana Stojkovic {Suzana Stojkovic Dblpiaxeijj}
+Representations of Elementary Functions Using Edge-Valued MDDs | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Experimental Studies on SAT-Based ATPG for Gate Delay Faults | Stephan Eggersglüß {Stephan Eggersglüß Dblpfaxgfaj}; Daniel Tille {Daniel Tille Dblpgexfchj}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Andreas Glowatz {Andreas Glowatz Dblpahxccgh}; Friedrich Hapke {Friedrich Hapke Dblphexcjdd}; Jürgen Schlöffel {Jürgen Schlöffel Dblpcfxfheg}
+Polynomials as Generators of Minimal Clones | Hajime Machida {Hajime Machida Dblpgfxgffc}; Michael Pinsker {Michael Pinsker Dblpefxbedd}
+Restriction-Closed Hyperclones | Boris A. Romov {Boris A. Romov Dblpfixgjif}
+Monoidal Intervals of Partial Clones | Lucien Haddad {Lucien Haddad Dblpcixghje}; Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Variable Reordering and Sifting for QMDD | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; David Y. Feinstein {David Y. Feinstein Dblpiexcccd}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+GF(4) Based Synthesis of Quaternary Reversible/Quantum Logic Circuits | Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+A Generalization of the Deutsch-Jozsa Algorithm to Multi-Valued Quantum Logic | Yale Fan {Yale Fan Dblpbhxbaah}
+The Genetic Code as a Multiple-Valued Function and Its Implementation Using Multilayer Neural Network Based on Multi-Valued Neurons | Igor N. Aizenberg {Igor N. Aizenberg Dblpeexgghi}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Non-deterministic Multi-valued Matrices for First-Order Logics of Formal Inconsistency | Arnon Avron {Arnon Avron Dblpdfxdaba}; Anna Zamansky {Anna Zamansky Dblpjgxcihf}
+New Fastest Linearly Independent Transforms over GF(3) | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cicilia C. Lozano {Cicilia C. Lozano Dblpcdxccaf}; Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}
+Inversion/Division in Galois Field Using Multiple-Valued Logic | Nabil Abu-Khader {Nabil Abu-Khader Dblpdbxbcbf}; Pepe Siy {Pepe Siy Dblpsxpepesiy}
+Boolean Functions of Low Polynomial Degree for Quantum Query Complexity Theory | Rusins Freivalds {Rusins Freivalds Dblpgexbfia}; Liva Garkaje {Liva Garkaje Dblpbixehdj}
+Quantum Robots for Teenagers | Arushi Raghuvanshi {Arushi Raghuvanshi Dblpgdxcafb}; Yale Fan {Yale Fan Dblpbhxbaah}; Michal Woyke {Michal Woyke Dblpgcxfjjd}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Quantum Mechanical Model of Emotional Robot Behaviors | Martin Lukac {Martin Lukac Dblphhxfaic}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Quantum Realization of Some Ternary Circuits Using Muthukrishnan-Stroud Gates | Asif Islam Khan {Asif Islam Khan Dblpbbxcia}; Nadia Nusrat {Nadia Nusrat Dblphdxhga}; Samira Manabi Khan {Samira Manabi Khan Dblpabxjadc}; Masud Hasan {Masud Hasan Dblpibxcgcj}; Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}
+2-SAT Problems in Some Multi-Valued Logics Based on Finite Lattices | Witold Charatonik {Witold Charatonik Dblpebxcgfc}; Michal Wrona {Michal Wrona Dblpiaxeeeb}
+A Complete Resolution Calculus for Signed Max-SAT | Carlos Ansótegui {Carlos Ansótegui Dblpdcxcfgh}; Maria Luisa Bonet {Maria Luisa Bonet Dblpcaxcifh}; Jordi Levy {Jordi Levy Dblpfhxghed}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+Efficient Algorithm for Calculation of Quaternardy Fixed Polarity Arithmetic Expansions | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cicilia C. Lozano {Cicilia C. Lozano Dblpcdxccaf}; Tadeusz Luba {Tadeusz Luba Dblpgjxegfa}
+Multiple-Valued Logic Circuits Design Using Negative Differential Resistance Devices | Krzysztof S. Berezowski {Krzysztof S. Berezowski Dblpaexfdbg}; Sarma B. K. Vrudhula {Sarma B. K. Vrudhula Dblpgaxceeh}
+Low-Power Multiple-Valued Reconfigurable VLSI Using Series-Gating Differential-Pair Circuits | Nobuaki Okada {Nobuaki Okada Dblpehxfbdb}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Equalization Techniques for Multiple-Valued Data Transmission and Their Application | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Kazuyoshi Yamamura {Kazuyoshi Yamamura Dblpbcxeibe}
+The Rough Powerset Monad | Patrik Eklund {Patrik Eklund Dblpehxgfjd}; Maria A. Galán {Maria A. Galán Dblpgxmagalang}
+Exploiting Homogeneous Dual Polarity Routes in Implementation of Algorithms for Optimization of Galois Field Expressions for Ternary Functions | Dragan Jankovic {Dragan Jankovic Dblpeixfhai}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Automated Reasoning Algorithm for Linguistic Valued Lukasiewicz Propositional Logic | Jun Liu {Jun Liu Dblpjfxdhdgyb}; Luis Martínez-López {Luis Martínez-López Dblpbhxigib}; Yang Xu {Yang Xu Dblpgbxdjagyb}; Zhirui Lu {Zhirui Lu Dblpgdxedcf}
+Fast Addition Using Balanced Ternary Counters Designed with CMOS Semi-Floating Gate Devices | Henning Gundersen {Henning Gundersen Dblpdexccac}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+Algorithm-Level Optimization of Multiple-Valued Arithmetic Circuits Using Counter Tree Diagrams | Naofumi Homma {Naofumi Homma Dblphcxgjj}; Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+On Designs of Radix Converters Using Arithmetic Decompositions--Binary to Decimal Converters-- | Yukihiro Iguchi {Yukihiro Iguchi Dblpcjxdech}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Munehiro Matsuura {Munehiro Matsuura Dblpfixggdj}
+On the Axiomatization of Generalized Entropic Metrics | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+Characterization of Partial Sheffer Functions in 3-Valued Logic | Lucien Haddad {Lucien Haddad Dblpcixghje}; Dietlinde Lau {Dietlinde Lau Dblpjjxdfhe}
+Power Indexes in Voting Systems and Multiple-Valued Logic | Yoshinori Yamamoto {Yoshinori Yamamoto Dblpegxdhib}
+A Ternary Analog-to-Digital Converter System | Tomoki Tanoue {Tomoki Tanoue Dblpgixcffg}; Munehiko Nagatani {Munehiko Nagatani Dblpfaxfeef}; Takao Waho {Takao Waho Dblpddxedid}
+Dual Data-Rate Cyclic D/A Converter Using Semi Floating-Gate Devices | Renè Jensen {Renè Jensen Dblpaixgjje}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+Fault Tolerant CMOS Logic Using Ternary Gates | Yngvar Berg {Yngvar Berg Dblphhxcjig}; Renè Jensen {Renè Jensen Dblpaixgjje}; Johannes Goplen Lomsdalen {Johannes Goplen Lomsdalen Dblpchxgdea}; Henning Gundersen {Henning Gundersen Dblpdexccac}; Snorre Aunet {Snorre Aunet Dblpghxgbdc}
+Universal VLSI Based on a Redundant Multiple-Valued Sequential Logic Operation | Tasuku Ito {Tasuku Ito Dblpiixfdbd}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+An Application of 16-Valued Logic to Design of Reconfigurable Logic Arrays | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Linearization of Ternary Decision Diagrams by Using the Polynomial Chrestenson Spectrum | Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Suzana Stojkovic {Suzana Stojkovic Dblpiaxeijj}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Modeling a Fully Scalable Reed-Solomon Encoder/Decoder over GF(p^{m}) in SystemC | André Sülflow {André Sülflow Dblpgixdbea}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Design of a Processing Element Based on Quaternary Differential Logic for a Multi-Core SIMD Processor | Hirokatsu Shirahama {Hirokatsu Shirahama Dblpicxgidj}; Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Masami Nakajima {Masami Nakajima Dblpaaxgafj}; Kazutami Arimoto {Kazutami Arimoto Dblpijxbih}
+Asynchronous Peer-to-Peer Simplex/Duplex-Compatible Communication System Using a One-Phase Signaling Scheme | Tomohiro Takahashi {Tomohiro Takahashi Dblpaixeabj}; Kazuyasu Mizusawa {Kazuyasu Mizusawa Dblpiixeidh}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Classifications and Enumeration of Bases in P_{3}(2) | Dietlinde Lau {Dietlinde Lau Dblpjjxdfhe}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}
+Simulation of Gate Circuits with Feedback in Multi-Valued Algebras | Janusz A. Brzozowski {Janusz A. Brzozowski Dblpbxjabrzozowski}; Yuli Ye {Yuli Ye Dblpcdxfage}
+Properties and Fast Algorithms for Ternary Walsh Transform | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Shixing Yan {Shixing Yan Dblpjjxfdbi}
+Weighted and Ordered Direct Cover Algorithms for Minimization of MVL Functions | Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}; Bambang A. B. Sarif {Bambang A. B. Sarif Dblpahxdfic}
+Four-State Magnetic Random Access Memory and Ternary Content Addressable Memory Using CoFe-Based Magnetic Tunnel Junctions | Tetsuya Uemura {Tetsuya Uemura Dblpgfxgabb}; Takao Marukame {Takao Marukame Dblpfjxjfai}; Ken-ichi Matsuda {Ken-ichi Matsuda Dblpchixdiid}; Masafumi Yamamoto {Masafumi Yamamoto Dblphfxbehj}
+Evaluation of Toggle Coverage for MVL Circuits Specified in the SystemVerilog HDL | Mahsan Amoui {Mahsan Amoui Dblpcaxeffd}; Daniel Große {Daniel Große Dblpgixhfi}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Limits to a Correct Evaluation in RTD-Based Quaternary Inverters | Juan Núñez {Juan Núñez Dblpdaxcbibyc}; José M. Quintana {José M. Quintana Dblpbexchj}; Maria J. Avedillo {Maria J. Avedillo Dblpchxbifd}
+Evaluation and Comparison of Threshold Logic Gates | Vasilios Lirigis {Vasilios Lirigis Dblpaexddja}; Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Towards First-Order Symbolic Trajectory Evaluation | Donglin Li {Donglin Li Dblpcfxdafj}; Otmane Aït Mohamed {Otmane Aït Mohamed Dblpjfxeahg}; Sa'ed Abed {Sa'ed Abed Dblphfxchcg}
+Survey of Stochastic Computation on Factor Graphs | Saeed Sharifi Tehrani {Saeed Sharifi Tehrani Dblpfdxgggb}; Shie Mannor {Shie Mannor Dblpcaxbggj}; Warren J. Gross {Warren J. Gross Dblpbfxiga}
+A Note on Possible Applications of Fourier Representations in Circuit Design over Reprogrammable Technological Platforms | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}
+Quaternary Look-Up Tables Using Voltage-Mode CMOS Logic Design | Ricardo Cunha {Ricardo Cunha Dblpdixjdf}; Henri Boudinov {Henri Boudinov Dblphjxgdbb}; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+High-Performance Multiple-Valued Comparator Based on Active-Load Dual-Rail Differential Logic for Crosstalk-Noise Reduction | Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Masatomo Miura {Masatomo Miura Dblpjjxcjgf}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Experiment Result of Down Literal Circuit and Analog Inverter on CMOS Double-Polysilicon Process | Motoi Inaba {Motoi Inaba Dblpajxcbgd}
+Grand Challenges of Nanoelectronics and Possible Architectural Solutions: What Do Shannon, von Neumann, Kolmogorov, and Feynman Have to do with Moore | Valeriu Beiu {Valeriu Beiu Dblpegxeiec}
+The Ternary Calculating Machine of Thomas Fowler | Mark Glusker {Mark Glusker Dblpabxfch}

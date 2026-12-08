@@ -1,0 +1,62 @@
+# ISMVL 2003
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Fuzzy Logic as a Basis for a Theory of Hierarchical Definability (THD) | Lotfi A. Zadeh {Lotfi A. Zadeh Dblpzxlazadeh}
+Implementation of Multiple-Valued Functions Using Literal-Splitting Technique | Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Hyperoperations on {0, 1, 2} Based on Min, Max, and Universal Literal Operations | Noboru Takagi {Noboru Takagi Dblpffxbgc}; Kyoichi Nakashima {Kyoichi Nakashima Dblpibxbaea}
+An extension of ternary majority function and its application to evolvable system | Yoshinori Yamamoto {Yoshinori Yamamoto Dblpegxdhib}
+A New Construction of the Irreducible Polynomial for parallel multiplier over GF(2m) | Jong-Hak Hwang {Jong-Hak Hwang Dblpcjxgiib}; Kyung-Jae Moon {Kyung-Jae Moon Dblphixbihd}; Seung-Yong Park {Seung-Yong Park Dblpacxgghg}; Heung-Soo Kim {Heung-Soo Kim Dblpfixejgd}
+New Information on the Effectiveness of Different Reed-Muller Algebras on the Representation of Quaternary Functions | K. J. Adams {K. J. Adams Dblpafxceci}; J. McGregor {J. McGregor Dblpcdxhhc}
+Polynomial Expansions over GF(3) based on Fastest Transformation | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cheng Fu {Cheng Fu Dblpejxchfjyb}
+The Generation Circulation Method to Generalized Reed-Muller Coefficients over GF(3) | Chol-U Lee {Chol-U Lee Dblpbiaxdbcb}; Gi-Young Byun {Gi-Young Byun Dblpihxffhg}; Bu-Sik Shin {Bu-Sik Shin Dblpbexcic}; Jae-Hwan Sim {Jae-Hwan Sim Dblpacxgjgj}; Heung-Soo Kim {Heung-Soo Kim Dblpfixejgd}
+Optimization of GF(4) Expressions Using the Extended Dual Polarity Property | Dragan Jankovic {Dragan Jankovic Dblpeixfhai}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Normal Forms for Fuzzy Logic Functions | Irina Perfilieva {Irina Perfilieva Dblpiixbcbh}
+Towards Fuzzy Type Theory | Vilém Novák {Vilém Novák Dblpjhxceja}
+Universes of Fuzzy Sets - A Short Survey | Siegfried Gottwald {Siegfried Gottwald Dblpefxbgca}
+Fixed Points for Fuzzy Rule Bases and Fuzzy Chaining Syllogism | Khosro Soleimani {Khosro Soleimani Dblpfexcgf}; Mashaallah Mashinchi {Mashaallah Mashinchi Dblpibxcijc}; Hamid Reza Maleki {Hamid Reza Maleki Dblpbiaxeehg}
+Automated Finding of the Willis Ring in MR Angiography Images Using Fuzzy Knowledge Base | Syoji Kobashi {Syoji Kobashi Dblpbjxcgia}; Katsuya Kondo {Katsuya Kondo Dblpdhxhid}; Yutaka Hata {Yutaka Hata Dblpaaxeidg}
+Counter Tree Diagrams for Design and Analysis of Fast Addition Algorithms | Jun Sakiyama {Jun Sakiyama Dblpjjxcjhj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Bidirectional Data Transfer Based Asynchronous VLSI System Using Multiple-Valued Current Mode Logic | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Tomohiro Takahashi {Tomohiro Takahashi Dblpaixeabj}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+MVL circuit design and characterization at the transistor level using SUS-LOC | E. Kinvi-Boh {E. Kinvi-Boh Dblpidxgecf}; M. Aline {M. Aline Dblpgfxdcjh}; Olivier Sentieys {Olivier Sentieys Dblpcixeabe}; Edgar "Dan" Olson {Edgar "Dan" Olson Dblphhxedfj}
+A Technique for Logic Design of Voltage-Mode Pass Transistor Based Multi-Valued Multiple-Output Logic Circuits | Hafiz Md. Hasan Babu {Hafiz Md. Hasan Babu Dblpbbxghcg}; Md. Rafiqul Islam {Md. Rafiqul Islam Dblphdxeegiyb}; Amin Ahsan Ali {Amin Ahsan Ali Dblphaxeeej}; Mohammad Musa Salehin Akon {Mohammad Musa Salehin Akon Dblpehxeebe}
+Recursive Evaluation of the Generalized Reed-Muller Coefficients | Gi Soo Na {Gi Soo Na Dblpacxbe}; Sang Wan Kim {Sang Wan Kim Dblpcdxijie}; Jai Sock Choi {Jai Sock Choi Dblpjbxjde}; Heung-Soo Kim {Heung-Soo Kim Dblpfixejgd}
+Cascade Realizations of Two-valued Input Multiple-Valued Output Functions using Decomposition of Group Functions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+A Novel Technology Mapping Method for AND/XOR Expressions | Seok-Bum Ko {Seok-Bum Ko Dblpebxdjje}; Jien-Chung Lo {Jien-Chung Lo Dblpeixgjde}
+Iterative Symmetry Indices Decomposition for Ternary Logic Synthesis in Three-Dimensional Space | Anas Al-Rabadi {Anas Al-Rabadi Dblpegxegei}
+Multi-Output Galois Field Sum of Products Synthesis with New Quantum Cascades | Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}
+Relationship between UCHT and FFT | Shoulie Xie {Shoulie Xie Dblpeexbdgc}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}; Zhenghui Gu {Zhenghui Gu Dblpifxghic}
+Several Remarks on Non-Boolean Functions over Boolean Algebras | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+Complete and Independent Sets of Axioms of Boolean Algebra | Tomoko Ninomiya {Tomoko Ninomiya Dblphdxddcg}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+Characterization of the Axiomatizable Prenex Fragments of First-Order Gödel Logics | Matthias Baaz {Matthias Baaz Dblpdcxcadb}; Norbert Preining {Norbert Preining Dblpiixdbci}; Richard Zach {Richard Zach Dblpbfxggei}
+New Logical and Complexity Results for Signed-SAT | Carlos Ansótegui {Carlos Ansótegui Dblpdcxcfgh}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+From Intuitionistic Logic to Gödel-Dummett Logic via Parallel Dialogue Games | Christian G. Fermüller {Christian G. Fermüller Dblpfxcgfermuller}; Agata Ciabattoni {Agata Ciabattoni Dblpeexghjg}
+Biomorphic Analog Devices based on Reaction-Diffusion Systems | Tetsuya Asai {Tetsuya Asai Dblpbhxfeei}; Yoshihito Amemiya {Yoshihito Amemiya Dblpcfxcigc}
+Multiple-Valued Dynamic Source-Coupled Logic | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+A Field-Programmable Digital Filter Chip Using Multiple-Valued Current-Mode Logic | Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+A Study on the Design of Flash Analog to Quaternary Converter Using DLC Comparator | Sung Il Han {Sung Il Han Dblpcbxfiig}; Young Hee Choi {Young Hee Choi Dblpjcxbfaj}; Hyeon Kyeong Seong {Hyeon Kyeong Seong Dblphcxdgje}; Heung-Soo Kim {Heung-Soo Kim Dblpfixejgd}
+A Novel Multiple-Input Multiple-Valued Semi-Floating-Gate LATC | Omid Mirmotahari {Omid Mirmotahari Dblpaaxechd}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+On the Size of Multiple-Valued Decision Diagrams | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}
+Efficient Minimization of Multiple-valued Decision Diagrams for Incompletely Specified Functions | Denis V. Popel {Denis V. Popel Dblpjcxha}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Compact Representations of Logic Functions using Heterogeneous MDDs | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Complexity of Decision Trees for Boolean Functions | Rusins Freivalds {Rusins Freivalds Dblpgexbfia}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Experimental and Simulation Studies of Single-Electron-Transistor-Based Multiple-Valued Logic | Hiroshi Inokawa {Hiroshi Inokawa Dblpdhxgfdj}; Yasuo Takahashi {Yasuo Takahashi Dblphhxdiej}
+Complementary Self-Biased Scheme for the Robust Design of CMOS/SET Hybrid Multi-Valued Logic | Ki-Whan Song {Ki-Whan Song Dblpcdxbceb}; Sang-Hoon Lee {Sang-Hoon Lee Dblpfixgcbe}; Dae Hwan Kim {Dae Hwan Kim Dblpfixeeef}; Kyung Rok Kim {Kyung Rok Kim Dblphexeifc}; Jaewoo Kyung {Jaewoo Kyung Dblpfjxhac}; Gwanghyeon Baek {Gwanghyeon Baek Dblpcexbgje}; Chun-An Lee {Chun-An Lee Dblpahxggdj}; Jong Duk Lee {Jong Duk Lee Dblpfhxbbcc}; Byung-Gook Park {Byung-Gook Park Dblpcbxbbcd}
+Proposal of Four-Valued MRAM based on MTJ/RTD Structure | Tetsuya Uemura {Tetsuya Uemura Dblpgfxgabb}; Masafumi Yamamoto {Masafumi Yamamoto Dblphfxbehj}
+Modeling Multi-Valued Circuits in SystemC | Daniel Große {Daniel Große Dblpgixhfi}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Dynamic Reliability Indices for Multi-State System | Elena N. Zaitseva {Elena N. Zaitseva Dblpgfxfbfb}
+CTL Model-Checking over Logics with Non-Classical Negations | Marsha Chechik {Marsha Chechik Dblpcxmarshachechik}; Wendy MacCaull {Wendy MacCaull Dblpddxhac}
+On the Centralizers of Monoids in Clone Theory | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Generation of the Post Lattice by Irreducible Clones | Grant Pogosyan {Grant Pogosyan Dblpgfxbfib}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+On Intervals of Partial Clones of Boolean Partial Functions | Lucien Haddad {Lucien Haddad Dblpcixghje}; G. E. Simons {G. E. Simons Dblpbbxgcbb}
+Family of Fast Transforms over GF(3) Logic | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cheng Fu {Cheng Fu Dblpejxchfjyb}
+Spectral Transforms of Mixed-radix MVL Functions | Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Fast Algorithm for Computing Spectral Transforms of Boolean and Multiple-Valued Functions on Circuit Representation | René Krenz {René Krenz Dblpjgxedfd}; Elena Dubrova {Elena Dubrova Dblpiexfifg}; Andreas Kuehlmann {Andreas Kuehlmann Dblpkxandreaskuehlmann}
+Functions of multiple-valued logic and the complexity of constraint satisfaction: A short survey | Andrei A. Krokhin {Andrei A. Krokhin Dblpkxaakrokhin}; Andrei A. Bulatov {Andrei A. Bulatov Dblpbxandreiabulatov}; Peter Jeavons {Peter G. Jeavons Dblpjxpeterjeavons}
+Learning subjective probabilities from a small data set | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Chongfu Huang {Chongfu Huang Dblpcexfife}
+Using Games for Benchmarking and Representing the Complete Solution Space using Symbolic Techniques | Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Sebastian Kinder {Sebastian Kinder Dblphaxdcbh}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+From Continuous to Multiple-valued Data | Denis V. Popel {Denis V. Popel Dblpjcxha}
+Augmented Sifting of Multiple-Valued Decision Diagrams | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+On the Average Path Length in Decision Diagrams of Multiple-Valued Functions | Jon T. Butler {Jon T. Butler Dblpefxbcj}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Generalized Complex Spectral Decision Diagrams Using Unified Complex Hadamard Transform | Susanto Rahardja {Susanto Rahardja Dblpjixdade}; Shoulie Xie {Shoulie Xie Dblpeexbdgc}
