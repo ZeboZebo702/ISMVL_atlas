@@ -18,5 +18,7 @@ jobs:
         run: python3 tools/check_atlas.py
       - name: Build the atlas again
         run: python3 tools/build_atlas.py
+      - name: Check and build the workshop held inside ISMVL (ULSIWS, folder ulsi/)
+        run: ATLAS_SUB=ulsi python3 tools/check_atlas.py && ATLAS_SUB=ulsi python3 tools/build_atlas.py
       - name: The committed atlas must be up to date
         run: git diff --exit-code

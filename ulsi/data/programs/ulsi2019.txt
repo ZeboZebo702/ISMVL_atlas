@@ -1,0 +1,14 @@
+# ULSI 2019 (28th International Workshop on Post-Binary ULSI Systems)
+# source: https://www.ngc.riec.tohoku.ac.jp/ULSIWS2019/TentativeProgram_ver1.pdf (tentative programme of May 4, 2019; fetched 2026-12-08)
+# May 20, 2019, Crowne Plaza Fredericton-Lord Beaverbrook, Fredericton, Canada; held with ISMVL 2019. Workshop chair: Masanori Natsui.
+# NOTE: the 13:35 slot also prints "Making Efficient Quantized Neural Network Engine by Hardware/Algorithm Co-Design"
+# (the title of the 2018 invited talk) run into the title below: taken as a left-over of the 2018 file.
+@session Regular Session 1 | Shinobu Nagayama
+An FPGA Implementation of Integer Arithmetic and Sparse Architecture for Semantic Segmentation | Youki Sada; Masayuki Shimoda; Hiroki Nakahara
+A New Quantum Petri Net Based on QRAM-Based Architecture | Tomoyuki Araki
+Applied Tri-State Weight Convolutional Neural Network to Embedded Computer Vision Systems | Hiroki Nakahara
+@session Regular Session 2 | Hiroki Nakahara
+Training of neural networks for edge computing system using large unlabeled dataset | Takumi Yamaguchi; Masato Suzuki; Yosuke Iijima; Hirokazu Nosato; Hidenori Sakanashi; Masahiro Murakawa
+Hardware Accelerator for Convolutional Neural Networks Based on Intra-Kernel Regular Pruning | Maurice Yang; Vincent Gaudet
+Machine Learning and Medical Imaging: What Can the ULSI Community Contribute? | Vincent Gaudet; Katherine Zukotynski
+Design of an MTJ-Based Fully-Nonvolatile Microcontroller LSI and Its Impact on IoT Applications | Masanori Natsui; Takahiro Hanyu

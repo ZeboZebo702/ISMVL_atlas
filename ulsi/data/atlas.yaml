@@ -1,0 +1,24 @@
+# Settings of the ULSIWS atlas. The workshop is always held inside ISMVL, so it has no repository of its own:
+# it lives in the folder ulsi/ of the ISMVL atlas, and its page is docs/ulsi/ (build: ATLAS_SUB=ulsi).
+# The tools and the web page are the same in every conference atlas; see CONFERENCE-ATLAS.md.
+id: ulsi                       # short id, lower case; ids of papers start with it ("ulsi2024:003")
+short: ULSIWS
+name: International Workshop on Post-Binary ULSI Systems
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/ISMVL_atlas
+site: https://zebozebo702.github.io/ISMVL_atlas/ulsi/
+intro: >-
+  Every circle is a person who gave a talk or showed a poster at ULSIWS, the International Workshop on
+  Post-Binary ULSI Systems: a one-day workshop on new devices, circuits and architectures beyond binary
+  logic, held every year since 1992 together with ISMVL, the IEEE International Symposium on
+  Multiple-Valued Logic.
+  A line joins two people who wrote a paper or a poster together; a thicker line means more joint works.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programmes of 1992-2017 (the workshop pages of these years are no longer
+  online), and some session chairs.
+talks_note: >-
+  Invited talks are shown with a label and counted apart from the papers; posters are a category of their
+  own. Turn them off with the boxes “talks, panels and session chairs” and “posters”.

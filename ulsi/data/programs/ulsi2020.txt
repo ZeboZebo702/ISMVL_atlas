@@ -1,0 +1,15 @@
+# ULSI 2020 (29th International Workshop on Post-Binary ULSI Systems)
+# source: https://www.ngc.riec.tohoku.ac.jp/ULSIWS2020/TentativeProgram_ver1.pdf (tentative programme; fetched 2026-12-08)
+# November 11, 2020, Hotel Merieges, Miyazaki, Japan (hybrid, with online talks); held with ISMVL 2020. Workshop chair: Masanori Natsui.
+# GAP: session chairs "TBD" in this programme.
+@session Poster Session |
+@poster A delta-sigma modulation feedforward network with improved noise-shaping characteristics | Tomoaki Koizumi; Takao Waho; Hitoshi Hayashi
+@poster Energy-Efficient ECG Signals Outlier Detection Hardware Using a Sparse Robust Deep Autoencoder | Naoto Soga; Shimpei Sato; Hiroki Nakahara
+@poster Parameter Tuning of Real Time Kinematic Positioning Using GPS based on Multi-objective Optimization | Naoto Sekizuka; Kazuharu Nakajima; Fuyuki Hane; Yosuke Iijima
+@session Regular Session |
+Two Function Translations for Reversible Circuit Synthesis | Michael Miller
+On a Generation Method of Benchmark Maximally Asymmetric Functions | Shinobu Nagayama; Hiroshi Kanehagi; Masato Inagi; Shin'ichi Wakabayashi
+Computing with unknown uncertainties | Patrik Eklund
+Autonomous Recognition of Hazardous Areas by a Guide Dog Robot | Taisei Hiramoto; Tomoyuki Araki
+TAI Compiler: Deep Learning Inference Optimizer for an FPGA | Hiroki Nakahara
+Statistical PAM-4 Eye-Opening Monitor Technique for Adaptive Equalization | Keigo Taya; Yosuke Iijima; Yasushi Yuminaka

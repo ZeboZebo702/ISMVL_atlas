@@ -1,0 +1,11 @@
+# ULSI 2022 (31st International Workshop on Post-Binary ULSI Systems)
+# source: https://www.ngc.riec.tohoku.ac.jp/ULSIWS2022/TentativeProgram_ver1.pdf (tentative programme; fetched 2026-12-08)
+# May 18, 2022, online (planned in Dallas, USA, with ISMVL 2022; moved online because of COVID-19). Workshop chairs: Masanori Natsui, Yosuke Iijima.
+@session Session 1 | Shinobu Nagayama
+Pre-Emphasis Technique for PAM-4 Signaling Using Code Transition Information | Toshiaki Yonekawa; Yasushi Yuminaka
+Optimization of Segmented DAC Linearity Improvement Algorithm Using Unit Cell Sorting with Digital Method | Yi Liu; Anna Kuwana; Shogo Katayama; Xiongyan Li; Atsushi Motozawa; Haruo Kobayashi
+Operation-Condition-Aware Dynamic Power Gating for Nonvolatile LSIs | Fangcen Zhong; Masanori Natsui; Takahiro Hanyu
+@session Session 2 | Yosuke Iijima
+Distributed Arithmetic for Taylor-Series Expansion | Xaybandith Hemthavy; Jianglin Wei; Shogo Katayama; Anna Kuwana; Haruo Kobayashi; Kazuyoshi Kubo
+Pseudo Random Number Generation Algorithms with Fibonacci Sequence | Ryuya Ohta; Anna Kuwana; Shogo Katayama; Haruo Kobayashi
+A Proposal of Equivalance Classes for Index Generation Functions Based on Their Row-Shift Decompositions | Rie Kometani; Shinobu Nagayama; Masato Inagi; Shin'ichi Wakabayashi

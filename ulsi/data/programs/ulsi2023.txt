@@ -1,0 +1,20 @@
+# ULSI 2023 (32nd International Workshop on Post-Binary ULSI Systems)
+# source: https://iceng.sakura.ne.jp/ULSIWS2023/program/program2023.pdf (tentative programme; page https://iceng.sakura.ne.jp/ULSIWS2023/index.html; fetched 2026-12-08)
+# May 21, 2023, Matsue, Shimane, Japan; held with ISMVL 2023. Workshop chair: Yosuke Iijima.
+# GAP: no session chairs named. "Further Acceleration of MLP Training in Systolic Arrays" is listed both as a talk and as a poster: kept once, as a paper.
+@session Regular Session |
+Improving Gaussian Elimination-based NNA-compliant Circuit Synthesis Method by Inserting CNOT Gates | Zanhe Qi; Huan Yu; Shigeru Yamashita
+Improving Steiner-Gauss Elimination by Utilizing Optimized Qubit Layouts | Huan Yu; Zanhe Qi; Shigeru Yamashita
+A new signed-digit addition algorithm | Yuuki Tanaka
+Further Acceleration of MLP Training in Systolic Arrays | Takeshi Senoo; Hiroki Nakahara
+@session Poster Session |
+@poster Efficient K-RED-Based NTT Accelerator for Crystals–Kyber | Hiroshi Amagasa; Rei Ueno; Naofumi Homma
+@poster Improvement of the Digital Assisted Current Mirror Using Completely Symmetrical Structure | Shotaro Umemoto; Ryoichi Miyauchi; Keisuke Kondo; Yutaka Fukuchi
+@poster High-precision signal processing using 2nd-order ΔΣ-modulated bitstreams | Akihisa Koyama; Takao Waho; Hitoshi Hayashi
+@poster Experimental Evaluation on Anomaly Detection Using Multiple-Valued Decision Trees in an HIS | Shohei Wakasaki; Shinobu Nagayama; Masato Inagi; Shin'ichi Wakabayashi; Rie Kometani; Yo Muneta
+@poster Experimental Results of Symbol Classification Using Two-dimensional Mapping on FPGA | Yukihiro Sugiyama; Yosuke Iijima; Yasushi Yuminaka
+@poster Inductor ESR Compensation for LC Analog Filters | Misaki Takagi; Takayuki Nakatani; Shogo Katayama; Daisuke Iimori; Gaku Ogihara; Yujie Zhao; Syuhei Yamamoto; Anna Kuwana; Keno Sato; Takashi Ishida; Toshiyuki Okamoto; Tamotsu Ichikawa; Kentaroh Katoh; Kazumi Hatayama; Yasushi Yuminaka; Haruo Kobayashi
+@poster FFE Coefficient Setting Using Symbol Transition Information of PAM-4 Signals | Nagito Ishida; Yasushi Yuminaka
+@poster Improving Output Power of inverse Class-E Amplifiers Using a Current Injection Stage | Ryuji Oka; Akira Hyogo; Tatsuji Matsuura; Ryo Kishida; Ryoichi Miyauchi
+@poster Extremely Low Power Supply Voltage Ring Oscillator Using Stacked Body Bias Inverters | Taketo Furusawa; Tatsuji Matsuura; Ryo Kishida; Ryoichi Miyauchi; Akira Hyogo
+@poster Improvement of power conversion efficiency at low input signal in a cross-coupled differential CMOS rectifier circuit | Tatsumi Hashimoto; Tatsuji Matsuura; Ryo Kishida; Ryoichi Miyauchi; Akira Hyogo

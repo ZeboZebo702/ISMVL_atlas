@@ -1,0 +1,11 @@
+# ULSI 2021 (30th International Workshop on Post-Binary ULSI Systems)
+# source: https://www.ngc.riec.tohoku.ac.jp/ULSIWS2021/TentativeProgram_ver1.pdf (tentative programme of April 29, 2021; fetched 2026-12-08)
+# May 28, 2021, online (held with ISMVL 2021, online because of COVID-19). Workshop chair: Masanori Natsui.
+@session Session 1 | Yosuke Iijima
+Examination of Optimal Domain Division in Floating-Point Arithmetic Using Taylor-Series Expansion | Jianglin Wei; Anna Kuwana; Haruo Kobayashi; Kazuyoshi Kubo; Yuuki Tanaka
+Digital-to-Analog Converter Architectures Based on Goldbach Conjecture for Prime Numbers in Mixed-Signal ULSI | Xueyan Bai; Yuanyang Du; Minh Tri Tran; Anna Kuwana; Haruo Kobayashi
+Digital-to-Analog Converter Linearity Improvement Technique Based on Classical Number Theory for Modern ULSI | Dan Yao; Anna Kuwana; Haruo Kobayashi; Kazuyuki Kawauchi
+@session Session 2 | Takashi Hirayama
+Redundant and Non-Redundant Parts of a Switching Function by Bi-Decomposition | Yavuz Can
+Machine Learning Approaches to Reduce Scan Time in Positron Emission Tomography | Louis Lee; Katherine Zukotynski; Vincent Gaudet
+Integrating Machine Learning into Medical Imaging: Review of Low-Dose Positron Emission Tomography Approaches | Alexa Bootherstone; Liam Cristant; Katherine Zukotynski; Vincent Gaudet

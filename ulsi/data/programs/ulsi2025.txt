@@ -1,0 +1,18 @@
+# ULSI 2025 (34th International Workshop on Post-Binary ULSI Systems)
+# source: https://iceng.sakura.ne.jp/ULSIWS2025/index.html#Program (tentative programme on the workshop page; fetched 2026-12-08)
+# June 4, 2025, Macdonald Engineering Building, McGill University, Montreal, Canada; held with ISMVL 2025. Workshop chair: Yosuke Iijima.
+# Printed "Ryoichi Miyauti" and "Tatsuji Matuura" (posters 5, 6) are read as Ryoichi Miyauchi and Tatsuji Matsuura.
+@session Invited Talk | Yasushi Yuminaka
+@invited Development of a reconfigurable AI-chip toward a computer vision-based intelligence system | Hiroki Nakahara
+@session Student Poster Session | Masanori Natsui
+@poster Consideration of the Quality Factor in the Interface Circuit for Piezoelectric Energy Harvesting | Shu Osawa; Ryoichi Miyauchi; Akira Hyogo
+@poster The Reverse Current Reduction Technique for Cross-Coupled Differential CMOS Rectifiers | Takaki Akao; Ryoichi Miyauchi; Akira Hyogo
+@poster The Reduction Technique of Gate-Drain Transient Voltages in a Class-EF RF Power Amplifier Using a Self-Biasing Circuit | Shuntaro Omori; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+@poster Improvement of Voltage Conversion Efficiency by Using Bootstrap Capacitor in a Rectifier for Piezoelectric Energy Harvesting | Yusuke Kakinuma; Ryoichi Miyauchi; Akira Hyogo
+@poster A Robustness Technique for a Sudden Changing Input Signal in Zoom ADC by Using Switched-Capacitor Delay Circuit | Natsuki Kabasawa; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+@poster Improvement Methods of the Start-up Response Time in an Ultra-Low Voltage Input Charge-Pump Boost Converter for RF Energy Harvesting | Arisa Shimizu; Ryoichi Miyauchi; Tatsuji Matsuura; Akira Hyogo
+@poster A Reference Voltage Correction Method for Gain Error Compensation in a 12-bit Two-Stage Pipelined SAR ADC | Shotaro Sugiyama; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+@poster Research of a Third-Order Error-Feedback Noise-Shaping SAR ADC | Yuya Shimmyo; Tatsuji Matsuura; Ryoichi Miyauchi; Akira Hyogo
+@poster Optimizations in Quantum Processor Circuitry and Error Correction | Ali Therrien-Motamedi; Zeljko Zilic
+@poster Security Evaluation of Post-Quantum KEM Implementation with Masking Countermeasure | Hibiki Ishikawa; Akira Ito; Rei Ueno; Naofumi Homma
+@poster An Efficient Learning Method for Deep Learning-Based Side-Channel Analysis | Tomone Kajikawa; Akira Ito; Rei Ueno; Naofumi Homma

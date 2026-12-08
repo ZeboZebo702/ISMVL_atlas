@@ -1,0 +1,49 @@
+# All International Workshops on Post-Binary ULSI Systems (ULSIWS), held every year since 1992 together with
+# the IEEE International Symposium on Multiple-Valued Logic (ISMVL), on the day before it or on its first day,
+# at the same place (ULSIWS 1992 = 1st, ULSIWS 2018 = 27th, ULSIWS 2026 = 35th).
+#
+# n        number of the workshop
+# year     year it took place
+# dates    dates of the workshop ("" = not known yet)
+# place    city and country (before 2004: the place of ISMVL that year, not yet read on a ULSIWS record)
+# web      the workshop's own page (pages before 2018 are no longer online)
+# program  the file in ulsi/data/programs/ with its programme ("" = no programme found yet)
+# checked  true when dates and place were read on the workshop's own page or programme
+# host     the conference the workshop was held together with: always ISMVL, so in the joint atlas the
+#          ULSIWS galaxy lies fully inside the ISMVL galaxy
+
+- {n: 1, year: 1992, dates: "", place: "Sendai, Japan", web: "", program: "", checked: false, host: ismvl}
+- {n: 2, year: 1993, dates: "", place: "Sacramento, California, USA", web: "", program: "", checked: false, host: ismvl}
+- {n: 3, year: 1994, dates: "", place: "Boston, Massachusetts, USA", web: "", program: "", checked: false, host: ismvl}
+- {n: 4, year: 1995, dates: "", place: "Bloomington, Indiana, USA", web: "", program: "", checked: false, host: ismvl}
+- {n: 5, year: 1996, dates: "", place: "Santiago de Compostela, Spain", web: "", program: "", checked: false, host: ismvl}
+- {n: 6, year: 1997, dates: "", place: "Antigonish, Nova Scotia, Canada", web: "", program: "", checked: false, host: ismvl}
+- {n: 7, year: 1998, dates: "", place: "Fukuoka, Japan", web: "", program: "", checked: false, host: ismvl}
+- {n: 8, year: 1999, dates: "", place: "Freiburg im Breisgau, Germany", web: "", program: "", checked: false, host: ismvl}
+- {n: 9, year: 2000, dates: "", place: "Portland, Oregon, USA", web: "", program: "", checked: false, host: ismvl}
+- {n: 10, year: 2001, dates: "", place: "Warsaw, Poland", web: "", program: "", checked: false, host: ismvl}
+- {n: 11, year: 2002, dates: "", place: "Boston, Massachusetts, USA", web: "", program: "", checked: false, host: ismvl}
+- {n: 12, year: 2003, dates: "", place: "Tokyo, Japan", web: "", program: "", checked: false, host: ismvl}
+- {n: 13, year: 2004, dates: "", place: "Toronto, Canada", web: "http://cs3.el.gunma-u.ac.jp/~yumi/ULSIWS2004.htm", program: "", checked: false, host: ismvl}
+- {n: 14, year: 2005, dates: "", place: "Calgary, Canada", web: "http://cs3.el.gunma-u.ac.jp/~yumi/ULSIWS2005.htm", program: "", checked: false, host: ismvl}
+- {n: 15, year: 2006, dates: "", place: "Singapore", web: "http://nsed.ist.hokudai.ac.jp/~ulsi/2006/ULSIWSP.htm", program: "", checked: false, host: ismvl}
+- {n: 16, year: 2007, dates: "", place: "Oslo, Norway", web: "http://nsed.ist.hokudai.ac.jp/~ulsi/2007/ULSIWSP2007.htm", program: "", checked: false, host: ismvl}
+- {n: 17, year: 2008, dates: "", place: "Dallas, Texas, USA", web: "http://nsed.ist.hokudai.ac.jp/~ulsi/ULSIWSCFP.htm", program: "", checked: false, host: ismvl}
+- {n: 18, year: 2009, dates: "", place: "Naha, Okinawa, Japan", web: "http://ulsi.esl.miyazaki-u.ac.jp/ULSIWS2009/", program: "", checked: false, host: ismvl}
+- {n: 19, year: 2010, dates: "", place: "Barcelona, Spain", web: "http://ulsi.esl.miyazaki-u.ac.jp/ULSIWS2010/", program: "", checked: false, host: ismvl}
+- {n: 20, year: 2011, dates: "", place: "Tuusula, Finland", web: "http://www.lcs.info.hiroshima-cu.ac.jp/~s_naga/ULSI2011/", program: "", checked: false, host: ismvl}
+- {n: 21, year: 2012, dates: "", place: "Victoria, BC, Canada", web: "http://www.lcs.info.hiroshima-cu.ac.jp/~s_naga/ULSI2012/", program: "", checked: false, host: ismvl}
+- {n: 22, year: 2013, dates: "", place: "Toyama, Japan", web: "http://www.lcs.info.hiroshima-cu.ac.jp/~s_naga/ULSI2013/", program: "", checked: false, host: ismvl}
+- {n: 23, year: 2014, dates: "", place: "Bremen, Germany", web: "http://www.hirokinakaharaoboe.net/ULSIWS2014/", program: "", checked: false, host: ismvl}
+- {n: 24, year: 2015, dates: "", place: "Waterloo, ON, Canada", web: "http://www.hirokinakaharaoboe.net/ULSIWS2015/", program: "", checked: false, host: ismvl}
+- {n: 25, year: 2016, dates: "", place: "Sapporo, Hokkaido, Japan", web: "http://www.hirokinakaharaoboe.net/ULSIWS2016/", program: "", checked: false, host: ismvl}
+- {n: 26, year: 2017, dates: "May 21, 2017", place: "Novi Sad, Serbia", web: "http://www.hirokinakaharaoboe.net/ULSIWS2017/", program: "", checked: true, host: ismvl}
+- {n: 27, year: 2018, dates: "May 15, 2018", place: "Linz, Austria", web: "https://www.ngc.riec.tohoku.ac.jp/ULSIWS2018/", program: "ulsi2018.txt", checked: true, host: ismvl}
+- {n: 28, year: 2019, dates: "May 20, 2019", place: "Fredericton, NB, Canada", web: "https://www.ngc.riec.tohoku.ac.jp/ULSIWS2019/", program: "ulsi2019.txt", checked: true, host: ismvl}
+- {n: 29, year: 2020, dates: "November 11, 2020", place: "Miyazaki, Japan (hybrid)", web: "https://www.ngc.riec.tohoku.ac.jp/ULSIWS2020/", program: "ulsi2020.txt", checked: true, host: ismvl}
+- {n: 30, year: 2021, dates: "May 28, 2021", place: "online", web: "https://www.ngc.riec.tohoku.ac.jp/ULSIWS2021/", program: "ulsi2021.txt", checked: true, host: ismvl}
+- {n: 31, year: 2022, dates: "May 18, 2022", place: "online", web: "https://www.ngc.riec.tohoku.ac.jp/ULSIWS2022/", program: "ulsi2022.txt", checked: true, host: ismvl}
+- {n: 32, year: 2023, dates: "May 21, 2023", place: "Matsue, Shimane, Japan", web: "https://iceng.sakura.ne.jp/ULSIWS2023/index.html", program: "ulsi2023.txt", checked: true, host: ismvl}
+- {n: 33, year: 2024, dates: "May 27, 2024", place: "Brno, Czech Republic", web: "https://iceng.sakura.ne.jp/ULSIWS2024/index.html", program: "ulsi2024.txt", checked: true, host: ismvl}
+- {n: 34, year: 2025, dates: "June 4, 2025", place: "Montreal, Canada", web: "https://iceng.sakura.ne.jp/ULSIWS2025/index.html", program: "ulsi2025.txt", checked: true, host: ismvl}
+- {n: 35, year: 2026, dates: "May 18, 2026", place: "Sendai, Japan", web: "https://iceng.sakura.ne.jp/ULSIWS2026/index.html", program: "ulsi2026.txt", checked: true, host: ismvl}
