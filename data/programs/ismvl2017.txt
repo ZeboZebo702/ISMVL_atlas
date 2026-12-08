@@ -1,0 +1,54 @@
+# ISMVL 2017
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+An Algorithm for Constraint Satisfaction Problem | Dmitriy Zhuk {Dmitriy Zhuk Dblpafxbbfcc}
+Analog-to-Digital Converters Using Not Multi-level But Multi-bit Feedback Paths | Takao Waho {Takao Waho Dblpddxedid}
+PAM-4 Eye Diagram Analysis and Its Monitoring Technique for Adaptive Pre-Emphasis for Multi-valued Data Transmissions | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Takuya Kitamura {Takuya Kitamura Dblpedxfhad}; Yosuke Iijima {Yosuke Iijima Dblpefxfie}
+Fine-Grain Pipelined Reconfigurable VLSI Architecture Based on Multiple-Valued Multiplexer Logic | Katsuhiko Shimabukuro {Katsuhiko Shimabukuro Dblphjxfcca}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+A Novel Ternary Multiplier Based on Ternary CMOS Compact Model | Yesung Kang {Yesung Kang Dblpbcjxebgf}; Jaewoo Kim {Jaewoo Kim Dblpjgxggfh}; Sunmin Kim {Sunmin Kim Dblpbaxbbaag}; Sunhae Shin {Sunhae Shin Dblpcacxhhab}; E-San Jang {E-San Jang Dblpcacxhhea}; Jae Won Jeong {Jae Won Jeong Dblpajxhhfc}; Kyung Rok Kim {Kyung Rok Kim Dblphexeifc}; Seokhyeong Kang {Seokhyeong Kang Dblpbcxiaad}
+Phase Semantics for Multilattice Formalism | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Median Based Calculus for Lattice Polynomials and Monotone Boolean Functions | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Pierre Mercuriali {Pierre Mercuriali Dblpcacxhggh}; Romain Péchoux {Romain Péchoux Dblpajxejfb}; Abdallah Saffidine {Abdallah Saffidine Dblpjjxhfjj}
+Posets of Minors of Functions in Multiple-Valued Logic | Erkko Lehtonen {Erkko Lehtonen Dblpbjxdegb}; Tamás Waldhauser {Tamás Waldhauser Dblpagxfcfa}
+Extending Ideal Paraconsistent Four-Valued Logic | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+On Fixed Points of the Reed-Muller-Fourier Transform | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Suzana Stojkovic {Suzana Stojkovic Dblpiaxeijj}
+Some Spectral Invariant Operations for Multiple-Valued Functions with Homogeneous Disjoint Products in the Polynomial Form | Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Properties of the Two-Sided RMF Spectrum of Matrices | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Towards the Gibbs Characterization of a Class of Quaternary Bent Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Ivan Stojmenović - A Life Well-Spent in the Service of Science | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+On the Nonexistence of Minimal Strong Partial Clones | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Lucien Haddad {Lucien Haddad Dblpcixghje}; Karsten Schölzel {Karsten Schölzel Dblpjgxhgie}
+On the Interval of Boolean Strong Partial Clones Containing Only Projections as Total Operations | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Lucien Haddad {Lucien Haddad Dblpcixghje}; Victor Lagerqvist {Victor Lagerkvist Dblpbcjxfgdi}; Biman Roy {Biman Roy Dblpbiexiefe}
+A Note on Intervals of Słupecki Partial Clones | Lucien Haddad {Lucien Haddad Dblpcixghje}; Karsten Schölzel {Karsten Schölzel Dblpjgxhgie}
+Three Classes of Closed Sets of Monomials | Hajime Machida {Hajime Machida Dblpgfxgffc}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}
+Hintikka Style Game Rules for Semi-Fuzzy Quantifiers | Christian G. Fermüller {Christian G. Fermüller Dblpfxcgfermuller}; Matthias F. J. Hofer {Matthias F. J. Hofer Dblpbhcxiehf}
+Term Models of Horn Clauses over Rational Pavelka Predicate Logic | Vicent Costa {Vicent Costa Dblpbgjxffjh}; Pilar Dellunde {Pilar Dellunde Dblpfjxdaed}
+Non-Deterministic Matrices in Action: Expansions, Refinements, and Rexpansions | Arnon Avron {Arnon Avron Dblpdfxdaba}; Yoni Zohar {Yoni Zohar Dblpbehxgaii}
+Physical Unclonable Functions Based on Carbon Nanotube FETs | Mona Moradi {Mona Moradi Dblpbggxeaie}; Sha Tao {Sha Tao Dblpcjxbfba}; Reza Faghih Mirzaee {Reza Faghih Mirzaee Dblpghxebad}
+TVL-TRNG: Sub-Microwatt True Random Number Generator Exploiting Metastability in Ternary Valued Latches | Sha Tao {Sha Tao Dblpcjxbfba}; Elena Dubrova {Elena Dubrova Dblpiexfifg}
+A Systematic Design of Tamper-Resistant Galois-Field Arithmetic Circuits Based on Threshold Implementation with (d + 1) Input Shares | Rei Ueno {Rei Ueno Dblpbehxhhff}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Deep Learning for Autonomous Vehicles | Branislav Kisacanin {Branislav Kisacanin Dblpijxdebb}
+Discovery of Multiple-Valued Bent Functions in Galois Field and Reed-Muller-Fourier Domains | Milos Radmanovic {Milos Radmanovic Dblpbefxchgi}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Fast Computation of the Discrete Pascal Transform | Dusan B. Gajic {Dusan B. Gajic Dblpbdaxiebg}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Exploiting Many-Valued Variables in MaxSAT | Josep Argelich {Josep Argelich Dblpdhxcjbc}; Chu Min Li {Chu Min Li Dblpdfxfcdj}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+An Exact Optimization Algorithm for Linear Decomposition of Index Generation Functions | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Algebraic and Combinatorial Methods for Reducing the Number of Variables of Partially Defined Discrete Functions | Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}; Pekka Astola {Pekka Astola Dblpbfcxgdjh}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Ioan Tabus {Ioan Tabus Dblpicxfgfc}
+Skipping Embedding in the Design of Reversible Circuits | Alwin Zulehner {Alwin Zulehner Dblpbjjxbhdc}; Robert Wille {Robert Wille Dblpjixbhee}
+Exact Synthesis of Ternary Reversible Functions Using Ternary Toffoli Gates | Abhoy Kole {Abhoy Kole Dblpbgdxjiie}; P. Mercy Nesa Rani {P. Mercy Nesa Rani Dblpcabxicca}; Kamalika Datta {Kamalika Datta Dblpcexbbbgb}; Indranil Sengupta {Indranil Sengupta Dblpabxfbdfyb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Extensions to the Reversible Hardware Description Language SyReC | Zaid Al-Wardi {Zaid Al-Wardi Dblpbgexaaea}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Study of Reversible Ternary Functions with Homogeneous Component Functions | Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}; Krzysztof Podlaski {Krzysztof Podlaski Dblpbccxhgeg}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Index Generation Functions: Minimization Methods | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Natural Deduction for Connexive Paraconsistent Quantum Logic | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Study of GPU Acceleration in Genetic Algorithms for Quantum Circuit Synthesis | Martin Lukac {Martin Lukac Dblphhxfaic}; Georgiy Krylov {Georgiy Krylov Dblpcacxhhbj}
+On the Fault Tolerance of Stochastic Decoders | Assem S. Hussein {Assem S. Hussein Dblpcgbxaaed}; Mohamed I. Elmasry {Mohamed I. Elmasry Dblpfjxdade}; Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}
+Evaluation of Stochastic Cascaded IIR Filters | Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Shunsuke Koshita {Shunsuke Koshita Dblpdgxbiag}; Shuichi Sakamoto {Shuichi Sakamoto Dblpfexdcdc}; Masayuki Kawamata {Masayuki Kawamata Dblphdxcbjc}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+The Groupoid-Based Logic for Lattice Effect Algebras | Ivan Chajda {Ivan Chajda Dblpegxeecj}; Helmut Länger {Helmut Länger Dblpdcxbha}; Jan Paseka {Jan Paseka Dblpcfxcdab}
+Centralizing Monoids and the Arity of Witnesses | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Computing Uniform Interpolants in Nilpotent Minimum Logic | Diego Valota {Diego Valota Dblpbbfxgccc}
+Nomura Parameters for S-Threshold Functions | Ivan Prokic {Ivan Prokic Dblpcacxhgge}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}
+Error Bounded Exact BDD Minimization in Approximate Computing | Saman Fröhlich {Saman Fröhlich Dblpcacxhgia}; Daniel Große {Daniel Große Dblpgixhfi}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Multi-valued Decision Diagrams for k-Out-of-n Three-State Systems | Miroslav Kvassay {Miroslav Kvassay Dblpbdixchac}; Elena Zaitseva {Elena N. Zaitseva Dblpgfxfbfb}; Vitaly G. Levashenko {Vitaly G. Levashenko Dblpddxghjh}; Jozef Kostolný {Jozef Kostolný Dblpbdixcjje}
+A Random Forest Using a Multi-valued Decision Diagram on an FPGA | Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}; Akira Jinguji {Akira Jinguji Dblpcaaxchfa}; Simpei Sato {Simpei Sato Dblpbjhxjfei}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Classifying Functions with Exact Synthesis | Winston Haaswijk {Winston Haaswijk Dblpbggxhabb}; Eleonora Testa {Eleonora Testa Dblpbifxihhb}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+OR-Inverter Graphs for the Synthesis of Optical Circuits | Arighna Deb {Arighna Deb Dblpbdaxebdc}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+CMOS-Compatible Ternary Device Platform for Physical Synthesis of Multi-valued Logic Circuits | Sunhae Shin {Sunhae Shin Dblpcacxhhab}; Esan Jang {E-San Jang Dblpcacxhhea}; Jae Won Jeong {Jae Won Jeong Dblpajxhhfc}; Kyung Rok Kim {Kyung Rok Kim Dblphexeifc}

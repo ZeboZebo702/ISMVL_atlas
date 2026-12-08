@@ -1,0 +1,54 @@
+# ISMVL 2016
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Elucidation of Brain Activities by Electroencephalograms and Its Application to Brain Computer Interface | Takahiro Yamanoi {Takahiro Yamanoi Dblphgxghj}
+Energy-Efficient and Highly-Reliable Nonvolatile FPGA Using Self-Terminated Power-Gating Scheme | Daisuke Suzuki {Daisuke Suzuki Dblpeixgbji}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+CNTFET-RFB: An Error Correction Implementation for Multi-valued CNTFET Logic | Gopalakrishnan Sundararajan {Gopalakrishnan Sundararajan Dblpbecxcigc}; Chris Winstead {Chris Winstead Dblpidxccih}
+Ternary Versus Binary Multiplication with Current-Mode CNTFET-Based K-Valued Converters | Mona Moradi {Mona Moradi Dblpbggxeaie}; Reza Faghih Mirzaee {Reza Faghih Mirzaee Dblpghxebad}; Keivan Navi {Keivan Navi Dblpdixddaj}
+Design of Ratioless Ternary Inverter Using Graphene Barristor | Sunwoo Heo {Sunwoo Heo Dblpbidxefhe}; Jinwoo Noh {Jinwoo Noh Dblpbidxefba}; Yun Ji Kim {Yun Ji Kim Dblpbidxefic}; So-Young Kim {So-Young Kim Dblphgxbhe}; Abdul Karim Khan {Abdul Karim Khan Dblpbidxeehd}; Byoung Hun Lee {Byoung Hun Lee Dblpedxgfch}
+Re-Writing HDL Descriptions for Line-Aware Synthesis of Reversible Circuits | Zaid Al-Wardi {Zaid Al-Wardi Dblpbgexaaea}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+An Improved Factorization Approach to Reversible Circuit Synthesis Based on EXORs of Products of EXORs | Linh Tran {Linh Tran Dblpbdaxiegf}; Addison Gronquist {Addison Gronquist Dblpbdaxieeb}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; John S. Caughman IV {John S. Caughman IV Dblpbjxeifb}
+Fault Detection in Parity Preserving Reversible Circuits | Nils Przigoda {Nils Przigoda Dblpfexbbagb}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Notes on Majority Boolean Algebra | Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}; Luca Gaetano Amarù {Luca Gaetano Amarù Dblpbcjxhhbj}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}; Giovanni De Micheli {Giovanni De Micheli Dblpdxgdemicheli}
+Realization of Associative Image Search: Development of Image Retrieval Platform for Enhancing Serendipity | Miki Haseyama {Miki Haseyama Dblpcjxfjie}
+An FFT Circuit Using Nested RNS in a Digital Spectrometer for a Radio Telescope | Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Hiroyuki Nakanishi {Hiroyuki Nakanishi Dblpidxgbfg}; Kazumasa Iwai {Kazumasa Iwai Dblpbeaxcbfb}; Tohru Nagao {Tohru Nagao Dblpbidxecid}; Naoya Ogawa {Naoya Ogawa Dblpbidxegbj}
+Double-Rate Equalization Using Tomlinson-Harashima Precoding for Multi-valued Data Transmission | Yosuke Iijima {Yosuke Iijima Dblpefxfie}; Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}
+Context-Based Error Correction Scheme Using Recurrent Neural Network for Resilient and Efficient Intra-Chip Data Transmission | Naoto Sugaya {Naoto Sugaya Dblpbidxedgd}; Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Monomial Clones: Local Results and Global Properties | Hajime Machida {Hajime Machida Dblpgfxgffc}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}
+Centralizing Monoids on a Three-Element Set Related to Binary Idempotent Functions | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Minimal Weighted Clones with Boolean Support | Peter G. Jeavons {Peter G. Jeavons Dblpjxpeterjeavons}; Andrius Vaicenavicius {Andrius Vaicenavicius Dblpbidxeeee}; Stanislav Zivný {Stanislav Zivný Dblpzxstanislavzivny}
+An Efficient Heuristic for Linear Decomposition of Index Generation Functions | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Index Generation Functions Based on Linear and Polynomial Transformations | Helena Astola {Helena Astola Dblpdixbaida}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}
+An Algebraic Approach to Reducing the Number of Variables of Incompletely Defined Discrete Functions | Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}; Pekka Astola {Pekka Astola Dblpbfcxgdjh}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Ioan Tabus {Ioan Tabus Dblpicxfgfc}
+A Realization of Index Generation Functions Using Multiple IGUs | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Set Representation of Partial Dynamic De Morgan Algebras | Ivan Chajda {Ivan Chajda Dblpegxeecj}; Jan Paseka {Jan Paseka Dblpcfxcdab}
+Tolerance Distances on Minimal Coverings | Catalin Zara {Catalin Zara Dblpbhxcaha}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+Paraconsistent Double Negation That Can Simulate Classical Negation | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Cut-Free Systems for Restricted Bi-Intuitionistic Logic and Its Connexive Extension | Norihiro Kamide {Norihiro Kamide Dblpjcxchef}
+Power of Enumeration - BDD/ZDD-Based Techniques for Discrete Structure Manipulation | Shin-ichi Minato {Shin-ichi Minato Dblpchxddhe}
+Integrated Synthesis of Linear Nearest Neighbor Ancilla-Free MCT Circuits | Md. Mazder Rahman {Md. Mazder Rahman Dblpfjxecid}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}; Robert Wille {Robert Wille Dblpjixbhee}
+Technology Mapping of Reversible Circuits to Clifford+T Quantum Circuits | Nabila Abdessaied {Nabila Abdessaied Dblpbdaxiecd}; Matthew Amy {Matthew Amy Dblpbbgxdaeg}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Nearest-Neighbor and Fault-Tolerant Quantum Circuit Implementation | Laxmidhar Biswal {Laxmidhar Biswal Dblpbhhxfhde}; Chandan Bandyopadhyay {Chandan Bandyopadhyay Dblpbehxhgif}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Hafizur Rahaman {Hafizur Rahaman Dblpcdxcbjeyb}
+Some Properties of Generalized State Operators on Residuated Lattices | Michiro Kondo {Michiro Kondo Dblpecxdgbi}; Mayuka F. Kawaguchi {Mayuka F. Kawaguchi Dblpcixcjhg}
+Simple Characterizations of Perfect Residuated Lattices | Michiro Kondo {Michiro Kondo Dblpecxdgbi}
+SPRUCE, an Embedded Compact Stack Machine for IGBT Power Modules | Andrew Shorten {Andrew Shorten Dblpbidxefja}; Wai Tung Ng {Wai Tung Ng Dblpihxjieh}
+Gray-Scale Morphology Based Image Segmentation and Character Extraction Using SVM | Jianjun Chen {Jianjun Chen Dblpcaxbadg}; Noboru Takagi {Noboru Takagi Dblpffxbgc}
+A Low-Voltage and Low-Power CMOS Temperature Sensor Circuit with Digital Output for Wireless Healthcare Monitoring System | Agung Setia Budi {Agung Setia Budi Dblpdafxiiie}; Ryota Sakamoto {Ryota Sakamoto Dblpigxdbcf}; Hiroki Tamura {Hiroki Tamura Dblpgjxdhaj}; Koichi Tanno {Koichi Tanno Dblpbixfbie}
+Dependency Analysis of BMI in Health Checkup Blood Data | Mizuki Higuchi {Mizuki Higuchi Dblpbidxeecd}; Ken-ichi Sorachi {Ken-ichi Sorachi Dblpbhhxbhff}; Yutaka Hata {Yutaka Hata Dblpaaxeidg}
+Novel Instrumentation Amplifier Architectures Insensitive to Resistor Mismatches and Offset Voltage for Biological Signal Processing | Zainul Abidin {Zainul Abidin Dblpbgjxecfa}; Koichi Tanno {Koichi Tanno Dblpbixfbie}; Shota Mago {Shota Mago Dblpbidxegdg}; Hiroki Tamura {Hiroki Tamura Dblpgjxdhaj}
+Study Support System of Character Drawing Considering Feeling Evaluation | Ryuichi Murakami {Ryuichi Murakami Dblpbghxfggg}; Noriaki Muranaka {Noriaki Muranaka Dblpfcxcgag}
+Gibbs Characterization of Binary and Ternary Bent Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Jaakko T. Astola {Jaakko Astola Dblpaxjaakkoastola}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+On Constructing Secure and Hardware-Efficient Invertible Mappings | Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Formal Design of Pipelined GF Arithmetic Circuits and Its Application to Cryptographic Processors | Rei Ueno {Rei Ueno Dblpbehxhhff}; Yukihiro Sugawara {Yukihiro Sugawara Dblpbghxcibb}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Realization of FIR Digital Filters Based on Stochastic/Binary Hybrid Computation | Shunsuke Koshita {Shunsuke Koshita Dblpdgxbiag}; Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Masahide Abe {Masahide Abe Dblpjexefd}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Masayuki Kawamata {Masayuki Kawamata Dblphdxcbjc}
+The Pascal Triangle (1654), the Reed-Muller-Fourier Transform (1992), and the Discrete Pascal Transform (2005) | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}
+New Two-Qubit Gate Library with Entanglement | Md Belayet Ali {Md Belayet Ali Dblpbidxeeah}; Takashi Hirayama {Takashi Hirayama Dblpbdxbfhd}; Katsuhisa Yamanaka {Katsuhisa Yamanaka Dblpehxbgbe}; Yasuaki Nishitani {Yasuaki Nishitani Dblpacxdagb}
+Quantum p-Valued Toffoli and Deutsch Gates with Conjunctive or Disjunctive Mixed Polarity Control | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Logic Synthesis for Quantum State Generation | Philipp Niemann {Philipp Niemann Dblpbdbxgjahyb}; Rhitam Datta {Rhitam Datta Dblpbidxedhe}; Robert Wille {Robert Wille Dblpjixbhee}
+Quantum Algorithmic Complexity of Three-Qubit Pure States | Martin Lukac {Martin Lukac Dblphhxfaic}; Aikaterini Mandilara {Aikaterini Mandilara Dblpbidxegdd}
+A Study on Realizing Awareness Using 3VL-MLP | Qiangfu Zhao {Qiangfu Zhao Dblpfbxbgga}
+Multi-valued Problem Solvers | Bernd Steinbach {Bernd Steinbach Dblpjgxbage}; Stefan Heinrich {Stefan Heinrich Dblpdaxcbda}; Christian Posthoff {Christian Posthoff Dblpaixfdef}
+A Bit-Vector Approach to Satisfiability Testing in Finitely-Valued Logics | Joan Ramon Soler {Joan Ramon Soler Dblpbidxaiia}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+On the Inadmissible Class of Multiple-Valued Faulty-Functions under Stuck-at Faults | Debabani Chowdhury {Debabani Chowdhury Dblpbdfxfjdj}; Debesh K. Das {Debesh K. Das Dblpdxdebeshkumardas}; Bhargab B. Bhattacharya {Bhargab B. Bhattacharya Dblpbxbhargabbbhattacharya}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}

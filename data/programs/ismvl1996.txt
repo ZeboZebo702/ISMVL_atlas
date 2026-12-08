@@ -1,0 +1,55 @@
+# ISMVL 1996
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+As You Like Them: Connectives in Fuzzy Logic | Claudi Alsina {Claudi Alsina Dblpcbxcbgc}
+Verification of Multi-Valued Logic Networks | Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+New Interpolation Algorithms for Multiple-Valued Reed-Muller Forms | Zeljko Zilic {Zeljko Zilic Dblphfxbfig}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+Family of Fast Mixed Arithmetic Logic Transforms for Multiple-Valued Input Binary Functions | Susanto Rahardja {Susanto Rahardja Dblpjixdade}; Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}
+Non-Archimedean Models of Lukasiewicz Logic | Antonio Di Nola {Antonio Di Nola Dblpgbxdfb}
+A Necessary and Sufficient Condition for Lukasiewicz Logic Functions | Noboru Takagi {Noboru Takagi Dblpffxbgc}; Kyoichi Nakashima {Kyoichi Nakashima Dblpibxbaea}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+Propositional Skew Boolean Logic | Robert J. Bignall {Robert J. Bignall Dblpejxcada}; Matthew Spinks {Matthew Spinks Dblpjdxfhbj}
+Fault Diagnosis System Based on Sensitivity Analysis and Fuzzy Logic | Luis J. de Miguel {Luis J. de Miguel Dblpchxbddj}; Margarita Mediavilla {Margarita Mediavilla Dblpdexghac}; José Ramón Perán González {José Ramón Perán González Dblphfxfieb}
+Testability of Generalized Multiple-Valued Reed-Muller Circuits | Elena Dubrova {Elena Dubrova Dblpiexfifg}; Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}
+Design of One-Vector Testable Binary Systems Based on Ternary Logic | Mou Hu {Mou Hu Dblpjfxcjhc}
+A Literal Gate Using Resonant-Tunneling Devices | Takao Waho {Takao Waho Dblpddxedid}; Kevin J. Chen {Kevin J. Chen Dblpiaxbfca}; Masafumi Yamamoto {Masafumi Yamamoto Dblphfxbehj}
+A Multiple-Valued Ferroelectric Content-Addressable Memory | Ali Sheikholeslami {Ali Sheikholeslami Dblpfixgdga}; P. Glenn Gulak {P. Glenn Gulak Dblpgxpglenngulak}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Interband RTDs with Nanoelectronic HBT-LED Structures for Multiple-Valued Computation | Lutz J. Micheel {Lutz J. Micheel Dblphexfheh}; Hans L. Hartnagel {Hans L. Hartnagel Dblpgbxcbgj}
+Low-Energy Logic Circuit Techniques for Multiple-Valued Logic | K. Wayne Current {K. Wayne Current Dblpdixdfbc}; Vojin G. Oklobdzija {Vojin G. Oklobdzija Dblpccxbaia}; Dragan Maksimovic {Dragan Maksimovic Dblpjaxeibe}
+A Ternary Systolic Product-Sum Circuit for GF(3m) using Neuron MOSFETs | Noriaki Muranaka {Noriaki Muranaka Dblpfcxcgag}; Shigenobu Arai {Shigenobu Arai Dblpfcxcffj}; Shigeru Imanishi {Shigeru Imanishi Dblpegxfecg}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}
+New MVL-PLA Structures Based on Current-Mode CMOS Technology | Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}; Muhammad Nayyar Hasan {Muhammad Nayyar Hasan Dblpfexeafd}
+Design of Highly Parallel Linear Digital Circuits Based on Symbol-Level Redundancy | Masami Nakajima {Masami Nakajima Dblpaaxgafj}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+On the Use of VHDL as a Multi-Valued Logic Simulator | Côme Rozon {Côme Rozon Dblpcidxdjci}
+Commodious Axiomatization of Quantifiers in Multiple-Valued Logic | Reiner Hähnle {Reiner Hähnle Dblphxreinerhahnle}
+The Incidence Propagation Method | Weiru Liu {Weiru Liu Dblplxweiruliu}
+Approximative Conjunctions Processing by Multi-Valued Logic | Herman Akdag {Herman Akdag Dblpaxhermanakdag}; Myriam Mokhtari {Myriam Mokhtari Dblpjdxfifi}
+Intuitionistic Counterparts of Finitely-Valued Logics | Matthias Baaz {Matthias Baaz Dblpdcxcadb}; Christian G. Fermüller {Christian G. Fermüller Dblpfxcgfermuller}
+Helena Rasiowa - A View of the Academic Trajectory and the Influence upon Polish and the International Scientific Community | G. Malinowski {G. Malinowski Dblpabxccda}
+On the Contributions of Helena Rasiowa to Mathematical Logic | Josep Maria Font {Josep Maria Font Dblpafxbigj}
+From Pure to Approximate Logic | Ton Sales {Ton Sales Dblpeixfhij}
+Associativeness versus Recursiveness | Vincenzo Cutello {Vincenzo Cutello Dblpjfxcdd}; Elisenda Molina {Elisenda Molina Dblpfbxddgd}; Javier Montero {Javier Montero Dblpdaxcda}
+Rational Transitivity and its Models | Hassan Bezzazi {Hassan Bezzazi Dblpajxcjbi}; Ramón Pino Pérez {Ramón Pino Pérez Dblpjgxbdba}
+Several Remarks on the Complexity of Set-Valued Switching Functions | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Corina Reischer {Corina Reischer Dblpchxbadc}
+Petri Net Representation of Fuzzy Reasoning under Incomplete Information | Alberto Bugarín {Alberto Bugarín Dblpgexcggd}; Purificación Cariñena {Purificación Cariñena Dblpfbxdccj}; Manuel Fernández Delgado {Manuel Fernández Delgado Dblpeaxhaaf}; Senén Barro {Senén Barro Dblpiixchdh}
+Weight Structures for Approximate Reasoning with Weighted Expressions | S. Lehmke {S. Lehmke Dblpjexgfah}
+Reasoning in Inconsistent Stratified Knowledge Bases | Salem Benferhat {Salem Benferhat Dblpjfxfgbd}; Didier Dubois {Didier Dubois Dblpdxdidierdubois}; Henri Prade {Henri Prade Dblppxhenriprade}
+Inference in Fuzzy Logic via Generalized Constraint Propagation | Lotfi A. Zadeh {Lotfi A. Zadeh Dblpzxlazadeh}
+On Isomorphisms between the Lattice of Tolerance Relations and Lattices of Clusterings | Helmut Thiele {Helmut Thiele Dblpjjxgebj}
+An Algebraic Approach to Hyperalgebras | Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Wave-Parallel Computing Technique for Neural Networks Based on Amplitude-Modulated Waves | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Yoshisato Sasaki {Yoshisato Sasaki Dblpajxfhgb}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Design of Multivalued Circuits using Genetic Algorithms | Wenjun Wang {Wenjun Wang Dblpcbxfjeb}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Quaternary Universal-Literal CAM for Cellular Logic Image Processing | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Manabu Arakaki {Manabu Arakaki Dblphaxfica}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Multi-Valued Decoder Based on Resonant Tunneling Diodes in Current Tapping Mode | Hao Tang {Hao Tang Dblpahxfhfb}; Hung Chang Lin {Hung Chang Lin Dblphaxbcda}
+Planarity in ROMDD's of Multiple-Valued Symmetric Functions | Jon T. Butler {Jon T. Butler Dblpefxbcj}; J. L. Nowlin {J. L. Nowlin Dblpeaxcgjd}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Multiple-Valued Decision Diagrams with Symmetric Variable Nodes | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Noriaki Muranaka {Noriaki Muranaka Dblpfcxcgag}
+A Method to Represent Multiple-Output Switching Functions by Using Multi-Valued Decision Diagrams | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Complex Spectral Decision Diagrams | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}
+Polynomial Completeness Criteria in Finite Boolean Algebras | Boris A. Romov {Boris A. Romov Dblpfixgjif}
+Technique of Computing Logic Derivatives for MVL-Functions | Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}; Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vitaly G. Levashenko {Vitaly G. Levashenko Dblpddxghjh}; I. Bondar {I. Bondar Dblpdexbhge}
+On the Lattice of Partial Clones on a Finite Set | Lucien Haddad {Lucien Haddad Dblpcixghje}; Jean Fugère {Jean Fugère Dblpagxfhej}
+The Deepest Repetition-Free Decompositions of Non-Singular Functions of Finite-Valued Logics | F. Sokhatsky {F. Sokhatsky Dblpefxghcj}
+DT - An Automated Theorem Prover for Multiple-Valued First-Order Predicate Logics | Stefan Gerberding {Stefan Gerberding Dblpacxfcjd}
+Logic Expressions of Monotonic Multiple-Valued Functions | Kyoichi Nakashima {Kyoichi Nakashima Dblpibxbaea}; Y. Nakamura {Y. Nakamura Dblpbfxdfgj}; Noboru Takagi {Noboru Takagi Dblpffxbgc}
+Efficiently Irreducible Bases in Multiple-Valued Logic | Grant Pogosyan {Grant Pogosyan Dblpgfxbfib}
+Logical Not Polynomial Forms to Represent Multiple-Valued Functions | Elena N. Zaitseva {Elena N. Zaitseva Dblpgfxfbfb}; Tatiana Kalganova {Tatiana Kalganova Dblpcfxedci}; Evgeny G. Kochergov {Evgeny G. Kochergov Dblpbfxgidj}

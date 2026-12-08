@@ -1,0 +1,48 @@
+# ISMVL 2005
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 5 records with no authors.
+Classical vs Quantum Fingerprinting | Barry C. Sanders {Barry C. Sanders Dblpgbxegbe}
+An Abstract Axiomatization of the Notion of Entropy | Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+On Prior's Three-Valued Modal Logic Q | Seiki Akama {Seiki Akama Dblpabxgaaa}; Yasunori Nagata {Yasunori Nagata Dblpacxcehi}
+Polynomial Ring Calculus for Many-Valued Logics | Walter Alexandre Carnielli {Walter Alexandre Carnielli Dblpaaxdhjj}
+Partially Ordered Set with Residuated t-norm | Michiro Kondo {Michiro Kondo Dblpecxdgbi}; Mayuka F. Kawaguchi {Mayuka F. Kawaguchi Dblpcixcjhg}
+A Two-Bit-per-Cell Content-Addressable Memory Using Single-Electron Transistors | Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Hiroshi Inokawa {Hiroshi Inokawa Dblpdhxgfdj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}; Yasuo Takahashi {Yasuo Takahashi Dblphhxdiej}
+Multi-Valued DNA-Based Electronic Nanodevices | Marina Alexandra Lyshevski {Marina Alexandra Lyshevski Dblpajxbhah}
+A Design of 10-GHz Delta-Sigma Modulator using a 4-Level Differential Resonant-Tunneling Quantizer | Keisuke Eguchi {Keisuke Eguchi Dblpbcxdfjh}; Masaru Chibashi {Masaru Chibashi Dblpddxdiag}; Takao Waho {Takao Waho Dblpddxedid}
+Multi-Valued Nanoelectronics With Fullerenes | Sergey Edward Lyshevski {Sergey Edward Lyshevski Dblpbexfiha}
+A Novel Ternary Switching Element Using CMOS Recharge Semi Floating-Gate Devices | Henning Gundersen {Henning Gundersen Dblpdexccac}; Renè Jensen {Renè Jensen Dblpaixgjje}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+Test Generation and Fault Localization for Quantum Circuits | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Jacob D. Biamonte {Jacob D. Biamonte Dblpeaxijba}; Martin Lukac {Martin Lukac Dblphhxfaic}
+Complete Bi-Decomposition of Multiple-Valued Functions Using MIN and MAX Gates | Bernd Steinbach {Bernd Steinbach Dblpjgxbage}; Christian Lang {Christian Lang Dblphcxcbgiyb}
+Hardware to Compute Walsh Coefficients | Yukihiro Iguchi {Yukihiro Iguchi Dblpcjxdech}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Three Dimensional Multi-Valued Design in Nanoscale Integrated Circuits | Sergey Edward Lyshevski {Sergey Edward Lyshevski Dblpbexfiha}
+Multiple-Valued Logic Approach for a Systolic^2 AB Circuit in Galois Field | Nabil Abu-Khader {Nabil Abu-Khader Dblpdbxbcbf}; Pepe Siy {Pepe Siy Dblpsxpepesiy}
+On the Partial Hyperclone Lattice | Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}; Gradimir Vojvodic {Gradimir Vojvodic Dblpfexcjc}
+Partial Clones Determined by Concatenated Relations | Lucien Haddad {Lucien Haddad Dblpcixghje}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Semirigid Equivalence Relations - A New Proof Method | Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}; Hisayuki Tatsumi {Hisayuki Tatsumi Dblpgaxgbfi}
+Multiple-Valued VLSI Architecture for Intra-Chip Packet Data Transfer | Tomoaki Hasegawa {Tomoaki Hasegawa Dblpbixfea}; Yuya Homma {Yuya Homma Dblpejxfbfg}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Implementation and Evaluation of a Fine-Grain Multiple-Valued Field Programmable VLSI Based on Source-Coupled Logic | Haque Mohammad Munirul {Haque Mohammad Munirul Dblphaxdcjf}; Tomoaki Hasegawa {Tomoaki Hasegawa Dblpbixfea}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Multiple-Valued Caches for Power-Efficient Embedded Systems | Emre Özer {Emre Özer Dblpdfxegdhyb}; Resit Sendag {Resit Sendag Dblpifxdgej}; David Gregg {David Gregg Dblpgxdavidgregg}
+Analog Soft Decoding for Multi-Level Memories | Chris Winstead {Chris Winstead Dblpidxccih}
+Multiple-Valued Duplex Asynchronous Data Transfer Scheme for Interleaving in LDPC Decoders | Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Signed-digit CMOS (SD-CMOS) Logic Circuits with Dynamic Operation | Hideki Fukuda {Hideki Fukuda Dblpjbxecjg}
+The Alleged Limitations of Fuzzy Control | Phil Serchuk {Phil Serchuk Dblpecxghdg}
+A New Aspect for the Optimization of Fuzzy If-Then Rules | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Rodrigo Salas {Rodrigo Salas Dblpbgxbfec}
+Approaching the Physical Limits of Computing | Michael P. Frank {Michael P. Frank Dblpcixfia}
+Remarks on the Structure of Matrix-Valued Spectral Transforms on Finite Non-Abelian Groups | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}
+The Karhunen-Loève Transform of Discrete MVL Functions | Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Properties and Relations of Quaternary Linearly Independent Helix Transformations | Cheng Fu {Cheng Fu Dblpejxchfjyb}; Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}
+Classes of Fastest Quaternary Linearly Independent Transformations | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cheng Fu {Cheng Fu Dblpejxchfjyb}
+Many-Valued Intuitionistic Implication and Inference Closure in a Bilattice-Based Logic | Zoran Majkic {Zoran Majkic Dblpggxeajc}
+A Note on Triangulation of PostAlgebras and "Leibnizian" Lattices | Michel Serfati {Michel Serfati Dblpdaxgici}
+Centralizers of Monoids Containing the Symmetric Group | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Hahoe KAIST Robot Theatre: Learning Rules of Interactive Robot Behavior as a Multiple-Valued Logic Synthesis Problem | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jong-Hwan Kim {Jong-Hwan Kim Dblpeaxcgic}; Martin Lukac {Martin Lukac Dblphhxfaic}; Jeff Allen {Jeff Allen Dblpabxgbhd}; Stefan Gebauer {Stefan Gebauer Dblpjhxddeh}
+Controlling the Memory During Manipulation of Word-Level Decision Diagrams | Sebastian Kinder {Sebastian Kinder Dblphaxdcbh}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Radix Converters: Complexity and Implementation by LUT Cascades | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Dynamic Reliability Indices for k-out-of-n Multi-State System | Elena N. Zaitseva {Elena N. Zaitseva Dblpgfxfbfb}; Vitaly G. Levashenko {Vitaly G. Levashenko Dblpddxghjh}; Karol Matiasko {Karol Matiasko Dblpbeaxdjah}; Seppo Puuronen {Seppo Puuronen Dblpidxcjgj}
+A Characterization of Antisymmetry in Boolean and Multi-Valued Functions | Jacqueline E. Rice {Jacqueline E. Rice Dblpifxfeaj}; Jon C. Muzio {Jon C. Muzio Dblpmxjoncmuzio}
+Estimation of Average Multiple-Valued Logic Circuit Size Using Monte Carlo Simulation Technique | Daniel H.-Y. Teng {Daniel H.-Y. Teng Dblpihxfjhj}; Ronald J. Bolton {Ronald J. Bolton Dblpfhxdgfe}
+Normal Forms for the One-Variable Fragment of Hájek's Basic Logic | Stefano Aguzzoli {Stefano Aguzzoli Dblpbhxfbcb}; Brunella Gerla {Brunella Gerla Dblpgxbgerla}
+Mapping Many-Valued CNF Formulas to Boolean CNF Formulas | Carlos Ansótegui {Carlos Ansótegui Dblpdcxcfgh}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+Quantification in Non-Deterministic Multi-Valued Structures | Arnon Avron {Arnon Avron Dblpdfxdaba}; Anna Zamansky {Anna Zamansky Dblpjgxcihf}

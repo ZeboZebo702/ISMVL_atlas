@@ -1,0 +1,60 @@
+# ISMVL 2004
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Hard vs. Soft: The Central Question of Pre-Fabricated Silicon | Jonathan Rose {Jonathan Rose Dblprxjonathanrose}
+Multiple-Input Resonant-Tunneling Logic Gates for Flash A/D Converter Applications | Yuki Tsuji {Yuki Tsuji Dblpaexedia}; Takao Waho {Takao Waho Dblpddxedid}
+A Novel Multiple-Valued Logic Design Using Ballistic Carbon Nanotube FETs | Arijit Raychowdhury {Arijit Raychowdhury Dblpgaxeeea}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+Multiple-Valued Multiple-Rail Encoding Scheme for Low-Power Asynchronous Communication | Tomohiro Takahashi {Tomohiro Takahashi Dblpaixeabj}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Ultra-Fine-Grain Field-Programmable VLSI Using Multiple-Valued Source-Coupled Logic | Haque Mohammad Munirul {Haque Mohammad Munirul Dblphaxdcjf}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Resolution-Based Decision Procedures for the Positive Theory of Some Finitely Generated Varieties of Algebras | Viorica Sofronie-Stokkermans {Viorica Sofronie-Stokkermans Dblpsxvioricasofroniestokkermans}
+Uniform Description of Calculi for All t-Norm Logics | Stefano Aguzzoli {Stefano Aguzzoli Dblpbhxfbcb}
+Weakly Associative Functions on [0, 1] as Logical Connectives | Mayuka F. Kawaguchi {Mayuka F. Kawaguchi Dblpcixcjhg}; Masaaki Miyakoshi {Masaaki Miyakoshi Dblpbexgfhd}
+Automata over MV-Algebra | Brunella Gerla {Brunella Gerla Dblpgxbgerla}
+Quantum Communication Complexity: A Survey | Gilles Brassard {Gilles Brassard Dblpbxgbrassard}
+Ternary Galois Field Expansions for Reversible Logic and Kronecker Decision Diagrams for Ternary GFSOP Minimization | Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Mujibur R. Khan {Mujibur R. Khan Dblpfexfcdd}
+On Universality of General Reversible Multiple-Valued Logic Gates | Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Mozammel H. A. Khan {Mozammel H. A. Khan Dblpabxedgi}
+A Synthesis Method for MVL Reversible Logi | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Dmitri Maslov {Dmitri Maslov Dblpgexfgh}
+Reversible Fast Permutation Transforms for Quantum Circuit Synthesi | Anas N. Al-Rabadi {Anas N. Al-Rabadi Dblpidxhacd}
+Quantum Circuit Synthesis Using Classes of GF(3) Reversible Fast Spectral Transforms | Anas Al-Rabadi {Anas Al-Rabadi Dblpegxegei}
+On Partial Clones containing Maximal Clones | Lucien Haddad {Lucien Haddad Dblpcixghje}; Dietlinde Lau {Dietlinde Lau Dblpjjxdfhe}
+Monoids whose Centralizer is the Least Clone | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Algebraic Properties of Totally Irreducible Elements of Clone Lattices | Grant Pogosyan {Grant Pogosyan Dblpgfxbfib}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Minimal Partial Hyperclones on a Two-Element Set | Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}; Gradimir Vojvodic {Gradimir Vojvodic Dblpfexcjc}
+Some Properties of Local Partial Clones on an Infinite Set | Boris A. Romov {Boris A. Romov Dblpfixgjif}
+Signed Digit CMOS (SD-CMOS) Logic Circuits with Static Operation | Hideki Fukuda {Hideki Fukuda Dblpjbxecjg}
+A Systolic Parallel Multiplier over GF(3m) Using Neuron-MOS DLC | Omid Mirmotahari {Omid Mirmotahari Dblpaaxechd}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+Optimizing the Defuzzifier Timing for the Fuzzy Control of a Servodrive | Dan Mihai {Dan Mihai Dblphjxgehh}
+A Metasemantics to Refine Fuzzy If-Then Rules | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Evolutionary Strategy for Learning Multiple-Valued Logic Functions | Alioune Ngom {Alioune Ngom Dblpgcxdaa}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Ivan Stojmenovic {Ivan Stojmenovic Dblpsxivanstojmenovic}
+Fast Optimization of Fixed-Polarity Reed-Muller Expansions over GF(5) | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cicilia C. Lozano {Cicilia C. Lozano Dblpcdxccaf}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}
+On the Optimisation of Reed-Muller Expressions | K. J. Adams {K. J. Adams Dblpafxceci}; J. McGregor {J. McGregor Dblpcdxhhc}
+Spectra Generation for Fixed-Polarity Reed-Muller Transform over GF(5) | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cicilia C. Lozano {Cicilia C. Lozano Dblpcdxccaf}; Susanto Rahardja {Susanto Rahardja Dblpjixdade}
+Derivatives for Multiple-Valued Functions Induced by Galois Field and Reed-Muller-Fourier Expressions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}
+Intra-Chip Address-Presetting Data-Transfer Scheme Using Four-Valued Encoding | Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Takashi Takeuchi {Takashi Takeuchi Dblpgdxbefg}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Design of Quaternary Logic Gate Using Double Pass-Transistor Logic with Neuron MOS Down Literal Circuit | Soo Jin Park {Soo Jin Park Dblpjhxeejh}; Byoung Hee Yoon {Byoung Hee Yoon Dblpjaxbjih}; Kwang Sub Yoon {Kwang Sub Yoon Dblpfjxjhb}; Heung Soo Kim {Heung Soo Kim Dblpbfxfegc}
+A Self-Restored Current-Mode CMOS Multiple-Valued Logic Design Technique and its Applications | Daniel H.-Y. Teng {Daniel H.-Y. Teng Dblpihxfjhj}; Ronald J. Bolton {Ronald J. Bolton Dblpfhxdgfe}
+A Novel D-Latch in Multiple-Valued Semi-Floating-Gate Recharged Logic | Omid Mirmotahari {Omid Mirmotahari Dblpaaxechd}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+On the Minimization of Average Path Lengths for Heterogeneous MDDs | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Reduction of Sizes of Multi-Valued Decision Diagrams by Copy Propertie | Dragan Jankovic {Dragan Jankovic Dblpeixfhai}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Edge-Valued Decision Diagrams for Multiple-Valued Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}
+Algorithms for Taylor Expansion Diagrams | Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}; Maciej J. Ciesielski {Maciej J. Ciesielski Dblpcxmjciesielski}
+Polynomial Functions on a Central Relation | Dietmar Schweigert {Dietmar Schweigert Dblpicxedbd}
+A Graph-Theoretical Approach to Boolean Interpolation of Non-Boolean Functions | Sergiu Rudeanu {Sergiu Rudeanu Dblpbhxfchc}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+The Interface between P and NP in Signed CNF Formulas | Carlos Ansótegui {Carlos Ansótegui Dblpdcxcfgh}; Ramón Béjar {Ramón Béjar Dblpdbxcgh}; Alba Cabiscol {Alba Cabiscol Dblpgixbgie}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+Characterization Theorem of Lattice Implication Algebra | Michiro Kondo {Michiro Kondo Dblpecxdgbi}
+A Single-Electron-Transistor Logic Gate Family and Its Application - Part I: Basic Components for Binary, Multiple-Valued and Mixed-Mode Logic | Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}; Hiroshi Inokawa {Hiroshi Inokawa Dblpdhxgfdj}; Yasuo Takahashi {Yasuo Takahashi Dblphhxdiej}
+A Single-Electron-Transistor Logic Gate Family and Its Application - Part II: Design and Simulation of a 7-3 Parallel Counter with Linear Summation and Multiple-Valued Latch Functions | Hiroshi Inokawa {Hiroshi Inokawa Dblpdhxgfdj}; Yasuo Takahashi {Yasuo Takahashi Dblphhxdiej}; Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Three Dimensional Multiple Valued Circuits Design Based on Single-Electron Logic | Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}; L. Guy {L. Guy Dblpbfxejag}; D. C. Lu {D. C. Lu Dblpcexbgha}
+Non-Deterministic Matrices | Arnon Avron {Arnon Avron Dblpdfxdaba}; Iddo Lev {Iddo Lev Dblpdixbccb}
+Controlling Uncertainty in Discretization of Continuous Data | Denis V. Popel {Denis V. Popel Dblpjcxha}; Elena I. Popel {Elena I. Popel Dblpefxeajb}
+Many Valued Probability Theory | Charles G. Morgan {Charles G. Morgan Dblpjfxfcae}
+A Method to Evaluate Logic Functions in the Presence of Unknown Inputs Using LUT Cascades | Yukihiro Iguchi {Yukihiro Iguchi Dblpcjxdech}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Munehiro Matsuura {Munehiro Matsuura Dblpfixggdj}
+A Polynomial Time Algorithm for Non-Disjoint Decomposition of Multiple-Valued Functions | Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Iterative-Based Minimization of Unary 4-Valued Functions for Current-Mode CMOS Realization | Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}; Louai Al-Awami {Louai Al-Awami Dblphaxccfd}
+On the Minimization of Multiple-Valued Input Binary-Valued Output Functions | Hafiz Md. Hasan Babu {Hafiz Md. Hasan Babu Dblpbbxghcg}; Moinul Islam Zaber {Moinul Islam Zaber Dblpbixfefi}; Md. Rafiqul Islam {Md. Rafiqul Islam Dblphdxeegiyb}; Md. Mazder Rahman {Md. Mazder Rahman Dblpfjxecid}
+Multiple-Valued Source-Coupled Logic VLSI Based on Adaptive Threshold Control and Its Applications | Haque Mohammad Munirul {Haque Mohammad Munirul Dblphaxdcjf}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Design and Verification of Parallel Multipliers Using Arithmetic Description Language: ARITH | Kazuya Ishida {Kazuya Ishida Dblpbgxbbde}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+A Study of Multiple-Valued Magnetoresistive RAM (MRAM) Using Binary MTJ Devices | Hiromitsu Kimura {Hiromitsu Kimura Dblpihxeebe}; Kostas Pagiamtzis {Kostas Pagiamtzis Dblpjbxbbii}; Ali Sheikholeslami {Ali Sheikholeslami Dblpfixgdga}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Basic Multiple-Valued Functions Using Recharge CMOS Logic | Yngvar Berg {Yngvar Berg Dblphhxcjig}; Snorre Aunet {Snorre Aunet Dblpghxgbdc}; Øivind Næss {Øivind Næss Dblpidxcgcd}; Omid Mirmotahari {Omid Mirmotahari Dblpaaxechd}

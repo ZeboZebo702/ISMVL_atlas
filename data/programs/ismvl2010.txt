@@ -1,0 +1,63 @@
+# ISMVL 2010
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+@invited Spectral Techniques: The First Decade of the XXI Century (Invited Paper) | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+@invited Minimal Unsatisfiability: Models, Algorithms and Applications (Invited Paper) | João Marques-Silva {João Marques-Silva Dblpdeaxggieyb}
+MDGs Reduction Technique Based on the HOL Theorem Prover | Sa'ed Abed {Sa'ed Abed Dblphfxchcg}; Otmane Aït Mohamed {Otmane Aït Mohamed Dblpjfxeahg}
+The Automorphism Group of Finite Godel Algebras | Stefano Aguzzoli {Stefano Aguzzoli Dblpbhxfbcb}; Brunella Gerla {Brunella Gerla Dblpgxbgerla}; Vincenzo Marra {Vincenzo Marra Dblpbbxcgig}
+Schauder Hats for the Two-Variable Fragment of BL | Stefano Aguzzoli {Stefano Aguzzoli Dblpbhxfbcb}; Simone Bova {Simone Bova Dblphjxbdgi}
+Learning of the Non-threshold Functions of Multiple-Valued Logic by a Single Multi-valued Neuron with a Periodic Activation Function | Igor N. Aizenberg {Igor N. Aizenberg Dblpeexgghi}
+Synthesis of Reversible Circuits with No Ancilla Bits for Large Reversible Functions Specified with Bit Equations | Nouraddin Alhagi {Nouraddin Alhagi Dblpaixibih}; Maher Hawash {Maher Hawash Dblpigxibig}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+New Insights into Encodings from MaxCSP into Partial MaxSAT | Josep Argelich {Josep Argelich Dblpdhxcjbc}; Alba Cabiscol {Alba Cabiscol Dblpgixbgie}; Inês Lynce {Inês Lynce Dblpjexddjj}; Felip Manyà {Felip Manyà Dblpfaxeahf}
+@talk Non-deterministic Multi-valued Logics--A Tutorial | Arnon Avron {Arnon Avron Dblpdfxdaba}; Anna Zamansky {Anna Zamansky Dblpjgxcihf}
+Logics of Reasonable Information Sources | Arnon Avron {Arnon Avron Dblpdfxdaba}; Jonathan Ben-Naim {Jonathan Ben-Naim Dblpihxgbfd}; Beata Konikowska {Beata Konikowska Dblpccxecad}
+Design of Tamper-Resistant Registers for Multiple-Valued Cryptographic Processors | Yuichi Baba {Yuichi Baba Dblpjjxhgie}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Atsushi Miyamoto {Atsushi Miyamoto Dblpidxcihj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+On a Graded Notion of t-Norm and Dominance | Libor Behounek {Libor Behounek Dblpdhxeeje}; Petr Cintula {Petr Cintula Dblpacxedgd}; Ulrich Bodenhofer {Ulrich Bodenhofer Dblpbxulrichbodenhofer}; Susanne Saminger-Platz {Susanne Saminger-Platz Dblpsxsusannesamingerplatz}; Peter Sarkoci {Peter Sarkoci Dblphfxccbg}
+Low Voltage Semi Floating-Gate Binary to Multiple-Value and Multiple-Value to Binary Converters | Yngvar Berg {Yngvar Berg Dblphhxcjig}
+Infinite-Valued Lukasiewicz Logic Based on Principal Lattice Filters | Félix Bou {Félix Bou Dblpagxggfi}
+Completions in Subvarieties of BL-Algebras | Manuela Busaniche {Manuela Busaniche Dblpidxdffd}; Leonardo Manuel Cabrer {Leonardo Manuel Cabrer Dblpiaxbjee}
+Two Many Values: An Algorithmic Outlook on Suszko's Thesis | Carlos Caleiro {Carlos Caleiro Dblpbexcegc}; João Marcos {João Marcos Dblpaaxdcjayb}
+Truth-Functionality, Rough Sets and Three-Valued Logics | Davide Ciucci {Davide Ciucci Dblpecxcbeg}; Didier Dubois {Didier Dubois Dblpdxdidierdubois}
+Co-stone Residuated Lattices | Claudia Muresan {Claudia Muresan Dblpjexibig}
+The Euler Characteristic of a Formula in Godel Logic | Pietro Codara {Pietro Codara Dblpdixgdgh}; Ottavio M. D'Antona {Ottavio M. D'Antona Dblpcjxeegh}; Vincenzo Marra {Vincenzo Marra Dblpbbxcgig}
+The Arity Gap of Polynomial Functions over Bounded Distributive Lattices | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Erkko Lehtonen {Erkko Lehtonen Dblpbjxdegb}
+Classes of Operations Closed under Permutation, Cylindrification and Composition | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Erkko Lehtonen {Erkko Lehtonen Dblpbjxdegb}
+Finitely Generated Maximal Partial Clones and Their Intersections | Miguel Couceiro {Miguel Couceiro Dblpjaxdjga}; Lucien Haddad {Lucien Haddad Dblpcixghje}
+Quaternary Voltage-Mode Logic Cells and Fixed-Point Multiplication Circuits | Satyendra R. Datla {Satyendra R. Datla Dblphgxhdda}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Revisiting Ultraproducts in Fuzzy Predicate Logics | Pilar Dellunde {Pilar Dellunde Dblpfjxdaed}
+Generating the Variety of SMV-Algebras | Antonio Di Nola {Antonio Di Nola Dblpgbxdfb}; Tommaso Flaminio {Tommaso Flaminio Dblphixgbba}
+Finding Attractors in Synchronous Multiple-Valued Networks Using SAT-Based Bounded Model Checking | Elena Dubrova {Elena Dubrova Dblpiexfifg}; Maxim Teslenko {Maxim Teslenko Dblpijxefga}; Ming Liu {Ming Liu Dblpcaxcadj}
+An Evolutionary Algorithm for Optimization of Pseudo Kronecker Expressions | Alexander Finder {Alexander Finder Dblpiexibig}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Efficient Simulation-Based Debugging of Reversible Logic | Stefan Frehse {Stefan Frehse Dblpagxhdfg}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Representing Fuzzy Structures in Quantum Computation with Mixed States | Hector Freytes {Hector Freytes Dblpaexfacc}; Roberto Giuntini {Roberto Giuntini Dblphhxfcbh}; Giuseppe Sergioli {Giuseppe Sergioli Dblpgaxhcgg}; Antonio Aricò {Antonio Aricò Dblpjcxibig}
+Switching Activity in Stochastic Decoders | Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}; Warren J. Gross {Warren J. Gross Dblpbfxiga}
+Toffoli Gate Implementation Using the Billiard Ball Model | Hadi Hosseini {Hadi Hosseini Dblpbaxibih}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}
+Low-Power Multiple-Valued Reconfigurable VLSI Based on Superposition of Bit-Serial Data and Current-Source Control Signals | Akitaka Ishikawa {Akitaka Ishikawa Dblpacxibih}; Nobuaki Okada {Nobuaki Okada Dblpehxfbdb}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Note on Construction of Probabilities on Many-Valued Events via Schauder Bases and Inverse Limits | Tomás Kroupa {Tomás Kroupa Dblpbexchbc}
+A Classification of Partial Boolean Clones | Dietlinde Lau {Dietlinde Lau Dblpjjxdfhe}; Karsten Schölzel {Karsten Schölzel Dblpjgxhgie}
+Endoprimal Monoids and Witness Lemma in Clone Theory | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Galois Connection for Hyperclones | Hajime Machida {Hajime Machida Dblpgfxgffc}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Interpolation Properties for Uninorm Based Logics | Enrico Marchioni {Enrico Marchioni Dblpiixdbhi}; George Metcalfe {George Metcalfe Dblpejxdhdj}
+One-Color Two-Phase Asynchronous Communication Links Based on Multiple-Valued Simultaneous Control | Atsushi Matsumoto {Atsushi Matsumoto Dblpihxbbg}; Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Reducing Reversible Circuit Cost by Adding Lines | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Floating-Point Numeric Function Generators Based on Piecewise-Split EVMDDs | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+A Comparison of Architectures for Various Decision Diagram Machines | Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Munehiro Matsuura {Munehiro Matsuura Dblpfixggdj}
+Low-Energy Pipelined Multiple-Valued Current-Mode Circuit with 8-Level Static Current-Source Control | Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Takashi Arimitsu {Takashi Arimitsu Dblpihxibig}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Reconstruction of Additive Generators from Partial Derivatives of Continuous Archimedean t-Norms | Mirko Navara {Mirko Navara Dblpbcxdfda}; Milan Petrík {Milan Petrík Dblpecxbcde}; Peter Sarkoci {Peter Sarkoci Dblphfxccbg}
+Synthesis of Small Reversible and Pseudo-Reversible Circuits Using Y-Gates and Inverse Y-Gates | Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}; Nouraddin Alhagi {Nouraddin Alhagi Dblpaixibih}; Martin Lukac {Martin Lukac Dblphhxfaic}; Neha Saxena {Neha Saxena Dblpbixibih}; Scott Blakely {Scott Blakely Dblpbexibih}
+A Graded Inference Approach Based on Infinite-Valued Lukasiewicz Semantics | David Picado-Muiño {David Picado-Muiño Dblpddxcjch}
+Multiple-Valued Logic Interpretations of Analogical, Reverse Analogical, and Paralogical Proportions | Henri Prade {Henri Prade Dblppxhenriprade}; Gilles Richard {Gilles Richard Dblpeexbccb}
+Secure Design Flow for Asynchronous Multi-valued Logic Circuits | Ashur Rafiev {Ashur Rafiev Dblpfcxdfa}; Julian P. Murphy {Julian P. Murphy Dblpegxdfha}; Alexandre Yakovlev {Alexandre Yakovlev Dblpidxeidh}
+Mapping Binary Functions to a Practical Adiabatic Quantum Computer | David J. Rosenbaum {David J. Rosenbaum Dblpiixgjef}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+ESOP-Based Toffoli Network Generation with Transformations | Yasaman Sanaee {Yasaman Sanaee Dblpgcxcdda}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}
+On the Number of Products to Represent Interval Functions by SOPs with Four-Valued Variables | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Number of Maximal Partial Clones | Karsten Schölzel {Karsten Schölzel Dblpjgxhgie}
+Information-Theoretical Mining of Determining Sets for Partially Defined Functions | Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}; Dan Pletea {Dan Pletea Dblpcdxhbgg}; Rosanne Vetro {Rosanne Vetro Dblpdixhbgg}
+Queries with Multivalued Logic-Based Semantics for Imperfect Information Fusion | Daniel Stamate {Daniel Stamate Dblpejxdfde}
+Heterogeneous Decision Diagrams for Applications in Harmonic Analysis on Finite Non-Abelian Groups | Stanislav Stankovic {Stanislav Stankovic Dblpgcxdadg}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}; D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Remarks on Applicability of Spectral Representations on Finite Non-Abelian Groups in the Design for Regularity | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+An Ontology Mediated Multimedia Information Retrieval System | Umberto Straccia {Umberto Straccia Dblpsxumbertostraccia}
+A Low-Power Successive Approximation Analog-to-Digital Converter Based on 2-Bit/Step Comparison | Naoki Sugiyama {Naoki Sugiyama Dblpadxbehi}; Hiroshi Noto {Hiroshi Noto Dblpijxibig}; Yoshito Nishigami {Yoshito Nishigami Dblpifxibig}; Ryosuke Oda {Ryosuke Oda Dblpagxibih}; Takao Waho {Takao Waho Dblpddxedid}
+A Ternary Partial-Response Signaling Scheme for Capacitively Coupled Interface | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Kyohei Kawano {Kyohei Kawano Dblpajxibih}

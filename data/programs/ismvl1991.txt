@@ -1,0 +1,52 @@
+# ISMVL 1991
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Reasoning About Digital Systems | Anthony S. Wojcik {Anthony S. Wojcik Dblpjixbcgd}
+Design of a Set Logic Network Based on Frequency Multiplexing and Its Applications to Image Processing | Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+A Multiple-Valued Logic Artay VLSI Based on Two-Transistor Delta Literal Circuit and Its Application to Real-Time Reasoning Systems | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Yasushi Kojima {Yasushi Kojima Dblpcgxeajf}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+A Floating-Gate-MOS-Based Multiple-Valued Associative Memory | Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+Application of Multi-Zero Artificial Neural Network to the Design of an M-Valued Digital Multiplier | Chia-Lun J. Hu {Chia-Lun J. Hu Dblpgdxdbie}
+Multiple-Valued Generalized Reed-Muller Forms | Ingo Schäfer {Ingo Schäfer Dblpbixbeff}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+A Non-Commutative Multiple-Valued Logic | Robert J. Bignall {Robert J. Bignall Dblpejxcada}
+On the Complexity of Enumerations for Multiple-Valued Kleenean Functions and Unate Functions | Yutaka Hata {Yutaka Hata Dblpaaxeidg}; Masaharu Yuhara {Masaharu Yuhara Dblpfbxcjj}; Fujio Miyawaki {Fujio Miyawaki Dblpcexfibh}; Kazuharu Yamato {Kazuharu Yamato Dblpbgxcgfb}
+Fundamental Properties of Kleene-Stone Logic Functions | Noboru Takagi {Noboru Takagi Dblpffxbgc}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+A Formal Semantical Approach to Fuzzy Logic | Lluís Godo {Lluís Godo Dblpbfxiab}; Francesc Esteva {Francesc Esteva Dblpeaxdfid}; Pere Garcia {Pere Garcia Dblphdxdjj}; Jaume Agustí-Cullell {Jaume Agustí-Cullell Dblpecxdjab}
+Topological Soft Algebra for the S5-Modal Fuzzy Logic | Akira Nakamura {Akira Nakamura Dblpbhxehbi}
+Recognition of Circle Form Using Fuzzy Sequential System | Tatsuki Watanabe {Tatsuki Watanabe Dblphhxeibh}; Masayuki Matsumoto {Masayuki Matsumoto Dblpaexeiah}
+Worst Case Number of Terms in Symmetric Multiple-Valued Functions | Jon T. Butler {Jon T. Butler Dblpefxbcj}; Kriss A. Schueller {Kriss A. Schueller Dblpbfxdihe}
+Quaternary Cyclic AN Codes for Burst Error Correction | Yoshiteru Okura {Yoshiteru Okura Dblpigxbac}; Ryosaku Shimada {Ryosaku Shimada Dblpecxdeei}; Toshiharu Hasegawa {Toshiharu Hasegawa Dblphcxdeea}
+On the Maximum Size of the Terms in the Realization of Symmetric Functions | Ratko Tosic {Ratko Tosic Dblpiaxfbgj}; Ivan Stojmenovic {Ivan Stojmenovic Dblpsxivanstojmenovic}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}
+VLSI Fuzzy Chip and Inference Accelerator Board Systems | Hiroyuki Watanabe {Hiroyuki Watanabe Dblpaixgdjj}; James R. Symon {James R. Symon Dblpaaxdfjg}; Wayne D. Dettloff {Wayne D. Dettloff Dblpbjxdieg}; Kathy E. Yount {Kathy E. Yount Dblpfbxdeia}
+The Design of Current Mode CMOS Multiple-Valued Circuits | Young-hoon Chang {Young-hoon Chang Dblphgxifi}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Synthesis of Current-Mode Pass Transistor Networks | Okihiko Ishizuka {Okihiko Ishizuka Dblpedxbgea}; Hiroshi Takarabe {Hiroshi Takarabe Dblpjcxeifi}; Zheng Tang {Zheng Tang Dblpajxgefj}; Hiroki Matsumoto {Hiroki Matsumoto Dblpihxgeaa}
+On the Synthesis of 4-Valued Current Mode CMOS Circuits | Konrad Lei {Konrad Lei Dblpfaxbcch}; Zvonko G. Vranesic {Zvonko G. Vranesic Dblpvxzvonkogvranesic}
+Testability Analysis of CMOS Temary Circuits | Côme Rozon {Côme Rozon Dblpcidxdjci}; Hussein T. Mouftah {Hussein T. Mouftah Dblpcbhxcfda}
+On the Implementation of Set-Valued Non-Boolean Switching Functions | Corina Reischer {Corina Reischer Dblpchxbadc}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+Design of Interconnection-Free Biomolecular Computing System | Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+A Decade of Spectral Techniques | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Multiple Peak Resonant Tunneling Diode for Multi-Valued Memory | Sen Jung Wei {Sen Jung Wei Dblpcbxcgig}; Hung Chang Lin {Hung Chang Lin Dblphaxbcda}
+A Bi-Directional Current-Mode CMOS Multiple-Valued Logic Memory Circuit | K. Wayne Current {K. Wayne Current Dblpdixdfbc}; M. E. Hurlston {M. E. Hurlston Dblpejxcdhc}
+Proposed CMOS VLSI Implementation of an Electronic Neuron Using Multivalued Signal Processing | Babak A. Taheri {Babak A. Taheri Dblphgxcbge}
+Theory of Grounded Current Switches and Quatemary IIL Circuits | Xunwei Wu {Xunwei Wu Dblpeixcij}; Xiaowei Deng {Xiaowei Deng Dblpjbxjhi}
+The Abnormality Predicate | Eric Neufeld {Eric Neufeld Dblpagxegcj}
+Undecidability in the Completion of Truth-Function Logic | Frank J. Wroblewski {Frank J. Wroblewski Dblpdaxgceb}
+Improving Tableau Deductions in Multiple-Valued Logics | Neil V. Murray {Neil V. Murray Dblpmxneilvmurray}; Erik Rosenthal {Erik Rosenthal Dblpjgxbcdj}
+Uniform Notation of Tableau Rules for Multiple-Valued Logics | Reiner Hähnle {Reiner Hähnle Dblphxreinerhahnle}
+Theory and Uses of Post Algebras of Order \omega+\omega\ast. Part II | George Epstein {George Epstein Dblpacxdgha}; Helena Rasiowa {Helena Rasiowa Dblpicxegja}
+NPN Calculi: A Family of Three Strict Q-Algebras | Wen-Ran Zhang {Wen-Ran Zhang Dblpjdxbide}
+A Note on Minimal Partial Clones | Ferdinand Börner {Ferdinand Börner Dblpeixdcig}; Lucien Haddad {Lucien Haddad Dblpcixghje}; Reinhard Pöschel {Reinhard Pöschel Dblpbdxefhb}
+A Transformation of Multiple-Valued Input Two-Valued Output Functions and its Application to Simplification of Exclusive-or Sum-of-Products Expressions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+On the Maximum Number of Implicants Needed to Cover a Multiple-Valued Logic Function Using Window Literals | Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; G. H. John van Rees {G. H. John van Rees Dblprxghjvrees}
+Parallel Algorithms for Minimizing Multiple-Valued Programmable Logic Arrays | Parthasarathy P. Tirumalai {Parthasarathy P. Tirumalai Dblpiaxcbhi}; Varadarajan G. Vadakkencherry {Varadarajan G. Vadakkencherry Dblpgdxddfd}
+Post Relation Algebras and Their Proof System | Ewa Orlowska {Ewa Orlowska Dblpahxbfif}
+An Equational Logic Approach for Mapping Multiple-Valued Rule-Based Expert Systems into Hardware Specification Rules | David C. Rine {David C. Rine Dblpegxich}
+A General-Purpose Inference Processor for Real-Time Intelligent Controllers Using Systolic Arrays | Caro Lucas {Caro Lucas Dblpjhxbehi}; I. Burhan Türksen {I. Burhan Türksen Dblpgcxcifa}; Kenneth C. Smith {Kenneth C. Smith Dblpahxcic}
+An Algorithm for the Solution of Multi-Valued Logic Programming | Yoshifumi Tsuchiya {Yoshifumi Tsuchiya Dblpbbxfhgh}
+Multiple-Valued Current-Mode Arithmetic Circuits Based on Redundant Positive-Digit Number Representations | Shoji Kawahito {Shoji Kawahito Dblpcaxbfcj}; K. Mizuno {K. Mizuno Dblpjcxgdc}; Tasuro Nakamura {Tasuro Nakamura Dblpedxeee}
+Spectral Techniques for Multiple-Valued Logic Circuits | T. Raju Damarla {T. Raju Damarla Dblpibxdhaj}; Fiaz Hossain {Fiaz Hossain Dblpifxfcdc}
+Optimization of Fuzzy Logic Implementation | Tzi-cker Chiueh {Tzi-cker Chiueh Dblpcxtcchiueh}
+A Fuzzy Logic Function Generator (FLUG) Implemented with Current Mode CMOS Circuits | Mamoru Sasaki {Mamoru Sasaki Dblpbgxghac}; Fumio Ueno {Fumio Ueno Dblpfexgcde}
+An Investigation into the Implementation Costs of Residue and High Radix Arithmetic | Chyan Yang {Chyan Yang Dblpbhxdahd}; Han-Chung Lu {Han-Chung Lu Dblpcgxdbbg}; David E. Gilbert {David E. Gilbert Dblpgaxddgc}
+A Comparative Study of Programmable Realization Techniques of Multi-Valued Multi-Threshold Functions | Mostafa I. H. Abd-El-Barr {Mostafa I. H. Abd-El-Barr Dblpeaxddfe}; H. Choy {H. Choy Dblpfixgeab}; A. K. Jain {A. K. Jain Dblpfcxcheg}; R. J. Bolton {R. J. Bolton Dblphfxdeic}

@@ -1,0 +1,40 @@
+# ISMVL 2006
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 4 records with no authors.
+Design Methods for Multiple-Valued Input Address Generators | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Algorithm-level interpretation of fast adder structures in binary and multiple-valued logic | Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}
+On Designs of Radix Converters Using Arithmetic Decompositions | Yukihiro Iguchi {Yukihiro Iguchi Dblpcjxdech}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Munehiro Matsuura {Munehiro Matsuura Dblpfixggdj}
+New Data Encoding Method with a Multi-Value Logic for Low Power Asynchronous Circuit Design | Eun-Ju Choi {Eun-Ju Choi Dblpgcxfabj}; Kyoung-Rok Cho {Kyoung-Rok Cho Dblpcbxdffh}; Je-Hoon Lee {Je-Hoon Lee Dblpibxfdg}
+Highly reliable Multiple-Valued Circuit Based on Dual-Rail Differential Logic | Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Evaluation of Multiple-Valued Packet Multiplexing Scheme for Network-on-Chip Architecture | Haque Mohammad Munirul {Haque Mohammad Munirul Dblphaxdcjf}; Tomoaki Hasegawa {Tomoaki Hasegawa Dblpbixfea}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+On the Ranges of Algebraic Functions in Lattices - A Preliminary Report | Sergiu Rudeanu {Sergiu Rudeanu Dblpbhxfchc}; Dan A. Simovici {Dan A. Simovici Dblpibxgdgi}
+Upper and Lower Bounds on the Number of Disjunctive Forms | Hisayuki Tatsumi {Hisayuki Tatsumi Dblpgaxgbfi}; Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Masao Mukaidono {Masao Mukaidono Dblpaaxbdhb}
+Completeness of a Hypersequent Calculus for Some First-order Godel Logics with Delta | Matthias Baaz {Matthias Baaz Dblpdcxcadb}; Norbert Preining {Norbert Preining Dblpiixdbci}; Richard Zach {Richard Zach Dblpbfxggei}
+Assumption based multi-valued semantics for extended logic programs | Daniel Stamate {Daniel Stamate Dblpejxdfde}
+Implementation of Multiple-Valued CAM Functions by LUT Cascades | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+The new architecture of radix-4 Chinese abacus adder | Shu-Chung Yi {Shu-Chung Yi Dblpfhxgfcd}; Kun-Tse Lee {Kun-Tse Lee Dblpiixebdc}; Jin-Jia Chen {Jin-Jia Chen Dblpbhxeigi}; Chien-Hung Lin {Chien-Hung Lin Dblpdjxccha}; Chuen-Ching Wang {Chuen-Ching Wang Dblpefxjjc}; Chin-Fa Hsieh {Chin-Fa Hsieh Dblpahxegdb}; Chih-Yung Lu {Chih-Yung Lu Dblpfixbdcf}
+Fine-Grain Cell Design for Multiple-Valued Reconfigurable VLSI Using a Single Differential-Pair Circuit | Haque Mohammad Munirul {Haque Mohammad Munirul Dblphaxdcjf}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Design of a Microprocessor Datapath Using Four-Valued Differential-Pair Circuits | Akira Mochizuki {Akira Mochizuki Dblphjxjgb}; Takeshi Kitamura {Takeshi Kitamura Dblpchxcgih}; Hirokatsu Shirahama {Hirokatsu Shirahama Dblpicxgidj}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+A Quaternary Half-Adder Using Current-Mode Operation with Bipolar Transistors | los Roberto Mingoto Jr. {los Roberto Mingoto Jr. Dblpjexfihb}
+Signal Processing Algorithms and Multiple-Valued Logic Design Methods | Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+Switch Block Architecture for Multi-Context FPGAs Using Hybrid Multiple-Valued/Binary Context Switching Signals | Yoshihiro Nakatani {Yoshihiro Nakatani Dblpcbxebih}; Masanori Hariyama {Masanori Hariyama Dblpiaxdihg}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+A Novel Balanced Ternary Adder Using Recharged Semi-Floating Gate Devices | Henning Gundersen {Henning Gundersen Dblpdexccac}; Yngvar Berg {Yngvar Berg Dblphhxcjig}
+A High-Density Ternary Content-Addressable Memory Using Single-Electron Transistors | Katsuhiko Degawa {Katsuhiko Degawa Dblpjhxchhe}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}; Tatsuo Higuchi {Tatsuo Higuchi Dblpegxdgigyb}; Hiroshi Inokawa {Hiroshi Inokawa Dblpdhxgfdj}; Katsuhiko Nishiguchi {Katsuhiko Nishiguchi Dblpicxbefd}; Yasuo Takahashi {Yasuo Takahashi Dblphhxdiej}
+A Feedback-Signal Shaping Technique for Multi-Level Continuous-Time Delta-Sigma Modulators with Clock-Jitter | Mitsuhiro Tanihata {Mitsuhiro Tanihata Dblpjbxbeji}; Takao Waho {Takao Waho Dblpddxedid}
+Commuting Hyperoperations | Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}; Gradimir Vojvodic {Gradimir Vojvodic Dblpfexcjc}
+Theoretical Basis of Commutation Theory for Partial Clones | Lucien Haddad {Lucien Haddad Dblpcixghje}; Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+Associativity Test in Hypergroupoids | Masahiro Miyakawa {Masahiro Miyakawa Dblpcfxbai}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}; Hisayuki Tatsumi {Hisayuki Tatsumi Dblpgaxgbfi}
+Some Observations on Minimal Clones | Hajime Machida {Hajime Machida Dblpgfxgffc}; Michael Pinsker {Michael Pinsker Dblpefxbedd}
+Efficiency of Multi-Valued Encoding in SAT-based ATPG | Görschwin Fey {Görschwin Fey Dblpcaxehhg}; Junhao Shi {Junhao Shi Dblpjexiib}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Towards Solving Many-Valued MaxSAT | Josep Argelich {Josep Argelich Dblpdhxcjbc}; Xavier Domingo {Xavier Domingo Dblpjfxfjja}; Chu Min Li {Chu Min Li Dblpdfxfcdj}; Felip Manyà {Felip Manyà Dblpfaxeahf}; Jordi Planes {Jordi Planes Dblpbfxcebb}
+Random Multiple-Valued Networks: Theory and Applications | Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Representations of Elementary Functions Using Binary Moment Diagrams | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}
+Embedding and Assembling Techniques for Spatial Computing Structure Design using Decision Trees and Diagrams | Svetlana N. Yanushkevich {Svetlana N. Yanushkevich Dblpjfxghf}; Vlad P. Shmerko {Vlad P. Shmerko Dblpbfxgfgb}; Oleg Boulanov {Oleg Boulanov Dblpjgxghhh}
+QMDD: A Decision Diagram Structure for Reversible and Quantum Circuits | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Arithmetic-Haar Spectral Transform Decision Diagrams | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Shixing Yan {Shixing Yan Dblpjjxfdbi}
+Multi-Valued Quantum Logic | Michael Katz {Michael Katz Dblphfxbcjf}
+A Quantum CAD Accelerator Based on Grover's Algorithm for Finding the Minimum Fixed Polarity Reed-Muller Form | Lun Li {Lun Li Dblpafxbfec}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Generation and Relation of Quaternary and Binary Linearly Independent Transforms | Bogdan J. Falkowski {Bogdan J. Falkowski Dblpcfxfdcd}; Cheng Fu {Cheng Fu Dblpejxchfjyb}
+Properties of matrix-valued spectral coefficients obtained with the Fourier Transform on a non-Abelian group | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}

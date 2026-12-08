@@ -1,0 +1,49 @@
+# ISMVL 2018
+# source: https://dblp.org/db/conf/ismvl/ (dblp XML dump https://dblp.org/xml/, release of 2026-12-03, read 2026-12-08)
+# All papers of the proceedings as dblp lists them, in the order of their first pages.
+# GAP: no sessions or session chairs (dblp lists the papers only); keynotes, invited papers and tutorials are marked @keynote / @invited / @talk.
+# Left out: 0 records with no authors.
+Quaternary Generalized Boolean Bent Functions Obtained Through Permutation of Binary Boolean Bent Functions | Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Quaternary Debiasing for Physically Unclonable Functions | Manami Suzuki {Manami Suzuki Dblpcaexcdfc}; Rei Ueno {Rei Ueno Dblpbehxhhff}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Characterization of Quaternary Threshold Functions in the Vilenkin-Chrestenson Basis | Ivan Prokic {Ivan Prokic Dblpcacxhgge}
+Application of Multiple-Valued Logic in Importance Analysis of k-out-of-n Multi-state Systems | Jozef Kostolný {Jozef Kostolný Dblpbdixcjje}; Elena Zaitseva {Elena N. Zaitseva Dblpgfxfbfb}; Patrik Rusnak {Patrik Rusnak Dblpccdxjcie}; Miroslav Kvassay {Miroslav Kvassay Dblpbdixchac}
+An Analog-to-Digital Converter Using Delta-Sigma Modulator Network | Takao Waho {Takao Waho Dblpddxedid}
+A Reconfigurable Arbiter PUF with 4 x 4 Switch Blocks | Elena Dubrova {Elena Dubrova Dblpiexfifg}
+Beyond Bits: A Quaternary FPGA Architecture Using Multi-Vt Multi-Vdd FDSOI Devices | Sumanta Chaudhuri {Sumanta Chaudhuri Dblpcgxgjgj}
+An Energy-Efficient Quaternary Serial Adder for Nanoelectronics | Shima Sedighiani {Shima Sedighiani Dblpbihxfghj}; Arman Kazemi {Arman Kazemi Dblpccdxjddi}
+On a Memory-Based Realization of Sparse Multiple-Valued Functions | Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+Systematic Intrusion Detection Technique for an In-vehicle Network Based on Time-Series Feature Extraction | Hiroki Suda {Hiroki Suda Dblpccdxjchg}; Masanori Natsui {Masanori Natsui Dblpdbxbghd}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+On the Detectability of Hardware Trojans Embedded in Parallel Multipliers | Akira Ito {Akira Ito Dblpejxghdgyc}; Rei Ueno {Rei Ueno Dblpbehxhhff}; Naofumi Homma {Naofumi Homma Dblphcxgjj}; Takafumi Aoki {Takafumi Aoki Dblpggxcifj}
+Mining Latency Guarantees for RTL Designs | Jan Malburg {Jan Malburg Dblpgdxhehg}; Heinz Riener {Heinz Riener Dblpbbhxcfhh}; Görschwin Fey {Görschwin Fey Dblpcaxehhg}
+Track-Down Operations on Bilattices | Damián Enrique Szmuc {Damián Enrique Szmuc Dblpcedxdiea}
+One Class of Maximal Binary Monomials | Hajime Machida {Hajime Machida Dblpgfxgffc}; Jovanka Pantovic {Jovanka Pantovic Dblpdfxebai}
+Commutation for Functions of Small Arity Over a Finite Set | Hajime Machida {Hajime Machida Dblpgfxgffc}; Ivo G. Rosenberg {Ivo G. Rosenberg Dblpdixcejb}
+A Representation Theorem for Quantale Valued sup-algebras | Jan Paseka {Jan Paseka Dblpcfxcdab}; Radek Slesinger {Radek Slesinger Dblpbejxdjjj}
+Synthesis of Reversible Circuits Using Conventional Hardware Description Languages | Zaid Al-Wardi {Zaid Al-Wardi Dblpbgexaaea}; Robert Wille {Robert Wille Dblpjixbhee}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Reversible Circuit Optimization Based on Tabu Search | Alexandre A. A. de Almeida {Alexandre A. A. de Almeida Dblpccdxjdbd}; Gerhard W. Dueck {Gerhard W. Dueck Dblpbexedf}; Alexandre C. R. da Silva {Alexandre C. R. da Silva Dblphcxhahd}
+Ternary/MV Reversible Functions with Component Functions from Different Equivalence Classes | Pawel Kerntopf {Pawel Kerntopf Dblpifxebga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Krzysztof Podlaski {Krzysztof Podlaski Dblpbccxhgeg}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}
+Generalizing the Concept of Scalable Reversible Circuit Synthesis for Multiple-Valued Logic | Alwin Zulehner {Alwin Zulehner Dblpbjjxbhdc}; P. Mercy Nesa Rani {P. Mercy Nesa Rani Dblpcabxicca}; Kamalika Datta {Kamalika Datta Dblpcexbbbgb}; Indranil Sengupta {Indranil Sengupta Dblpabxfbdfyb}; Robert Wille {Robert Wille Dblpjixbhee}
+Logic Design Using Memristors: An Emerging Technology | Saeideh Shirinzadeh {Saeideh Shirinzadeh Dblpbdexagbe}; Kamalika Datta {Kamalika Datta Dblpcexbbbgb}; Rolf Drechsler {Rolf Drechsler Dblpdxrolfdrechsler}
+Amoeba-Inspired Electronic Solution-Searching System and Its Application to Finding Walking Maneuver of a Multi-legged Robot | Kenta Saito {Kenta Saito Dblpfgxhbig}; Naoki Suefuji {Naoki Suefuji Dblpccdxjcgc}; Seiya Kasai {Seiya Kasai Dblpddxdjib}; Masashi Aono {Masashi Aono Dblpbhxjcf}
+Specific Health Examination Data Prediction for Female Subjects with Unhealthy-Level Visceral Fat Using Self-Organizing Maps | Naotake Kamiura {Naotake Kamiura Dblpahxfcbd}; Takayuki Yumoto {Takayuki Yumoto Dblpbixdjbh}; Teijiro Isokawa {Teijiro Isokawa Dblpbexedj}
+An Exact Method to Enumerate Decomposition Charts for Index Generation Functions | Jon T. Butler {Jon T. Butler Dblpefxbcj}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}
+An Exact Optimization Method Using ZDDs for Linear Decomposition of Index Generation Functions | Shinobu Nagayama {Shinobu Nagayama Dblpgfxgjge}; Tsutomu Sasao {Tsutomu Sasao Dblpaixghbd}; Jon T. Butler {Jon T. Butler Dblpefxbcj}
+Saturated Models in Mathematical Fuzzy Logic | Guillermo Badia {Guillermo Badia Dblpbhixhjbd}; Carles Noguera {Carles Noguera Dblpjixgafd}
+Design of a Low-Power MTJ-Based True Random Number Generator Using a Multi-voltage/Current Converter | Shogo Mukaida {Shogo Mukaida Dblpccdxjcjd}; Naoya Onizawa {Naoya Onizawa Dblpgdxcjah}; Takahiro Hanyu {Takahiro Hanyu Dblpghxfeii}
+Multiple-Valued Random Digit Extraction | Micah Thornton {Micah Thornton Dblpbdjxhbfi}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
+Generating Synthetic MVL Benchmarks from Random MDDs Under Restrictions | Milos Radmanovic {Milos Radmanovic Dblpbefxchgi}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+A Ternary Weight Binary Input Convolutional Neural Network: Realization on the Embedded Processor | Haruyoshi Yonekawa {Haruyoshi Yonekawa Dblpbjexdjhf}; Shimpei Sato {Shimpei Sato Dblphixhgfc}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
+Efficient Hardware Realization of Convolutional Neural Networks Using Intra-Kernel Regular Pruning | Maurice Yang {Maurice Yang Dblpcbhxbjjb}; Mahmoud Faraj {Mahmoud Faraj Dblpcadxjijg}; Assem S. Hussein {Assem S. Hussein Dblpcgbxaaed}; Vincent C. Gaudet {Vincent C. Gaudet Dblpaaxeaf}
+CNOT-Measure Quantum Neural Networks | Martin Lukac {Martin Lukac Dblphhxfaic}; Kamila Abdiyeva {Kamila Abdiyeva Dblpbgdxbifc}; Michitaka Kameyama {Michitaka Kameyama Dblpejxfbic}
+Design Methodologies for Ternary Logic Circuits | Chetan Kumar Vudadha {Chetan Kumar Vudadha Dblpdbxbbbhb}; M. B. Srinivas {M. B. Srinivas Dblpdixfdcg}
+A Spectral Algorithm for Ternary Function Classification | D. Michael Miller {D. Michael Miller Dblpmxdmichaelmiller}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}
+Synthesis of Multi-valued Literal Using Lukasiewicz Logic | Anmol Prakash Surhonne {Anmol Prakash Surhonne Dblpceexcddi}; Debjyoti Bhattacharjee {Debjyoti Bhattacharjee Dblpbgaxhjbi}; Anupam Chattopadhyay {Anupam Chattopadhyay Dblpjjxefdf}
+Multi-valued Signal Generation and Measurement for PAM-4 Serial-Link Test | Natsuki Sato {Natsuki Sato Dblpccdxjcca}; Takahito Chigira {Takahito Chigira Dblpccdxjcgf}; Kohei Toyoda {Kohei Toyoda Dblpccdxjcga}; Yosuke Iijima {Yosuke Iijima Dblpefxfie}; Yasushi Yuminaka {Yasushi Yuminaka Dblpcdxbdba}
+Realization of Arithmetic Operators Based on Stochastic Number Frequency Signal Representation | Mohammad Mahmoud A. Taha {Mohammad Mahmoud A. Taha Dblpcagxjgeb}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Algebra of Transient States of Postan Signals | Maciej Rudziecki {Maciej Rudziecki Dblpccdxjcje}
+On the Number of Fixed Points of the Reed-Muller-Fourier Transform | Tamás Waldhauser {Tamás Waldhauser Dblpagxfcfa}
+Generation of Ternary Bent Functions by Spectral Invariant Operations in the Generalized Reed-Muller Domain | Milena Stankovic {Milena Stankovic Dblpjbxbdhe}; Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}
+On the Reed-Muller-Fourier Spectrum of Multiple-Valued Rotation Symmetric Functions | Claudio Moraga {Claudio Moraga Dblpmxclaudiomoraga}; Radomir S. Stankovic {Radomir S. Stankovic Dblpfdxecjd}; Jaakko Astola {Jaakko Astola Dblpaxjaakkoastola}
+Multi-valued Quantum Cascade Realization with Group Decomposition | Miroslav Saraivanov {Miroslav Saraivanov Dblpccdxjceg}; Marek A. Perkowski {Marek A. Perkowski Dblpabxfbgc}
+Translating Between the Roots of the Identity in Quantum Computers | Wouter Castryck {Wouter Castryck Dblpgexfabj}; Jeroen Demeyer {Jeroen Demeyer Dblpbgbxedig}; Alexis De Vos {Alexis De Vos Dblpvxalexisdevos}; Oliver Keszöcze {Oliver Keszöcze Dblpfixbaafc}; Mathias Soeken {Mathias Soeken Dblpcaxdegg}
+A Radix-4 Chrestenson Gate for Optical Quantum Computation | Kaitlin N. Smith {Kaitlin N. Smith Dblpcabxfagd}; Tim LaFave {Tim LaFave Dblpedxccg}; Duncan L. MacFarlane {Duncan L. MacFarlane Dblpghxjcci}; Mitchell A. Thornton {Mitchell A. Thornton Dblptxmitchellathornton}
