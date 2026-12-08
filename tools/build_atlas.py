@@ -419,7 +419,9 @@ def main():
         "format": "conference-atlas-exchange", "version": 1,
         "conference": {k: cfg[k] for k in ("id", "short", "name", "edition_word", "repo", "site")},
         "editions": [{"n": w["n"], "year": w["year"], "dates": w["dates"], "place": w["place"],
-                      "web": w.get("web", ""), "programme": bool(w.get("program"))} for w in ws],
+                      "web": w.get("web", ""), "programme": bool(w.get("program")),
+                      # held inside (together with) another conference that year: its atlas id
+                      **({"host": w["host"]} if w.get("host") else {})} for w in ws],
         "people": [{"id": pid, "name": people[pid]["name"], "aliases": people[pid]["aliases"],
                     "dblp": people[pid]["dblp"], "orcid": people[pid]["orcid"],
                     "affiliations": people[pid]["affiliations"], "confidence": people[pid]["confidence"],

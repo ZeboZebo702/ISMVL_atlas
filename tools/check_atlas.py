@@ -9,6 +9,7 @@ It stops with a clear message at the first kind of problem it finds:
   no paper without authors, no empty name, no name with a stray comma;
 - data/people.yaml: every decision has ids, confidence and evidence.
 """
+import re
 import sys
 
 from atlas_lib import CONFIDENCE, DATA, PROGRAMS, config, load_yaml, name_key, parse_program, workshops
@@ -33,6 +34,8 @@ def check_workshops():
             bad(f"workshops.yaml: entry {k} has n={w.get('n')} (expected {k})")
         if k > 1 and w.get("year", 0) <= ws[k - 2].get("year", 0):
             bad(f"workshops.yaml: year {w.get('year')} is not after {ws[k - 2].get('year')}")
+        if "host" in w and not re.fullmatch(r"[a-z][a-z0-9-]*", str(w["host"] or "")):
+            bad(f"workshops.yaml: {w.get('year')} has host '{w['host']}' (expected the short id of a conference atlas, e.g. ismvl)")
         if w.get("program"):
             named.add(w["program"])
             if not (PROGRAMS / w["program"]).exists():
