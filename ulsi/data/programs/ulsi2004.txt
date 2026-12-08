@@ -1,0 +1,19 @@
+# ULSI 2004 (13th International Workshop on Post-Binary ULSI Systems)
+# source: http://cs3.el.gunma-u.ac.jp/~yumi/ULSIWS2004.htm, read in the web.archive.org copy of 2016-04-11 (2026-12-08)
+# May 19, 2004, Bahen Centre for Information Technology, University of Toronto, Canada; held with ISMVL 2004. Workshop chair: Yasushi Yuminaka.
+# Tentative programme. GAP: no session chairs named.
+@session Session 1: New Algorithm and Logic |
+Visualization of Diagnosis Results for Design Debugging | Görschwin Fey; Rolf Drechsler
+Calculation of Fixed-Polarity Reed-Muller Spectra over GF(5) from Disjoint Cubes of Five-Valued Functions | Bogdan J. Falkowski; Cicilia C. Lozano; Susanto Rahardja
+Switching Function Implementation in Nano-Dimensions | S. N. Yanushkevich; V. P. Shmerko; D. C. Lu
+Synthesis of Ternary Logic Cascades Using Generalized Ternary Gates in a Filtering Model Approach | Bruce Yen; Nicholas Denler; Marek A. Perkowski
+@session Session 2: Invited Session |
+@invited Graph-Based Approach for Synthesizing Arithmetic Circuits | Naofumi Homma; Masanori Natsui; Takafumi Aoki; Tatsuo Higuchi
+@session Session 3: New-Paradigm VLSI Circuits and Systems |
+Bit Serial Encodings and Implementations of Fuzzy Inference Engines | Huiqing Bai; Vincent C. Gaudet; Scott Dick
+High-Speed Data Transmission using Pre-Emphasis and Post-Equalization Techniques and their Optimization | Yasushi Yuminaka; Yukihiro Yoshida; Masahiko Akutsu
+Carbon Nano Tube (CNT) Circuits | Anas N. Al-Rabadi
+@session Session 4: Reversible and Quantum Logic Design |
+Deterministic and Probabilistic Test Generation for Binary and Ternary Quantum Circuits | Sowmya Aligala; Sreecharani Ratakonda; Kiran Narayan; Kanagalakshmi Nagarajan; Martin Lukac; Jacob Biamonte; Marek Perkowski
+Properties and Experimental Results of Fastest Linearly Independent Ternary Arithmetic Transforms | Bogdan J. Falkowski; Cheng Fu
+Quantum State Detection and Quantum Frames | Ahmed Usman Khalid; Zeljko Zilic; Katarzyna Radecka

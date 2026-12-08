@@ -1,154 +1,270 @@
 person_id,name,other_spellings,papers,posters,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:ryoichi-miyauchi,Ryoichi Miyauchi,,6,15,0,2,2023,2026,2023 2024 2025 2026,26,1,high,one spelling of the name
-name:akira-hyogo,Akira Hyogo,,6,13,0,0,2023,2026,2023 2024 2025 2026,21,1,high,one spelling of the name
-name:tatsuji-matsuura,Tatsuji Matsuura,,3,10,0,0,2023,2026,2023 2024 2025 2026,16,1,high,one spelling of the name
-name:rei-ueno,Rei Ueno,,1,8,0,0,2018,2026,2018 2023 2025 2026,13,2,high,one spelling of the name
-name:yasushi-yuminaka,Yasushi Yuminaka,,3,5,0,1,2020,2026,2020 2022 2023 2024 2025 2026,23,0,high,one spelling of the name
-name:hiroki-nakahara,Hiroki Nakahara,,5,2,1,1,2018,2026,2018 2019 2020 2023 2025 2026,6,4,high,one spelling of the name
+name:ryoichi-miyauchi,Ryoichi Miyauchi,,6,15,0,2,2023,2026,2023 2024 2025 2026,26,2,high,one spelling of the name
+name:akira-hyogo,Akira Hyogo,,6,13,0,0,2023,2026,2023 2024 2025 2026,21,2,high,one spelling of the name
+name:marek-a-perkowski,Marek Perkowski,Marek A. Perkowski,15,0,0,0,2004,2013,2004 2005 2012 2013,28,1,high,"short and full spellings of one name, with shared co-authors"
+name:yasushi-yuminaka,Yasushi Yuminaka,,8,6,0,2,2004,2026,2004 2005 2011 2013 2014 2015 2020 2022 2023 2024 2025 2026,28,0,high,one spelling of the name
+name:tatsuji-matsuura,Tatsuji Matsuura,,3,10,0,0,2023,2026,2023 2024 2025 2026,16,2,high,one spelling of the name
+name:martin-lukac,Martin Lukac,,7,3,0,2,2004,2026,2004 2005 2012 2014 2018 2026,19,1,high,one spelling of the name
+name:yosuke-iijima,Yosuke Iijima,Y. Iijima,6,3,0,2,2005,2024,2005 2013 2015 2019 2020 2021 2022 2023 2024,13,0,high,"short and full spellings of one name, with shared co-authors"
+name:rei-ueno,Rei Ueno,,1,8,0,0,2018,2026,2018 2023 2025 2026,13,3,high,one spelling of the name
+name:vincent-c-gaudet,Vincent Gaudet,Vincent C. Gaudet,9,0,0,0,2004,2021,2004 2011 2012 2015 2018 2019 2021,10,4,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:hiroki-nakahara,Hiroki Nakahara,,5,3,1,3,2013,2026,2013 2014 2015 2018 2019 2020 2023 2025 2026,8,6,high,one spelling of the name
+name:naofumi-homma,Naofumi Homma,,3,4,1,2,2004,2026,2004 2013 2014 2018 2023 2024 2025 2026,15,3,high,one spelling of the name
 name:anna-kuwana,Anna Kuwana,,6,1,0,0,2021,2023,2021 2022 2023,28,0,high,one spelling of the name
 name:haruo-kobayashi,Haruo Kobayashi,,6,1,0,0,2021,2023,2021 2022 2023,28,0,high,one spelling of the name
-name:shinobu-nagayama,Shinobu Nagayama,,2,4,0,3,2018,2026,2018 2019 2020 2022 2023 2026,11,3,high,one spelling of the name
-name:naofumi-homma,Naofumi Homma,,2,4,0,0,2018,2026,2018 2023 2024 2025 2026,11,2,high,one spelling of the name
-name:yosuke-iijima,Yosuke Iijima,,3,2,0,2,2019,2024,2019 2020 2021 2022 2023 2024,12,0,high,one spelling of the name
-name:masato-inagi,Masato Inagi,,2,3,0,0,2020,2026,2020 2022 2023 2026,9,3,high,one spelling of the name
-name:vincent-gaudet,Vincent Gaudet,,5,0,0,0,2018,2021,2018 2019 2021,5,5,high,one spelling of the name
-name:katherine-zukotynski,Katherine Zukotynski,,4,0,0,0,2018,2021,2018 2019 2021,4,5,high,one spelling of the name
-name:ryo-kishida,Ryo Kishida,,1,3,0,0,2023,2024,2023 2024,8,1,high,one spelling of the name
+name:shinobu-nagayama,Shinobu Nagayama,,2,4,0,4,2015,2026,2015 2018 2019 2020 2022 2023 2026,11,1,high,one spelling of the name
+name:katherine-zukotynski,Katherine Zukotynski,,5,0,0,0,2015,2021,2015 2018 2019 2021,4,4,high,one spelling of the name
+name:masato-inagi,Masato Inagi,,2,3,0,0,2020,2026,2020 2022 2023 2026,9,1,high,one spelling of the name
+name:takahiro-hanyu,Takahiro Hanyu,,4,0,2,1,2005,2022,2005 2011 2014 2015 2019 2022,6,5,high,one spelling of the name
+name:michitaka-kameyama,Michitaka Kameyama,,2,2,1,1,2011,2015,2011 2012 2013 2014 2015,6,1,high,one spelling of the name
+name:takao-waho,Takao Waho,,1,3,2,0,2011,2023,2011 2013 2015 2016 2020 2023,7,7,high,one spelling of the name
+name:d-michael-miller,Michael Miller,D. Michael Miller,4,0,0,1,2013,2020,2013 2014 2015 2020,2,11,high,"checked (same): University of Victoria, Canada; reversible-circuit and model-checking papers with Chikatoshi Yamada and Yasunori Nagata in 2013 and 2014 (printed 'Michael Miller' in 2013, 'D. Michael Miller' in 2014)"
+name:bernd-steinbach,Bernd Steinbach,,4,0,0,0,2011,2015,2011 2012 2015,2,12,high,one spelling of the name
+name:radomir-s-stankovic,Radomir S. Stankovic,Radomir S. Stanković,4,0,0,0,2014,2018,2014 2018,6,1,high,one spelling of the name
+name:ryo-kishida,Ryo Kishida,,1,3,0,0,2023,2024,2023 2024,8,2,high,one spelling of the name
 name:shogo-katayama,Shogo Katayama,,3,1,0,0,2022,2023,2022 2023,22,0,high,one spelling of the name
-name:martin-lukac,Martin Lukac,,0,3,0,2,2018,2026,2018 2026,6,3,high,one spelling of the name
-name:shin-ichi-wakabayashi,Shin'ichi Wakabayashi,,2,1,0,0,2020,2023,2020 2022 2023,6,3,high,one spelling of the name
-name:taiki-kitazawa,Taiki Kitazawa,,0,3,0,0,2026,2026,2026,4,6,high,one spelling of the name
-name:tomoyuki-araki,Tomoyuki Araki,,3,0,0,0,2018,2020,2018 2019 2020,2,11,high,one spelling of the name
-name:yuichi-hayashi,Yuichi Hayashi,,0,3,0,0,2026,2026,2026,4,6,high,one spelling of the name
-name:masanori-natsui,Masanori Natsui,,2,0,0,2,2018,2025,2018 2019 2022 2025,2,8,high,one spelling of the name
-name:akira-ito,Akira Ito,,0,2,0,0,2025,2025,2025,4,2,high,one spelling of the name
+name:s-n-yanushkevich,Svetlana N. Yanushkevich,S. N. Yanushkevich,3,1,0,0,2004,2015,2004 2005 2011 2015,6,8,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:bogdan-j-falkowski,Bogdan J. Falkowski,,3,0,0,0,2004,2005,2004 2005,3,13,high,one spelling of the name
+name:c-yamada,Chikatoshi Yamada,C. Yamada,3,0,0,0,2011,2014,2011 2013 2014,3,11,high,"short and full spellings of one name, with shared co-authors"
+name:christian-posthoff,Christian Posthoff,,3,0,0,0,2005,2012,2005 2011 2012,2,12,high,one spelling of the name
+name:pawel-kerntopf,Pawel Kerntopf,,3,0,0,0,2012,2014,2012 2014,7,1,high,one spelling of the name
+name:shin-ichi-wakabayashi,Shin'ichi Wakabayashi,,2,1,0,0,2020,2023,2020 2022 2023,6,1,high,one spelling of the name
+name:taiki-kitazawa,Taiki Kitazawa,,0,3,0,0,2026,2026,2026,4,10,high,one spelling of the name
+name:tomoyuki-araki,Tomoyuki Araki,,3,0,0,0,2018,2020,2018 2019 2020,2,17,high,one spelling of the name
+name:y-nagata,Yasunori Nagata,Y. Nagata,3,0,0,0,2011,2014,2011 2013 2014,3,11,high,"short and full spellings of one name, with shared co-authors"
+name:yuichi-hayashi,Yuichi Hayashi,,0,3,0,0,2026,2026,2026,4,10,high,one spelling of the name
+name:zeljko-zilic,Zeljko Zilic,,2,1,0,0,2004,2025,2004 2011 2025,6,5,high,one spelling of the name
+name:masanori-natsui,Masanori Natsui,,2,0,2,3,2004,2025,2004 2014 2015 2018 2019 2022 2025,2,5,high,one spelling of the name
+name:akira-ito,Akira Ito,,0,2,0,0,2025,2025,2025,4,3,high,one spelling of the name
+name:alan-cheng,Alan Cheng,,2,0,0,0,2012,2013,2012 2013,4,1,high,one spelling of the name
+name:bruce-yen,Bruce Yen,,2,0,0,0,2004,2005,2004 2005,3,1,high,one spelling of the name
+name:cicilia-c-lozano,Cicilia C. Lozano,,2,0,0,0,2004,2005,2004 2005,2,13,high,one spelling of the name
+name:edison-tsai,Edison Tsai,,2,0,0,0,2012,2013,2012 2013,4,1,high,one spelling of the name
 name:hitoshi-hayashi,Hitoshi Hayashi,,0,2,0,0,2020,2023,2020 2023,3,7,high,one spelling of the name
-name:huan-yu,Huan Yu,,2,0,0,0,2023,2023,2023,2,10,high,one spelling of the name
+name:huan-yu,Huan Yu,,2,0,0,0,2023,2023,2023,2,16,high,one spelling of the name
 name:jianglin-wei,Jianglin Wei,,2,0,0,0,2021,2022,2021 2022,6,0,high,one spelling of the name
 name:kazuyoshi-kubo,Kazuyoshi Kubo,,2,0,0,0,2021,2022,2021 2022,6,0,high,one spelling of the name
-name:rie-kometani,Rie Kometani,,1,1,0,0,2022,2023,2022 2023,5,3,high,one spelling of the name
-name:ryuji-oka,Ryuji Oka,,1,1,0,0,2023,2024,2023 2024,4,1,high,one spelling of the name
-name:shigeru-yamashita,Shigeru Yamashita,,2,0,0,0,2023,2023,2023,2,10,high,one spelling of the name
-name:shu-osawa,Shu Osawa,,1,1,0,0,2024,2025,2024 2025,2,1,high,one spelling of the name
-name:takahiro-hanyu,Takahiro Hanyu,,2,0,0,0,2019,2022,2019 2022,2,8,high,one spelling of the name
-name:takao-waho,Takao Waho,,0,2,0,0,2020,2023,2020 2023,3,7,high,one spelling of the name
-name:tatsumi-hashimoto,Tatsumi Hashimoto,,1,1,0,0,2023,2024,2023 2024,4,1,high,one spelling of the name
-name:yosuke-todo,Yosuke Todo,,0,2,0,0,2026,2026,2026,5,2,high,one spelling of the name
-name:yutaka-fukuchi,Yutaka Fukuchi,,0,2,0,0,2023,2026,2023 2026,5,1,high,one spelling of the name
+name:rie-kometani,Rie Kometani,,1,1,0,0,2022,2023,2022 2023,5,1,high,one spelling of the name
+name:ryuji-oka,Ryuji Oka,,1,1,0,0,2023,2024,2023 2024,4,2,high,one spelling of the name
+name:shigeru-yamashita,Shigeru Yamashita,,2,0,0,0,2023,2023,2023,2,16,high,one spelling of the name
+name:shu-osawa,Shu Osawa,,1,1,0,0,2024,2025,2024 2025,2,2,high,one spelling of the name
+name:susanto-rahardja,Susanto Rahardja,,2,0,0,0,2004,2005,2004 2005,2,13,high,one spelling of the name
+name:tahsin-saffat,Tahsin Saffat,,2,0,0,0,2012,2013,2012 2013,1,1,high,one spelling of the name
+name:tatsumi-hashimoto,Tatsumi Hashimoto,,1,1,0,0,2023,2024,2023 2024,4,2,high,one spelling of the name
+name:v-p-shmerko,V. P. Shmerko,,2,0,0,0,2004,2011,2004 2011,4,8,high,one spelling of the name
+name:xu-bai,Xu Bai,,0,2,0,0,2013,2013,2013,3,1,high,one spelling of the name
+name:yoshichika-fujioka,Yoshichika Fujioka,,1,1,0,0,2013,2014,2013 2014,4,1,high,one spelling of the name
+name:yosuke-todo,Yosuke Todo,,0,2,0,0,2026,2026,2026,5,3,high,one spelling of the name
+name:yutaka-fukuchi,Yutaka Fukuchi,,0,2,0,0,2023,2026,2023 2026,5,2,high,one spelling of the name
 name:yuuki-tanaka,Yuuki Tanaka,,2,0,0,0,2021,2023,2021 2023,4,0,high,one spelling of the name
-name:zanhe-qi,Zanhe Qi,,2,0,0,0,2023,2023,2023,2,10,high,one spelling of the name
-name:aika-tsuboi,Aika Tsuboi,,0,1,0,0,2026,2026,2026,3,3,high,one spelling of the name
+name:zanhe-qi,Zanhe Qi,,2,0,0,0,2023,2023,2023,2,16,high,one spelling of the name
+name:akira-mochizuki,Akira Mochizuki,,1,0,2,0,2005,2014,2005 2014,1,5,high,one spelling of the name
+name:daisuke-suzuki,Daisuke Suzuki,,1,0,1,0,2011,2017,2011 2017,3,5,high,one spelling of the name
+name:james-haslett,James W. Haslett,James Haslett,1,0,1,0,2015,2018,2015 2018,1,20,medium,short spelling (initials) joined to the only matching full name; no shared co-author
+name:shimpei-sato,Shimpei Sato,,0,1,1,0,2017,2020,2017 2020,2,6,high,one spelling of the name
+name:takafumi-aoki,Takafumi Aoki,,1,0,1,0,2004,2013,2004 2013,4,3,high,one spelling of the name
+name:a-abbasinasab,A. Abbasinasab,,1,0,0,0,2011,2011,2011,3,8,high,one spelling of the name
+name:a-makabi,A. Makabi,,1,0,0,0,2011,2011,2011,2,11,high,one spelling of the name
+name:ahmed-usman-khalid,Ahmed Usman Khalid,,1,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
+name:aika-tsuboi,Aika Tsuboi,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
 name:akihisa-koyama,Akihisa Koyama,,0,1,0,0,2023,2023,2023,2,7,high,one spelling of the name
-name:alexa-bootherstone,Alexa Bootherstone,,1,0,0,0,2021,2021,2021,3,5,high,one spelling of the name
-name:ali-therrien-motamedi,Ali Therrien-Motamedi,,0,1,0,0,2025,2025,2025,1,12,high,one spelling of the name
-name:arisa-shimizu,Arisa Shimizu,,0,1,0,0,2025,2025,2025,3,1,high,one spelling of the name
+name:alberto-patino,Alberto Patino,,1,0,0,0,2012,2012,2012,2,1,high,one spelling of the name
+name:alexa-bootherstone,Alexa Bootherstone,,1,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
+name:alexis-de-vos,Alexis De Vos,,1,0,0,0,2014,2014,2014,3,1,high,one spelling of the name
+name:ali-therrien-motamedi,Ali Therrien-Motamedi,,0,1,0,0,2025,2025,2025,1,5,high,one spelling of the name
+name:anas-n-al-rabadi,Anas N. Al-Rabadi,,1,0,0,0,2004,2004,2004,0,28,high,one spelling of the name
+name:andy-goetz,Andy Goetz,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:ankit-gupta,Ankit Gupta,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:anu-rajendar,Anu Rajendar,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+name:arisa-shimizu,Arisa Shimizu,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
 name:atsunori-okada,Atsunori Okada,,1,0,0,0,2024,2024,2024,2,0,high,one spelling of the name
-name:atsushi-maeda,Atsushi Maeda,,0,1,0,0,2026,2026,2026,2,2,high,one spelling of the name
+name:atsushi-maeda,Atsushi Maeda,,0,1,0,0,2026,2026,2026,2,3,high,one spelling of the name
 name:atsushi-motozawa,Atsushi Motozawa,,1,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
-name:aymeric-hernandez,Aymeric Hernandez,,0,1,0,0,2026,2026,2026,4,2,high,one spelling of the name
+name:aymeric-hernandez,Aymeric Hernandez,,0,1,0,0,2026,2026,2026,4,3,high,one spelling of the name
+name:b-gergel,B. Gergel,,1,0,0,0,2005,2005,2005,1,18,high,one spelling of the name
+name:brendan-crowley,Brendan Crowley,,1,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
+name:camille-huffman,Camille Huffman,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:cheng-fu,Cheng Fu,,1,0,0,0,2004,2004,2004,1,13,high,one spelling of the name
+name:chien-hsuan-chang,Chien-Hsuan Chang,,1,0,0,0,2013,2013,2013,2,14,high,one spelling of the name
+name:chris-winstead,Chris Winstead,,1,0,0,0,2012,2012,2012,5,9,high,one spelling of the name
+name:christophe-jego,Christophe Jégo,,1,0,0,0,2012,2012,2012,5,9,high,one spelling of the name
+name:christopher-stedman,Christopher Stedman,,1,0,0,0,2005,2005,2005,2,1,high,one spelling of the name
+name:d-c-lu,D. C. Lu,,1,0,0,0,2004,2004,2004,2,8,high,one spelling of the name
 name:daisuke-iimori,Daisuke Iimori,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
 name:dan-yao,Dan Yao,,1,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
-name:fangcen-zhong,Fangcen Zhong,,1,0,0,0,2022,2022,2022,2,8,high,one spelling of the name
-name:florian-enescu,Florian Enescu,,0,1,0,0,2026,2026,2026,2,9,high,one spelling of the name
+name:dusan-b-gajic,Dusan B. Gajic,,1,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
+name:emmanuel-boutillon,Emmanuel Boutillon,,1,0,0,0,2012,2012,2012,5,9,high,one spelling of the name
+name:en-chih-chang,En-Chih Chang,,1,0,0,0,2013,2013,2013,2,14,high,one spelling of the name
+name:eric-m-veith,Eric M. Veith,,1,0,0,0,2015,2015,2015,1,12,high,one spelling of the name
+name:fangcen-zhong,Fangcen Zhong,,1,0,0,0,2022,2022,2022,2,5,high,one spelling of the name
+name:florian-enescu,Florian Enescu,,0,1,0,0,2026,2026,2026,2,15,high,one spelling of the name
 name:fuyuki-hane,Fuyuki Hane,,0,1,0,0,2020,2020,2020,3,0,high,one spelling of the name
+name:g-tangim,G. Tangim,,1,0,0,0,2011,2011,2011,3,8,high,one spelling of the name
 name:gaku-ogihara,Gaku Ogihara,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
-name:hibiki-ishikawa,Hibiki Ishikawa,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:gopalakrishnan-sundararajan,Gopalakrishnan Sundararajan,,1,0,0,0,2012,2012,2012,5,9,high,one spelling of the name
+name:gorschwin-fey,Görschwin Fey,,1,0,0,0,2004,2004,2004,1,19,high,one spelling of the name
+name:helena-astola,Helena Astola,,1,0,0,0,2014,2014,2014,1,1,high,one spelling of the name
+name:hibiki-ishikawa,Hibiki Ishikawa,,0,1,0,0,2025,2025,2025,3,3,high,one spelling of the name
 name:hidenori-sakanashi,Hidenori Sakanashi,,1,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
 name:hirokazu-nosato,Hirokazu Nosato,,1,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
-name:hiroshi-amagasa,Hiroshi Amagasa,,0,1,0,0,2023,2023,2023,2,2,high,one spelling of the name
-name:hiroshi-endoh,Hiroshi Endoh,,0,1,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:hiroshi-kanehagi,Hiroshi Kanehagi,,1,0,0,0,2020,2020,2020,3,3,high,one spelling of the name
-name:hiroyuki-kubo,Hiroyuki Kubo,,0,1,0,0,2026,2026,2026,3,6,high,one spelling of the name
-name:james-w-haslett,James W. Haslett,,1,0,0,0,2018,2018,2018,1,13,high,one spelling of the name
-name:jun-hashizume,Jun Hashizume,,0,1,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:kaitlin-n-smith,Kaitlin N. Smith,,1,0,0,0,2018,2018,2018,1,14,high,one spelling of the name
+name:hiroshi-amagasa,Hiroshi Amagasa,,0,1,0,0,2023,2023,2023,2,3,high,one spelling of the name
+name:hiroshi-endoh,Hiroshi Endoh,,0,1,0,0,2026,2026,2026,4,2,high,one spelling of the name
+name:hiroshi-kanehagi,Hiroshi Kanehagi,,1,0,0,0,2020,2020,2020,3,1,high,one spelling of the name
+name:hiroto-kotani,Hiroto Kotani,,0,1,0,0,2013,2013,2013,3,7,high,one spelling of the name
+name:hiroyuki-kubo,Hiroyuki Kubo,,0,1,0,0,2026,2026,2026,3,10,high,one spelling of the name
+name:hiroyuki-nakanishi,Hiroyuki Nakanishi,,0,1,0,0,2013,2013,2013,2,6,high,one spelling of the name
+name:huiqing-bai,Huiqing Bai,,1,0,0,0,2004,2004,2004,2,4,high,one spelling of the name
+name:hung-liang-cheng,Hung-Liang Cheng,,1,0,0,0,2013,2013,2013,2,14,high,one spelling of the name
+name:j-rice,J. Rice,,1,0,0,0,2005,2005,2005,1,18,high,one spelling of the name
+name:jaakko-astola,Jaakko Astola,,1,0,0,0,2014,2014,2014,3,1,high,one spelling of the name
+name:jacob-biamonte,Jacob Biamonte,,1,0,0,0,2004,2004,2004,6,1,high,one spelling of the name
+name:jun-hashizume,Jun Hashizume,,0,1,0,0,2026,2026,2026,1,3,high,one spelling of the name
+name:k-ohara,K. Ohara,,1,0,0,0,2015,2015,2015,1,7,high,one spelling of the name
+name:kaitlin-n-smith,Kaitlin N. Smith,,1,0,0,0,2018,2018,2018,1,21,high,one spelling of the name
+name:kanagalakshmi-nagarajan,Kanagalakshmi Nagarajan,,1,0,0,0,2004,2004,2004,6,1,high,one spelling of the name
+name:katarzyna-radecka,Katarzyna Radecka,,1,0,0,0,2004,2004,2004,2,5,high,one spelling of the name
 name:kazuharu-nakajima,Kazuharu Nakajima,,0,1,0,0,2020,2020,2020,3,0,high,one spelling of the name
-name:kazuho-sakoda,Kazuho Sakoda,,1,0,0,0,2024,2024,2024,2,2,high,one spelling of the name
-name:kazumasa-arimura,Kazumasa Arimura,,0,1,0,0,2026,2026,2026,1,15,high,one spelling of the name
-name:kazumasa-tsutsumi,Kazumasa Tsutsumi,,1,0,0,0,2024,2024,2024,2,1,high,one spelling of the name
+name:kazuho-sakoda,Kazuho Sakoda,,1,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:kazumasa-arimura,Kazumasa Arimura,,0,1,0,0,2026,2026,2026,1,22,high,one spelling of the name
+name:kazumasa-tsutsumi,Kazumasa Tsutsumi,,1,0,0,0,2024,2024,2024,2,2,high,one spelling of the name
 name:kazumi-hatayama,Kazumi Hatayama,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
-name:kazutoshi-kobayashi,Kazutoshi Kobayashi,,1,0,0,0,2024,2024,2024,5,1,high,one spelling of the name
+name:kazutoshi-kobayashi,Kazutoshi Kobayashi,,1,0,0,0,2024,2024,2024,5,2,high,one spelling of the name
 name:kazuyuki-kawauchi,Kazuyuki Kawauchi,,1,0,0,0,2021,2021,2021,3,0,high,one spelling of the name
 name:keigo-taya,Keigo Taya,,1,0,0,0,2020,2020,2020,2,0,high,one spelling of the name
-name:keisuke-kinoshita,Keisuke Kinoshita,,0,1,0,0,2026,2026,2026,4,1,high,one spelling of the name
-name:keisuke-kondo,Keisuke Kondo,,0,1,0,0,2023,2023,2023,3,1,high,one spelling of the name
+name:keisuke-kinoshita,Keisuke Kinoshita,,0,1,0,0,2026,2026,2026,4,2,high,one spelling of the name
+name:keisuke-kondo,Keisuke Kondo,,0,1,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:kenichi-henmi,Kenichi Henmi,,1,0,0,0,2011,2011,2011,2,0,high,one spelling of the name
 name:keno-sato,Keno Sato,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
 name:kentaroh-katoh,Kentaroh Katoh,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
 name:kento-takise,Kento Takise,,0,1,0,0,2026,2026,2026,1,0,high,one spelling of the name
-name:khaled-el-fakih,Khaled El-Fakih,,0,1,0,0,2026,2026,2026,3,3,high,one spelling of the name
-name:koichi-tanno,Koichi Tanno,,0,1,0,0,2026,2026,2026,1,15,high,one spelling of the name
-name:kyohei-sota,Kyohei Sota,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
-name:leonid-belostotski,Leonid Belostotski,,1,0,0,0,2018,2018,2018,1,13,high,one spelling of the name
-name:liam-cristant,Liam Cristant,,1,0,0,0,2021,2021,2021,3,5,high,one spelling of the name
-name:louis-lee,Louis Lee,,1,0,0,0,2021,2021,2021,2,5,high,one spelling of the name
-name:manami-suzuki,Manami Suzuki,,1,0,0,0,2018,2018,2018,2,2,high,one spelling of the name
+name:kevin-riedl,Kevin Riedl,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:kevin-wang,Kevin Wang,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:khaled-el-fakih,Khaled El-Fakih,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:kiran-narayan,Kiran Narayan,,1,0,0,0,2004,2004,2004,6,1,high,one spelling of the name
+name:koichi-tanno,Koichi Tanno,,0,1,0,0,2026,2026,2026,1,22,high,one spelling of the name
+name:koushiro-shiihara,Koushiro Shiihara,,0,1,0,0,2013,2013,2013,2,6,high,one spelling of the name
+name:kyohei-sota,Kyohei Sota,,0,1,0,0,2026,2026,2026,3,2,high,one spelling of the name
+name:leonard-daus,Leonard Daus,,1,0,0,0,2014,2014,2014,1,23,high,one spelling of the name
+name:leonid-belostotski,Leonid Belostotski,,1,0,0,0,2018,2018,2018,1,20,high,one spelling of the name
+name:liam-cristant,Liam Cristant,,1,0,0,0,2021,2021,2021,3,4,high,one spelling of the name
+name:linh-tran,Linh Tran,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:louis-lee,Louis Lee,,1,0,0,0,2021,2021,2021,2,4,high,one spelling of the name
+name:luca-montesi,Luca Montesi,,1,0,0,0,2011,2011,2011,3,5,high,one spelling of the name
+name:lucien-haddad,Lucien Haddad,,1,0,0,0,2011,2011,2011,0,29,high,one spelling of the name
+name:maher-hawash,Maher Hawash,,1,0,0,0,2012,2012,2012,1,1,high,one spelling of the name
+name:manami-suzuki,Manami Suzuki,,1,0,0,0,2018,2018,2018,2,3,high,one spelling of the name
+name:martin-johnson,Martin Johnson,,1,0,0,0,2005,2005,2005,1,12,high,one spelling of the name
+name:masahiko-akutsu,Masahiko Akutsu,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
 name:masahiro-murakawa,Masahiro Murakawa,,1,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
 name:masato-suzuki,Masato Suzuki,,1,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
-name:masaya-oishi,Masaya Oishi,,0,1,0,0,2026,2026,2026,3,6,high,one spelling of the name
-name:masayuki-shimoda,Masayuki Shimoda,,1,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
-name:maurice-yang,Maurice Yang,,1,0,0,0,2019,2019,2019,1,5,high,one spelling of the name
-name:michael-miller,Michael Miller,,1,0,0,0,2020,2020,2020,0,17,high,one spelling of the name
-name:michal-nosal,Michal Nosal,,0,1,0,0,2026,2026,2026,3,3,high,one spelling of the name
+name:masaya-oishi,Masaya Oishi,,0,1,0,0,2026,2026,2026,3,10,high,one spelling of the name
+name:masayuki-shimoda,Masayuki Shimoda,,1,0,0,0,2019,2019,2019,2,6,high,one spelling of the name
+name:mathias-sunardi,Mathias Sunardi,,1,0,0,0,2013,2013,2013,4,1,high,one spelling of the name
+name:maurice-yang,Maurice Yang,,1,0,0,0,2019,2019,2019,1,4,high,one spelling of the name
+name:michal-nosal,Michal Nosal,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:michel-jezequel,Michel Jézéquel,,1,0,0,0,2012,2012,2012,5,9,high,one spelling of the name
+name:milos-radmanovic,Milos Radmanovic,,1,0,0,0,2014,2014,2014,2,1,high,one spelling of the name
 name:minh-tri-tran,Minh Tri Tran,,1,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
-name:minori-watanabe,Minori Watanabe,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:minori-watanabe,Minori Watanabe,,0,1,0,0,2026,2026,2026,3,2,high,one spelling of the name
 name:misaki-takagi,Misaki Takagi,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
-name:mitchell-a-thornton,Mitchell A. Thornton,,1,0,0,0,2018,2018,2018,1,14,high,one spelling of the name
+name:mitchell-a-thornton,Mitchell A. Thornton,,1,0,0,0,2018,2018,2018,1,21,high,one spelling of the name
+name:n-muranaka,N. Muranaka,,0,1,0,0,2015,2015,2015,1,24,high,one spelling of the name
 name:nagito-ishida,Nagito Ishida,,0,1,0,0,2023,2023,2023,1,0,high,one spelling of the name
 name:naoto-sekizuka,Naoto Sekizuka,,0,1,0,0,2020,2020,2020,3,0,high,one spelling of the name
-name:naoto-soga,Naoto Soga,,0,1,0,0,2020,2020,2020,2,4,high,one spelling of the name
-name:natsuki-kabasawa,Natsuki Kabasawa,,0,1,0,0,2025,2025,2025,3,1,high,one spelling of the name
+name:naoto-soga,Naoto Soga,,0,1,0,0,2020,2020,2020,2,6,high,one spelling of the name
+name:natsuki-kabasawa,Natsuki Kabasawa,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:nicholas-denler,Nicholas Denler,,1,0,0,0,2004,2004,2004,2,1,high,one spelling of the name
 name:noa-kakinuma,Noa Kakinuma,,0,1,0,0,2026,2026,2026,1,0,high,one spelling of the name
-name:patrik-eklund,Patrik Eklund,,1,0,0,0,2020,2020,2020,0,18,high,one spelling of the name
-name:priyank-kalla,Priyank Kalla,,0,1,0,0,2026,2026,2026,2,9,high,one spelling of the name
-name:radomir-s-stankovic,Radomir S. Stanković,,1,0,0,0,2018,2018,2018,0,19,high,one spelling of the name
-name:reo-ono,Reo Ono,,0,1,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:risa-toda,Risa Toda,,1,0,0,0,2024,2024,2024,5,1,high,one spelling of the name
-name:ritaja-das,Ritaja Das,,0,1,0,0,2026,2026,2026,2,9,high,one spelling of the name
-name:ryota-kayanoma,Ryota Kayanoma,,0,1,0,0,2026,2026,2026,1,4,high,one spelling of the name
+name:nouraddin-alhagi,Nouraddin Alhagi,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:patrik-eklund,Patrik Eklund,,1,0,0,0,2020,2020,2020,0,30,high,one spelling of the name
+name:prathyusha-ganti,Prathyusha Ganti,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:priyank-kalla,Priyank Kalla,,0,1,0,0,2026,2026,2026,2,15,high,one spelling of the name
+name:reo-ono,Reo Ono,,0,1,0,0,2026,2026,2026,1,3,high,one spelling of the name
+name:risa-toda,Risa Toda,,1,0,0,0,2024,2024,2024,5,2,high,one spelling of the name
+name:ritaja-das,Ritaja Das,,0,1,0,0,2026,2026,2026,2,15,high,one spelling of the name
+name:robert-fiszer,Robert Fiszer,,1,0,0,0,2012,2012,2012,3,1,high,one spelling of the name
+name:rolf-drechsler,Rolf Drechsler,,1,0,0,0,2004,2004,2004,1,19,high,one spelling of the name
+name:russell-d-dodd,Russell D. Dodd,,1,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
+name:ryo-matsushiba,Ryo Matsushiba,,0,1,0,0,2013,2013,2013,3,7,high,one spelling of the name
+name:ryota-kayanoma,Ryota Kayanoma,,0,1,0,0,2026,2026,2026,1,6,high,one spelling of the name
+name:ryota-kuroda,Ryota Kuroda,,0,1,0,0,2013,2013,2013,1,25,high,one spelling of the name
+name:ryoto-yaguchi,Ryoto Yaguchi,,0,1,0,0,2013,2013,2013,3,7,high,one spelling of the name
+name:ryuichi-murakami,Ryuichi Murakami,,0,1,0,0,2015,2015,2015,1,24,high,one spelling of the name
 name:ryuya-ohta,Ryuya Ohta,,1,0,0,0,2022,2022,2022,3,0,high,one spelling of the name
-name:sakura-ideue,Sakura Ideue,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
-name:seong-hoon-jang,Seong-Hoon Jang,,0,1,0,0,2026,2026,2026,0,20,high,one spelling of the name
-name:shimpei-sato,Shimpei Sato,,0,1,0,0,2020,2020,2020,2,4,high,one spelling of the name
-name:shohei-kiyozumi,Shohei Kiyozumi,,0,1,0,0,2026,2026,2026,1,2,high,one spelling of the name
-name:shohei-matsumoto,Shohei Matsumoto,,0,1,0,0,2026,2026,2026,2,6,high,one spelling of the name
-name:shohei-wakasaki,Shohei Wakasaki,,0,1,0,0,2023,2023,2023,5,3,high,one spelling of the name
-name:shotaro-sugiyama,Shotaro Sugiyama,,0,1,0,0,2025,2025,2025,3,1,high,one spelling of the name
-name:shotaro-umemoto,Shotaro Umemoto,,0,1,0,0,2023,2023,2023,3,1,high,one spelling of the name
-name:shunsuke-kaise,Shunsuke Kaise,,1,0,0,0,2024,2024,2024,2,1,high,one spelling of the name
-name:shunsuke-uda,Shunsuke Uda,,0,1,0,0,2026,2026,2026,3,3,high,one spelling of the name
-name:shuntaro-omori,Shuntaro Omori,,0,1,0,0,2025,2025,2025,3,1,high,one spelling of the name
-name:soichiro-kobayashi,Soichiro Kobayashi,,0,1,0,0,2026,2026,2026,4,2,high,one spelling of the name
-name:sondre-bitubekk,Sondre Bitubekk,,0,1,0,0,2026,2026,2026,1,16,high,one spelling of the name
-name:steven-bos,Steven Bos,,0,1,0,0,2026,2026,2026,1,16,high,one spelling of the name
+name:s-c-eastwood,S. C. Eastwood,,0,1,0,0,2015,2015,2015,1,8,high,one spelling of the name
+name:s-d-kiselev,S. D. Kiselev,,1,0,0,0,2005,2005,2005,1,8,high,one spelling of the name
+name:sakura-ideue,Sakura Ideue,,0,1,0,0,2026,2026,2026,3,2,high,one spelling of the name
+name:scott-dick,Scott Dick,,1,0,0,0,2004,2004,2004,2,4,high,one spelling of the name
+name:seiya-kasai,Seiya Kasai,,0,1,0,0,2013,2013,2013,1,25,high,one spelling of the name
+name:seong-hoon-jang,Seong-Hoon Jang,,0,1,0,0,2026,2026,2026,0,31,high,one spelling of the name
+name:shingo-ishida,Shingo Ishida,,1,0,0,0,2011,2011,2011,2,0,high,one spelling of the name
+name:shintaro-harada,Shintaro Harada,,0,1,0,0,2013,2013,2013,3,1,high,one spelling of the name
+name:shohei-kiyozumi,Shohei Kiyozumi,,0,1,0,0,2026,2026,2026,1,3,high,one spelling of the name
+name:shohei-matsumoto,Shohei Matsumoto,,0,1,0,0,2026,2026,2026,2,10,high,one spelling of the name
+name:shohei-wakasaki,Shohei Wakasaki,,0,1,0,0,2023,2023,2023,5,1,high,one spelling of the name
+name:shotaro-sugiyama,Shotaro Sugiyama,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:shotaro-umemoto,Shotaro Umemoto,,0,1,0,0,2023,2023,2023,3,2,high,one spelling of the name
+name:shunsuke-kaise,Shunsuke Kaise,,1,0,0,0,2024,2024,2024,2,2,high,one spelling of the name
+name:shunsuke-uda,Shunsuke Uda,,0,1,0,0,2026,2026,2026,3,1,high,one spelling of the name
+name:shuntaro-omori,Shuntaro Omori,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:soichiro-kobayashi,Soichiro Kobayashi,,0,1,0,0,2026,2026,2026,4,3,high,one spelling of the name
+name:sondre-bitubekk,Sondre Bitubekk,,0,1,0,0,2026,2026,2026,1,26,high,one spelling of the name
+name:sowmya-aligala,Sowmya Aligala,,1,0,0,0,2004,2004,2004,6,1,high,one spelling of the name
+name:sreecharani-ratakonda,Sreecharani Ratakonda,,1,0,0,0,2004,2004,2004,6,1,high,one spelling of the name
+name:steven-bos,Steven Bos,,0,1,0,0,2026,2026,2026,1,26,high,one spelling of the name
 name:syuhei-yamamoto,Syuhei Yamamoto,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
-name:taisei-hiramoto,Taisei Hiramoto,,1,0,0,0,2020,2020,2020,1,11,high,one spelling of the name
-name:takaki-akao,Takaki Akao,,0,1,0,0,2025,2025,2025,2,1,high,one spelling of the name
+name:taisei-hiramoto,Taisei Hiramoto,,1,0,0,0,2020,2020,2020,1,17,high,one spelling of the name
+name:takaki-akao,Takaki Akao,,0,1,0,0,2025,2025,2025,2,2,high,one spelling of the name
 name:takashi-ishida,Takashi Ishida,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
 name:takayuki-nakatani,Takayuki Nakatani,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
-name:takeshi-senoo,Takeshi Senoo,,1,0,0,0,2023,2023,2023,1,4,high,one spelling of the name
-name:taketo-furusawa,Taketo Furusawa,,0,1,0,0,2023,2023,2023,4,1,high,one spelling of the name
+name:takeshi-senoo,Takeshi Senoo,,1,0,0,0,2023,2023,2023,1,6,high,one spelling of the name
+name:taketo-furusawa,Taketo Furusawa,,0,1,0,0,2023,2023,2023,4,2,high,one spelling of the name
 name:takumi-yamaguchi,Takumi Yamaguchi,,1,0,0,0,2019,2019,2019,5,0,high,one spelling of the name
 name:tamotsu-ichikawa,Tamotsu Ichikawa,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
 name:tomoaki-koizumi,Tomoaki Koizumi,,0,1,0,0,2020,2020,2020,2,7,high,one spelling of the name
-name:tomoki-kanamitsu,Tomoki Kanamitsu,,1,0,0,0,2018,2018,2018,1,11,high,one spelling of the name
-name:tomone-kajikawa,Tomone Kajikawa,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:tomoki-kanamitsu,Tomoki Kanamitsu,,1,0,0,0,2018,2018,2018,1,17,high,one spelling of the name
+name:tomone-kajikawa,Tomone Kajikawa,,0,1,0,0,2025,2025,2025,3,3,high,one spelling of the name
 name:toshiaki-yonekawa,Toshiaki Yonekawa,,1,0,0,0,2022,2022,2022,1,0,high,one spelling of the name
+name:toshihiro-katashita,Toshihiro Katashita,,1,0,0,0,2013,2013,2013,4,3,high,one spelling of the name
 name:toshiyuki-okamoto,Toshiyuki Okamoto,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
+name:tsutomu-habara,Tsutomu Habara,,0,1,0,0,2013,2013,2013,1,27,high,one spelling of the name
+name:valeriu-beiu,Valeriu Beiu,,1,0,0,0,2014,2014,2014,1,23,high,one spelling of the name
+name:vivian-mushahwar,Vivian Mushahwar,,1,0,0,0,2012,2012,2012,2,4,high,one spelling of the name
 name:xaybandith-hemthavy,Xaybandith Hemthavy,,1,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
 name:xiongyan-li,Xiongyan Li,,1,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
 name:xueyan-bai,Xueyan Bai,,1,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
-name:yasuyoshi-uemura,Yasuyoshi Uemura,,1,0,0,0,2024,2024,2024,2,2,high,one spelling of the name
-name:yavuz-can,Yavuz Can,,1,0,0,0,2021,2021,2021,0,21,high,one spelling of the name
+name:yangyang-tang,Yangyang Tang,,1,0,0,0,2012,2012,2012,5,9,high,one spelling of the name
+name:yasuyoshi-uemura,Yasuyoshi Uemura,,1,0,0,0,2024,2024,2024,2,3,high,one spelling of the name
+name:yavuz-can,Yavuz Can,,1,0,0,0,2021,2021,2021,0,32,high,one spelling of the name
 name:yi-liu,Yi Liu,,1,0,0,0,2022,2022,2022,5,0,high,one spelling of the name
-name:yo-muneta,Yo Muneta,,0,1,0,0,2023,2023,2023,5,3,high,one spelling of the name
-name:youki-sada,Youki Sada,,1,0,0,0,2019,2019,2019,2,4,high,one spelling of the name
+name:yo-muneta,Yo Muneta,,0,1,0,0,2023,2023,2023,5,1,high,one spelling of the name
+name:yohei-hori,Yohei Hori,,1,0,0,0,2013,2013,2013,4,3,high,one spelling of the name
+name:youki-sada,Youki Sada,,1,0,0,0,2019,2019,2019,2,6,high,one spelling of the name
+name:yu-ichi-hayashi,Yu-ichi Hayashi,,1,0,0,0,2013,2013,2013,4,3,high,one spelling of the name
 name:yuanyang-du,Yuanyang Du,,1,0,0,0,2021,2021,2021,4,0,high,one spelling of the name
 name:yujie-zhao,Yujie Zhao,,0,1,0,0,2023,2023,2023,15,0,high,one spelling of the name
+name:yukihiro-iguchi,Yukihiro Iguchi,,0,1,0,0,2013,2013,2013,1,27,high,one spelling of the name
 name:yukihiro-sugiyama,Yukihiro Sugiyama,,0,1,0,0,2023,2023,2023,2,0,high,one spelling of the name
-name:yusuke-kakinuma,Yusuke Kakinuma,,0,1,0,0,2025,2025,2025,2,1,high,one spelling of the name
-name:yuya-shimmyo,Yuya Shimmyo,,0,1,0,0,2025,2025,2025,3,1,high,one spelling of the name
-name:zeljko-zilic,Zeljko Zilic,,0,1,0,0,2025,2025,2025,1,12,high,one spelling of the name
+name:yukihiro-yoshida,Yukihiro Yoshida,,1,0,0,0,2004,2004,2004,2,0,high,one spelling of the name
+name:yushi-wang,Yushi Wang,,1,0,0,0,2012,2012,2012,4,1,high,one spelling of the name
+name:yusuke-kakinuma,Yusuke Kakinuma,,0,1,0,0,2025,2025,2025,2,2,high,one spelling of the name
+name:yuuki-takada,Yuuki Takada,,0,1,0,0,2013,2013,2013,2,0,high,one spelling of the name
+name:yuya-shimmyo,Yuya Shimmyo,,0,1,0,0,2025,2025,2025,3,2,high,one spelling of the name
+name:jason-anderson,Jason Anderson,,0,0,2,0,2015,2016,2015 2016,0,-1,medium,"speaker or session chair only, known by name"
 name:agung-setia-budi,Agung Setia Budi,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:claudio-la-rosa,Claudio La Rosa,,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:hideyuki-nosaka,Hideyuki Nosaka,,0,0,1,0,2013,2013,2013,0,-1,medium,"speaker or session chair only, known by name"
+name:kenneth-c-smith,Kenneth C. Smith,,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:koichi-murata,Koichi Murata,,0,0,1,0,2013,2013,2013,0,-1,medium,"speaker or session chair only, known by name"
+name:mirjana-videnovic-misic,Mirjana Videnovic-Misic,,0,0,1,0,2017,2017,2017,0,-1,medium,"speaker or session chair only, known by name"
+name:mitsuru-ibuki,Mitsuru Ibuki,,0,0,1,0,2005,2005,2005,0,-1,medium,"speaker or session chair only, known by name"
+name:munehiko-nagatani,Munehiko Nagatani,,0,0,1,0,2013,2013,2013,0,-1,medium,"speaker or session chair only, known by name"
+name:noboru-sakimura,Noboru Sakimura,,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:robert-wille,Robert Wille,,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
 name:shinya-takamaeda-yamazaki,Shinya Takamaeda-Yamazaki,,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:shogo-yamanaka,Shogo Yamanaka,,0,0,1,0,2013,2013,2013,0,-1,medium,"speaker or session chair only, known by name"
+name:shuhei-denzumi,Shuhei Denzumi,,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"
+name:tadahiro-sugibayashi,Tadahiro Sugibayashi,,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
 name:takashi-hirayama,Takashi Hirayama,,0,0,0,1,2021,2021,2021,0,-1,medium,"speaker or session chair only, known by name"
+name:tatsuo-higuchi,Tatsuo Higuchi,,0,0,1,0,2004,2004,2004,0,-1,medium,"speaker or session chair only, known by name"
+name:warren-j-gross,Warren J. Gross,,0,0,1,0,2015,2015,2015,0,-1,medium,"speaker or session chair only, known by name"

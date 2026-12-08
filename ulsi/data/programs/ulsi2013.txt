@@ -1,0 +1,24 @@
+# ULSI 2013 (22nd International Workshop on Post-Binary ULSI Systems)
+# source: http://www.lcs.info.hiroshima-cu.ac.jp/~s_naga/ULSI2013/final_program.html (final programme), read in the web.archive.org copy of 2016-07-15 (2026-12-08)
+# May 21, 2013, Toyama International Conference Center, Toyama, Japan; held with ISMVL 2013 and RM 2013. General co-chairs: Naofumi Homma, Shinobu Nagayama.
+# GAP: no session chairs named.
+@session Invited Talk |
+@invited Ultrahigh-Speed Digital-to-Analog Converters for Multi-Level Optical Transmission Systems | Munehiko Nagatani; Hideyuki Nosaka; Shogo Yamanaka; Koichi Murata
+@session Session 1 |
+Evaluation of a high-speed data transmission on micro-strip line in VLSI systems | Yosuke Iijima; Yasushi Yuminaka
+Digital Hardware Implementation of a Fuzzy-Logic-Based Finite-Time Convergence Technique for MOSFET Inverters | En-Chih Chang; Hung-Liang Cheng; Chien-Hsuan Chang
+@session Session 2 |
+Optimizing q-Valued Quantum Multiplexers | Tahsin Saffat; Marek Perkowski
+Artistic Robots through Interactive Genetic Algorithm with ELO rating system | Andy Goetz; Camille Huffman; Kevin Riedl; Mathias Sunardi; Marek Perkowski
+Methodology to Create Hardware Oracles for Solving Constraint Satisfaction Problems | Alan Cheng; Edison Tsai; Marek Perkowski
+@session Session 3 |
+Efficient Specification Method for Model Checking | Chikatoshi Yamada; Yasunori Nagata; Michael Miller
+Towards Efficient Evaluation of EM information leakage from cryptographic devices | Naofumi Homma; Yu-ichi Hayashi; Toshihiro Katashita; Yohei Hori; Takafumi Aoki
+@session Student Poster Session |
+@poster Voltage-Mode/Current-Mode Hybrid Logic Circuit for a Low-Power Fine-Grain Reconfigurable VLSI | Xu Bai; Michitaka Kameyama
+@poster Logic-in-Memory Architecture for a Multiple-Valued Reconfigurable VLSI Based on Packet Data Transfer Scheme | Shintaro Harada; Xu Bai; Yoshichika Fujioka; Michitaka Kameyama
+@poster Implementation of Wide Band Discrete Wavelet Transform for a Radio Telescope | Koushiro Shiihara; Hiroki Nakahara; Hiroyuki Nakanishi
+@poster Multiple-Valued Coding Techniques for Efficient Data Transmission based on Spectral Shaping | Yuuki Takada; Yosuke Iijima; Yasushi Yuminaka
+@poster A Method of Selecting Radices for Non-binary Successive Approximation A/D Converters | Tsutomu Habara; Yukihiro Iguchi
+@poster A 2nd-Order Delta-Sigma Modulator Using Dynamic-Source-Follower Integrator | Ryo Matsushiba; Hiroto Kotani; Ryoto Yaguchi; Takao Waho
+@poster GaAs Nanowire FET-integrated Threshold Logic Circuit | Ryota Kuroda; Seiya Kasai

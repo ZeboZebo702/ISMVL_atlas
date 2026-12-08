@@ -55,7 +55,10 @@ def check_programs(named):
             bad(str(e))
             continue
         if not any(it["kind"] in ("paper", "poster") for it in items):
-            bad(f"{name}: no papers")
+            # a year whose papers are lost may keep only its talks, if the file says so in a "# GAP:" line
+            known_gap = "# GAP:" in path.read_text(encoding="utf-8")
+            if not (known_gap and any(it["kind"] != "session" for it in items)):
+                bad(f"{name}: no papers")
         head = path.read_text(encoding="utf-8").splitlines()[:3]
         if not any(line.startswith("# source:") for line in head):
             bad(f"{name}: the first lines must say '# source: <url> (fetched <date>)'")

@@ -1,0 +1,8 @@
+# ULSI 2016 (25th International Workshop on Post-Binary ULSI Systems)
+# source: http://www.hirokinakaharaoboe.net/ULSIWS2016/ (workshop page), read in the web.archive.org copies of 2016-03-10 and 2016-06-14 (2026-12-08)
+# May 17, 2016, Frontier Research in Applied Science Building, Hokkaido University, Sapporo, Japan; held with ISMVL 2016. General chair: Hiroki Nakahara.
+# GAP: only the three invited talks are known. The final programme (FinalProgram_ver2.pdf) was not saved by web.archive.org, so regular papers and student posters are missing.
+# Student poster award winners (titles unknown): Sha Tao, Yuki Tabata.
+@invited Synthesizing Circuits from Software | Jason Anderson
+@invited Reversible Logic: What's next? | Robert Wille
+@invited Analog-to-Digital Converters Using Artificial Neural Network: A Review | Takao Waho

@@ -1,0 +1,20 @@
+# ULSI 2015 (24th International Workshop on Post-Binary ULSI Systems)
+# source: http://www.hirokinakaharaoboe.net/ULSIWS2015/index.html (final programme on the page), read in the web.archive.org copy of 2016-04-12 (2026-12-08)
+# May 17, 2015, Federation Hall, University of Waterloo, Waterloo, Ontario, Canada; held with ISMVL 2015. General chair: Hiroki Nakahara.
+# Names given with initials on the page; written out where the person is certain (same people in ISMVL/ULSIWS).
+@session Invited Talk 1 | Michitaka Kameyama
+@invited Brainware for the Internet of Things | Warren J. Gross
+@session Regular Session 1 | Masanori Natsui
+Complexity Spectrum of Boolean Functions | Bernd Steinbach
+Analog Circuits for Low-Power Data Converters | Takao Waho; K. Ohara
+Opportunities for Advanced Signal Processing Techniques in Medical Diagnostics | Vincent Gaudet; Katherine Zukotynski
+@session Invited Talk 2 | D. Michael Miller
+@invited Manipulation of Sets of Strings Using Sequence Binary Decision Diagrams | Shuhei Denzumi
+@session Regular Session 2 | Shinobu Nagayama
+Experimental Measurements of Multiple-Valued Signaling with Tomlinson-Harashima Precoding for High-Speed Serial Links | Yasushi Yuminaka; Y. Iijima
+Modeling Demand and Supply in a Smart Grid | Eric M. Veith; Bernd Steinbach
+@session Special Session | Takahiro Hanyu
+@invited Conjectures on Directions for MVL Circuit Implementation in the Emerging Post-Moore Era (fireside chat) | Kenneth C. Smith; Jason Anderson; James Haslett
+@session Student Poster Introduction Session | Hiroki Nakahara
+@poster The Study Support Systems of the Penmanship and the Character Drawing | Ryuichi Murakami; N. Muranaka
+@poster Dempster-Shafer Models for Binary Logic | S. C. Eastwood; Svetlana N. Yanushkevich
