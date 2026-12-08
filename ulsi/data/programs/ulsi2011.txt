@@ -1,0 +1,13 @@
+# ULSI 2011 (20th International Workshop on Post-Binary ULSI Systems)
+# source: http://www.lcs.info.hiroshima-cu.ac.jp/~s_naga/ULSI2011/final_program.html, read in the web.archive.org copy of 2016-04-25 (2026-12-08)
+# May 22, 2011, Gustavelund Conference Hotel, Tuusula, Finland; held with ISMVL 2011. General chairs: Naofumi Homma, Shinobu Nagayama; co-chair: Yasushi Yuminaka.
+# Final programme. GAP: no session names or session chairs.
+@invited Prospects of Post-Binary ULSI Systems and Novel Reconfigurable VLSI Architectures | Michitaka Kameyama
+Considerations of Incorporating MTJ-based Blocks into Existing FPGA Architecture Families | Luca Montesi; Zeljko Zilic; Takahiro Hanyu; Daisuke Suzuki
+A 2nd-Order Time-Domain Pre-Emphasis Technique and Its Experimental FPGA Implementation | Yasushi Yuminaka; Shingo Ishida; Kenichi Henmi
+Platform-Independent Middleware Code Generation for Functionally Distributed Embedded Systems | C. Yamada; A. Makabi; Y. Nagata
+@invited Non-Binary Analog-to-Digital Converters | Takao Waho
+Probabilistic Gates and Belief Networks | S. N. Yanushkevich; V. P. Shmerko; A. Abbasinasab; G. Tangim
+Stochastic-Computation-Based Iterative Interference-Cancellation Algorithm for Wireless Communication Channels | Russell D. Dodd; Vincent C. Gaudet
+Partial Clones Over a Finite Set, a Brief Survey | Lucien Haddad
+Boolean Differential Equations | Bernd Steinbach; Christian Posthoff

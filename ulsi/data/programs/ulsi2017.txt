@@ -1,0 +1,7 @@
+# ULSI 2017 (26th International Workshop on Post-Binary ULSI Systems)
+# source: http://www.hirokinakaharaoboe.net/ULSIWS2017/ (workshop page), read in the web.archive.org copy of 2018-01-29 (2026-12-08)
+# May 21, 2017, Rectorate Building, University of Novi Sad, Novi Sad, Serbia; held with ISMVL 2017. General chair: Hiroki Nakahara.
+# GAP: only the three invited talks are known. The final programme (FinalProgram_ver1.pdf) was not saved by web.archive.org, so regular papers are missing.
+@invited MTJ-Based Nonvolatile FPGA; the Present and the Future Technology Trends | Daisuke Suzuki
+@invited A digital circuit design for approximate computing | Shimpei Sato
+@invited Analog design with body gate biasing in 28nm UTBB FD-SOI | Mirjana Videnovic-Misic

@@ -1,0 +1,15 @@
+# ULSI 2012 (21st International Workshop on Post-Binary ULSI Systems)
+# source: http://www.lcs.info.hiroshima-cu.ac.jp/~s_naga/ULSI2012/final_program.pdf, read in the web.archive.org copy of 2024-04-21 (2026-12-08)
+# May 13, 2012, Harbour Towers Hotel & Suites, Victoria, British Columbia, Canada; held with ISMVL 2012. General co-chairs: Naofumi Homma, Shinobu Nagayama.
+# Final programme. GAP: no session names or session chairs. "Christophe Jégoz" in the PDF = Christophe Jégo (misprint).
+The Solution of Ultra Large Grid Problems | Bernd Steinbach; Christian Posthoff
+Techniques and Prospects for Fault-tolerance in Post-CMOS ULSI | Yangyang Tang; Gopalakrishnan Sundararajan; Chris Winstead; Emmanuel Boutillon; Christophe Jégo; Michel Jézéquel
+Integration Issues in Medical Implants: Electrical Recording vs. Image Sensing | Brendan Crowley; Vincent Gaudet; Vivian Mushahwar
+Two-stage Approach to the Minimization of Quantum Circuits Based on ESOP Minimization and Addition of a Single Ancilla Qubit | Nouraddin Alhagi; Martin Lukac; Linh Tran; Marek Perkowski
+A Method for Optimizing Quantum Multiplexers | Tahsin Saffat; Marek Perkowski
+Synthesis of Reversible and Quantum Permutative Circuits Using Non-blocking Orderings, Tree Search and a Single Ancilla Qubit | Alberto Patino; Martin Lukac; Marek Perkowski
+Synthesis of Reversible Circuits with PSE Gates | Marek Perkowski; Robert Fiszer; Pawel Kerntopf; Martin Lukac
+Direct Synthesis of Quantum Automata from Flowcharts | Ankit Gupta; Kevin Wang; Prathyusha Ganti; Marek Perkowski
+Proposal for Normalized Quantum Cost through Compliance with Linear Near Neighbor Model | Maher Hawash; Marek Perkowski
+Comparison of Maslov's Quantum Costs and LNNM Quantum Costs for Four Types of Multi-qubit Toffoli Gates | Alan Cheng; Edison Tsai; Marek Perkowski; Anu Rajendar; Yushi Wang
+Minimization of Quantum Circuits Using Quantum Operator Forms | Martin Lukac; Michitaka Kameyama; Marek Perkowski; Pawel Kerntopf

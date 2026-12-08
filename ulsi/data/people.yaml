@@ -3,6 +3,10 @@
 # The build already joins spellings of one name ("R. Drechsler" = "Rolf Drechsler")
 # when there is only one way to do it. Here we write what the build cannot know.
 #
-# same: []
+#
+same:
+  - ids: [name:d-michael-miller, name:michael-miller]
+    confidence: high
+    evidence: "University of Victoria, Canada; reversible-circuit and model-checking papers with Chikatoshi Yamada and Yasunori Nagata in 2013 and 2014 (printed 'Michael Miller' in 2013, 'D. Michael Miller' in 2014)"
 different: []
 info: []

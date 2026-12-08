@@ -1,4 +1,106 @@
 edition,year,kind,title,people,session,programme
+13,2004,session,Session 1: New Algorithm and Logic,,,ulsi2004.txt
+13,2004,paper,Visualization of Diagnosis Results for Design Debugging,Görschwin Fey; Rolf Drechsler,Session 1: New Algorithm and Logic,ulsi2004.txt
+13,2004,paper,Calculation of Fixed-Polarity Reed-Muller Spectra over GF(5) from Disjoint Cubes of Five-Valued Functions,Bogdan J. Falkowski; Cicilia C. Lozano; Susanto Rahardja,Session 1: New Algorithm and Logic,ulsi2004.txt
+13,2004,paper,Switching Function Implementation in Nano-Dimensions,Svetlana N. Yanushkevich; V. P. Shmerko; D. C. Lu,Session 1: New Algorithm and Logic,ulsi2004.txt
+13,2004,paper,Synthesis of Ternary Logic Cascades Using Generalized Ternary Gates in a Filtering Model Approach,Bruce Yen; Nicholas Denler; Marek Perkowski,Session 1: New Algorithm and Logic,ulsi2004.txt
+13,2004,session,Session 2: Invited Session,,,ulsi2004.txt
+13,2004,invited,Graph-Based Approach for Synthesizing Arithmetic Circuits,Naofumi Homma; Masanori Natsui; Takafumi Aoki; Tatsuo Higuchi,Session 2: Invited Session,ulsi2004.txt
+13,2004,session,Session 3: New-Paradigm VLSI Circuits and Systems,,,ulsi2004.txt
+13,2004,paper,Bit Serial Encodings and Implementations of Fuzzy Inference Engines,Huiqing Bai; Vincent Gaudet; Scott Dick,Session 3: New-Paradigm VLSI Circuits and Systems,ulsi2004.txt
+13,2004,paper,High-Speed Data Transmission using Pre-Emphasis and Post-Equalization Techniques and their Optimization,Yasushi Yuminaka; Yukihiro Yoshida; Masahiko Akutsu,Session 3: New-Paradigm VLSI Circuits and Systems,ulsi2004.txt
+13,2004,paper,Carbon Nano Tube (CNT) Circuits,Anas N. Al-Rabadi,Session 3: New-Paradigm VLSI Circuits and Systems,ulsi2004.txt
+13,2004,session,Session 4: Reversible and Quantum Logic Design,,,ulsi2004.txt
+13,2004,paper,Deterministic and Probabilistic Test Generation for Binary and Ternary Quantum Circuits,Sowmya Aligala; Sreecharani Ratakonda; Kiran Narayan; Kanagalakshmi Nagarajan; Martin Lukac; Jacob Biamonte; Marek Perkowski,Session 4: Reversible and Quantum Logic Design,ulsi2004.txt
+13,2004,paper,Properties and Experimental Results of Fastest Linearly Independent Ternary Arithmetic Transforms,Bogdan J. Falkowski; Cheng Fu,Session 4: Reversible and Quantum Logic Design,ulsi2004.txt
+13,2004,paper,Quantum State Detection and Quantum Frames,Ahmed Usman Khalid; Zeljko Zilic; Katarzyna Radecka,Session 4: Reversible and Quantum Logic Design,ulsi2004.txt
+14,2005,session,Session 1: New Algorithm and Logic,,,ulsi2005.txt
+14,2005,paper,TRISAT - A SAT-solver using ternary-valued logics,Martin Johnson; Christian Posthoff,Session 1: New Algorithm and Logic,ulsi2005.txt
+14,2005,paper,Binary Polynomial Expansions based on New Fastest Linearly Independent Transforms,Cicilia C. Lozano; Bogdan J. Falkowski; Susanto Rahardja,Session 1: New Algorithm and Logic,ulsi2005.txt
+14,2005,session,Session 2: Invited Session,,,ulsi2005.txt
+14,2005,invited,TMR-Based Logic-in-Memory Circuit and Its Application,Takahiro Hanyu; Akira Mochizuki; Mitsuru Ibuki,Session 2: Invited Session,ulsi2005.txt
+14,2005,session,Session 3: New-Paradigm VLSI Circuits and Systems,,,ulsi2005.txt
+14,2005,paper,A high-speed data transmission technique using Tomlinson-Harashima Precoding (THP),Yosuke Iijima; Yasushi Yuminaka,Session 3: New-Paradigm VLSI Circuits and Systems,ulsi2005.txt
+14,2005,paper,0.2V-Swing Multiple-Valued Differential-Pair Circuit and Its Application to Arithmetic VLSI,Akira Mochizuki; Takahiro Hanyu,Session 3: New-Paradigm VLSI Circuits and Systems,ulsi2005.txt
+14,2005,session,Session 4: Reversible and Quantum Logic Design,,,ulsi2005.txt
+14,2005,paper,Stochastic modeling of BDD-based nanoscale logic circuits,Svetlana N. Yanushkevich; S. D. Kiselev,Session 4: Reversible and Quantum Logic Design,ulsi2005.txt
+14,2005,paper,Combining Evolutionary and Exhaustive Search to find the Least expensive Quantum Circuits,Martin Lukac; Marek Perkowski,Session 4: Reversible and Quantum Logic Design,ulsi2005.txt
+14,2005,paper,Reversible Logic Synthesis Example using a Transformation Based Algorithm,B. Gergel; J. Rice,Session 4: Reversible and Quantum Logic Design,ulsi2005.txt
+14,2005,paper,Synthesis of reversible circuits with small ancilla bits for large irreversible incompletely specified multi-output Boolean functions,Christopher Stedman; Bruce Yen; Marek Perkowski,Session 4: Reversible and Quantum Logic Design,ulsi2005.txt
+20,2011,invited,Prospects of Post-Binary ULSI Systems and Novel Reconfigurable VLSI Architectures,Michitaka Kameyama,,ulsi2011.txt
+20,2011,paper,Considerations of Incorporating MTJ-based Blocks into Existing FPGA Architecture Families,Luca Montesi; Zeljko Zilic; Takahiro Hanyu; Daisuke Suzuki,,ulsi2011.txt
+20,2011,paper,A 2nd-Order Time-Domain Pre-Emphasis Technique and Its Experimental FPGA Implementation,Yasushi Yuminaka; Shingo Ishida; Kenichi Henmi,,ulsi2011.txt
+20,2011,paper,Platform-Independent Middleware Code Generation for Functionally Distributed Embedded Systems,Chikatoshi Yamada; A. Makabi; Yasunori Nagata,,ulsi2011.txt
+20,2011,invited,Non-Binary Analog-to-Digital Converters,Takao Waho,,ulsi2011.txt
+20,2011,paper,Probabilistic Gates and Belief Networks,Svetlana N. Yanushkevich; V. P. Shmerko; A. Abbasinasab; G. Tangim,,ulsi2011.txt
+20,2011,paper,Stochastic-Computation-Based Iterative Interference-Cancellation Algorithm for Wireless Communication Channels,Russell D. Dodd; Vincent Gaudet,,ulsi2011.txt
+20,2011,paper,"Partial Clones Over a Finite Set, a Brief Survey",Lucien Haddad,,ulsi2011.txt
+20,2011,paper,Boolean Differential Equations,Bernd Steinbach; Christian Posthoff,,ulsi2011.txt
+21,2012,paper,The Solution of Ultra Large Grid Problems,Bernd Steinbach; Christian Posthoff,,ulsi2012.txt
+21,2012,paper,Techniques and Prospects for Fault-tolerance in Post-CMOS ULSI,Yangyang Tang; Gopalakrishnan Sundararajan; Chris Winstead; Emmanuel Boutillon; Christophe Jégo; Michel Jézéquel,,ulsi2012.txt
+21,2012,paper,Integration Issues in Medical Implants: Electrical Recording vs. Image Sensing,Brendan Crowley; Vincent Gaudet; Vivian Mushahwar,,ulsi2012.txt
+21,2012,paper,Two-stage Approach to the Minimization of Quantum Circuits Based on ESOP Minimization and Addition of a Single Ancilla Qubit,Nouraddin Alhagi; Martin Lukac; Linh Tran; Marek Perkowski,,ulsi2012.txt
+21,2012,paper,A Method for Optimizing Quantum Multiplexers,Tahsin Saffat; Marek Perkowski,,ulsi2012.txt
+21,2012,paper,"Synthesis of Reversible and Quantum Permutative Circuits Using Non-blocking Orderings, Tree Search and a Single Ancilla Qubit",Alberto Patino; Martin Lukac; Marek Perkowski,,ulsi2012.txt
+21,2012,paper,Synthesis of Reversible Circuits with PSE Gates,Marek Perkowski; Robert Fiszer; Pawel Kerntopf; Martin Lukac,,ulsi2012.txt
+21,2012,paper,Direct Synthesis of Quantum Automata from Flowcharts,Ankit Gupta; Kevin Wang; Prathyusha Ganti; Marek Perkowski,,ulsi2012.txt
+21,2012,paper,Proposal for Normalized Quantum Cost through Compliance with Linear Near Neighbor Model,Maher Hawash; Marek Perkowski,,ulsi2012.txt
+21,2012,paper,Comparison of Maslov's Quantum Costs and LNNM Quantum Costs for Four Types of Multi-qubit Toffoli Gates,Alan Cheng; Edison Tsai; Marek Perkowski; Anu Rajendar; Yushi Wang,,ulsi2012.txt
+21,2012,paper,Minimization of Quantum Circuits Using Quantum Operator Forms,Martin Lukac; Michitaka Kameyama; Marek Perkowski; Pawel Kerntopf,,ulsi2012.txt
+22,2013,session,Invited Talk,,,ulsi2013.txt
+22,2013,invited,Ultrahigh-Speed Digital-to-Analog Converters for Multi-Level Optical Transmission Systems,Munehiko Nagatani; Hideyuki Nosaka; Shogo Yamanaka; Koichi Murata,Invited Talk,ulsi2013.txt
+22,2013,session,Session 1,,,ulsi2013.txt
+22,2013,paper,Evaluation of a high-speed data transmission on micro-strip line in VLSI systems,Yosuke Iijima; Yasushi Yuminaka,Session 1,ulsi2013.txt
+22,2013,paper,Digital Hardware Implementation of a Fuzzy-Logic-Based Finite-Time Convergence Technique for MOSFET Inverters,En-Chih Chang; Hung-Liang Cheng; Chien-Hsuan Chang,Session 1,ulsi2013.txt
+22,2013,session,Session 2,,,ulsi2013.txt
+22,2013,paper,Optimizing q-Valued Quantum Multiplexers,Tahsin Saffat; Marek Perkowski,Session 2,ulsi2013.txt
+22,2013,paper,Artistic Robots through Interactive Genetic Algorithm with ELO rating system,Andy Goetz; Camille Huffman; Kevin Riedl; Mathias Sunardi; Marek Perkowski,Session 2,ulsi2013.txt
+22,2013,paper,Methodology to Create Hardware Oracles for Solving Constraint Satisfaction Problems,Alan Cheng; Edison Tsai; Marek Perkowski,Session 2,ulsi2013.txt
+22,2013,session,Session 3,,,ulsi2013.txt
+22,2013,paper,Efficient Specification Method for Model Checking,Chikatoshi Yamada; Yasunori Nagata; Michael Miller,Session 3,ulsi2013.txt
+22,2013,paper,Towards Efficient Evaluation of EM information leakage from cryptographic devices,Naofumi Homma; Yu-ichi Hayashi; Toshihiro Katashita; Yohei Hori; Takafumi Aoki,Session 3,ulsi2013.txt
+22,2013,session,Student Poster Session,,,ulsi2013.txt
+22,2013,poster,Voltage-Mode/Current-Mode Hybrid Logic Circuit for a Low-Power Fine-Grain Reconfigurable VLSI,Xu Bai; Michitaka Kameyama,Student Poster Session,ulsi2013.txt
+22,2013,poster,Logic-in-Memory Architecture for a Multiple-Valued Reconfigurable VLSI Based on Packet Data Transfer Scheme,Shintaro Harada; Xu Bai; Yoshichika Fujioka; Michitaka Kameyama,Student Poster Session,ulsi2013.txt
+22,2013,poster,Implementation of Wide Band Discrete Wavelet Transform for a Radio Telescope,Koushiro Shiihara; Hiroki Nakahara; Hiroyuki Nakanishi,Student Poster Session,ulsi2013.txt
+22,2013,poster,Multiple-Valued Coding Techniques for Efficient Data Transmission based on Spectral Shaping,Yuuki Takada; Yosuke Iijima; Yasushi Yuminaka,Student Poster Session,ulsi2013.txt
+22,2013,poster,A Method of Selecting Radices for Non-binary Successive Approximation A/D Converters,Tsutomu Habara; Yukihiro Iguchi,Student Poster Session,ulsi2013.txt
+22,2013,poster,A 2nd-Order Delta-Sigma Modulator Using Dynamic-Source-Follower Integrator,Ryo Matsushiba; Hiroto Kotani; Ryoto Yaguchi; Takao Waho,Student Poster Session,ulsi2013.txt
+22,2013,poster,GaAs Nanowire FET-integrated Threshold Logic Circuit,Ryota Kuroda; Seiya Kasai,Student Poster Session,ulsi2013.txt
+23,2014,session,Session 1,Naofumi Homma,,ulsi2014.txt
+23,2014,invited,Challenge of Nonvolatile TCAM Design Automation,Akira Mochizuki; Masanori Natsui; Noboru Sakimura; Tadahiro Sugibayashi; Takahiro Hanyu,Session 1,ulsi2014.txt
+23,2014,session,Session 2,Naofumi Homma,,ulsi2014.txt
+23,2014,paper,Synthesis of Linear Nearest Neighbor CNOT Circuits,Michael Miller,Session 2,ulsi2014.txt
+23,2014,paper,Automatic Algorithm Selection for Real World Intelligent Systems VLSI Platform,Martin Lukac; Michitaka Kameyama; Yoshichika Fujioka,Session 2,ulsi2014.txt
+23,2014,session,Session 3,Hiroki Nakahara,,ulsi2014.txt
+23,2014,paper,Remarks on the Implementation of Galois Field Operations in Computing Galois Field Spectra,Dusan B. Gajic; Milos Radmanovic; Radomir S. Stankovic,Session 3,ulsi2014.txt
+23,2014,paper,A Survey of Consecutive k-out-of-n Systems Bounds,Leonard Daus; Valeriu Beiu,Session 3,ulsi2014.txt
+23,2014,paper,Reduction of Variables of Index Generation Functions by Linear and Polynomial Transformations,Helena Astola; Radomir S. Stankovic,Session 3,ulsi2014.txt
+23,2014,session,Session 4,Yasushi Yuminaka,,ulsi2014.txt
+23,2014,paper,Early Pioneers in Reversible Computation,Pawel Kerntopf; Radomir S. Stankovic; Alexis De Vos; Jaakko Astola,Session 4,ulsi2014.txt
+23,2014,paper,Model Checking for Multi-Valued Behaviours,Chikatoshi Yamada; Yasunori Nagata; Michael Miller,Session 4,ulsi2014.txt
+24,2015,session,Invited Talk 1,Michitaka Kameyama,,ulsi2015.txt
+24,2015,invited,Brainware for the Internet of Things,Warren J. Gross,Invited Talk 1,ulsi2015.txt
+24,2015,session,Regular Session 1,Masanori Natsui,,ulsi2015.txt
+24,2015,paper,Complexity Spectrum of Boolean Functions,Bernd Steinbach,Regular Session 1,ulsi2015.txt
+24,2015,paper,Analog Circuits for Low-Power Data Converters,Takao Waho; K. Ohara,Regular Session 1,ulsi2015.txt
+24,2015,paper,Opportunities for Advanced Signal Processing Techniques in Medical Diagnostics,Vincent Gaudet; Katherine Zukotynski,Regular Session 1,ulsi2015.txt
+24,2015,session,Invited Talk 2,Michael Miller,,ulsi2015.txt
+24,2015,invited,Manipulation of Sets of Strings Using Sequence Binary Decision Diagrams,Shuhei Denzumi,Invited Talk 2,ulsi2015.txt
+24,2015,session,Regular Session 2,Shinobu Nagayama,,ulsi2015.txt
+24,2015,paper,Experimental Measurements of Multiple-Valued Signaling with Tomlinson-Harashima Precoding for High-Speed Serial Links,Yasushi Yuminaka; Yosuke Iijima,Regular Session 2,ulsi2015.txt
+24,2015,paper,Modeling Demand and Supply in a Smart Grid,Eric M. Veith; Bernd Steinbach,Regular Session 2,ulsi2015.txt
+24,2015,session,Special Session,Takahiro Hanyu,,ulsi2015.txt
+24,2015,invited,Conjectures on Directions for MVL Circuit Implementation in the Emerging Post-Moore Era (fireside chat),Kenneth C. Smith; Jason Anderson; James W. Haslett,Special Session,ulsi2015.txt
+24,2015,session,Student Poster Introduction Session,Hiroki Nakahara,,ulsi2015.txt
+24,2015,poster,The Study Support Systems of the Penmanship and the Character Drawing,Ryuichi Murakami; N. Muranaka,Student Poster Introduction Session,ulsi2015.txt
+24,2015,poster,Dempster-Shafer Models for Binary Logic,S. C. Eastwood; Svetlana N. Yanushkevich,Student Poster Introduction Session,ulsi2015.txt
+25,2016,invited,Synthesizing Circuits from Software,Jason Anderson,,ulsi2016.txt
+25,2016,invited,Reversible Logic: What's next?,Robert Wille,,ulsi2016.txt
+25,2016,invited,Analog-to-Digital Converters Using Artificial Neural Network: A Review,Takao Waho,,ulsi2016.txt
+26,2017,invited,MTJ-Based Nonvolatile FPGA; the Present and the Future Technology Trends,Daisuke Suzuki,,ulsi2017.txt
+26,2017,invited,A digital circuit design for approximate computing,Shimpei Sato,,ulsi2017.txt
+26,2017,invited,Analog design with body gate biasing in 28nm UTBB FD-SOI,Mirjana Videnovic-Misic,,ulsi2017.txt
 27,2018,session,Invited Talk,Masanori Natsui,,ulsi2018.txt
 27,2018,invited,Making Efficient Quantized Neural Network Engine by Hardware/Algorithm Co-Design,Shinya Takamaeda-Yamazaki,Invited Talk,ulsi2018.txt
 27,2018,session,Regular Session 1,Shinobu Nagayama,,ulsi2018.txt
@@ -8,7 +110,7 @@ edition,year,kind,title,people,session,programme
 27,2018,session,Regular Session 2,Martin Lukac,,ulsi2018.txt
 27,2018,paper,An Efficient Approach to Generating Secure Hardware IDs from Biased Physically Unclonable Functions,Rei Ueno; Manami Suzuki; Naofumi Homma,Regular Session 2,ulsi2018.txt
 27,2018,paper,Automated Mapping Methods for the IBM Transmon Devices,Kaitlin N. Smith; Mitchell A. Thornton,Regular Session 2,ulsi2018.txt
-27,2018,paper,Towards the Optimisation of Spectral Representations of Discrete Functions for Circuit Synthesis,Radomir S. Stanković,Regular Session 2,ulsi2018.txt
+27,2018,paper,Towards the Optimisation of Spectral Representations of Discrete Functions for Circuit Synthesis,Radomir S. Stankovic,Regular Session 2,ulsi2018.txt
 27,2018,paper,"An Ultra-Large-Scale Integration Project: Designing CMOS Signal Chains for the World's Largest Radio Telescope, the Square Kilometer Array",James W. Haslett; Leonid Belostotski,Regular Session 2,ulsi2018.txt
 28,2019,session,Regular Session 1,Shinobu Nagayama,,ulsi2019.txt
 28,2019,paper,An FPGA Implementation of Integer Arithmetic and Sparse Architecture for Semantic Segmentation,Youki Sada; Masayuki Shimoda; Hiroki Nakahara,Regular Session 1,ulsi2019.txt

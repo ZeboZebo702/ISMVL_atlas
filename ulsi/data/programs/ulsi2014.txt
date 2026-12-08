@@ -1,0 +1,16 @@
+# ULSI 2014 (23rd International Workshop on Post-Binary ULSI Systems)
+# source: http://www.hirokinakaharaoboe.net/pdf/ULSIWS2014_final_program_ver2.pdf, read in the web.archive.org copy of 2016-04-12 (2026-12-08)
+# May 18, 2014, University of Bremen, Bremen, Germany (date from the 2014 call for papers, same site); held with ISMVL 2014. General co-chairs: Naofumi Homma, Hiroki Nakahara.
+# Final programme (version 2).
+@session Session 1 | Naofumi Homma
+@invited Challenge of Nonvolatile TCAM Design Automation | Akira Mochizuki; Masanori Natsui; Noboru Sakimura; Tadahiro Sugibayashi; Takahiro Hanyu
+@session Session 2 | Naofumi Homma
+Synthesis of Linear Nearest Neighbor CNOT Circuits | D. Michael Miller
+Automatic Algorithm Selection for Real World Intelligent Systems VLSI Platform | Martin Lukac; Michitaka Kameyama; Yoshichika Fujioka
+@session Session 3 | Hiroki Nakahara
+Remarks on the Implementation of Galois Field Operations in Computing Galois Field Spectra | Dusan B. Gajic; Milos Radmanovic; Radomir S. Stankovic
+A Survey of Consecutive k-out-of-n Systems Bounds | Leonard Daus; Valeriu Beiu
+Reduction of Variables of Index Generation Functions by Linear and Polynomial Transformations | Helena Astola; Radomir S. Stankovic
+@session Session 4 | Yasushi Yuminaka
+Early Pioneers in Reversible Computation | Pawel Kerntopf; Radomir S. Stankovic; Alexis De Vos; Jaakko Astola
+Model Checking for Multi-Valued Behaviours | Chikatoshi Yamada; Yasunori Nagata; D. Michael Miller

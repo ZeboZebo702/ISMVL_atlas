@@ -1,0 +1,17 @@
+# ULSI 2005 (14th International Workshop on Post-Binary ULSI Systems)
+# source: http://cs3.el.gunma-u.ac.jp/~yumi/ULSIWS2005.htm (final programme), read in the web.archive.org copy of 2016-04-11 (2026-12-08)
+# May 18, 2005, Escalus Room, MacEwan Centre, University of Calgary, Canada; held with ISMVL 2005. Workshop chair: Yasushi Yuminaka.
+# GAP: no session chairs named.
+@session Session 1: New Algorithm and Logic |
+TRISAT - A SAT-solver using ternary-valued logics | Martin Johnson; Christian Posthoff
+Binary Polynomial Expansions based on New Fastest Linearly Independent Transforms | Cicilia C. Lozano; Bogdan J. Falkowski; Susanto Rahardja
+@session Session 2: Invited Session |
+@invited TMR-Based Logic-in-Memory Circuit and Its Application | Takahiro Hanyu; Akira Mochizuki; Mitsuru Ibuki
+@session Session 3: New-Paradigm VLSI Circuits and Systems |
+A high-speed data transmission technique using Tomlinson-Harashima Precoding (THP) | Yosuke Iijima; Yasushi Yuminaka
+0.2V-Swing Multiple-Valued Differential-Pair Circuit and Its Application to Arithmetic VLSI | Akira Mochizuki; Takahiro Hanyu
+@session Session 4: Reversible and Quantum Logic Design |
+Stochastic modeling of BDD-based nanoscale logic circuits | S. N. Yanushkevich; S. D. Kiselev
+Combining Evolutionary and Exhaustive Search to find the Least expensive Quantum Circuits | Martin Lukac; Marek Perkowski
+Reversible Logic Synthesis Example using a Transformation Based Algorithm | B. Gergel; J. Rice
+Synthesis of reversible circuits with small ancilla bits for large irreversible incompletely specified multi-output Boolean functions | Christopher Stedman; Bruce Yen; Marek Perkowski
